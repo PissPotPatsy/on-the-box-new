@@ -284,3 +284,6 @@ December 2026
   home-screen icon is found when the page is opened from the folder.
 - Opened from the folder, the "Download the whole page as a zip" button now
   hides itself, since the zip cannot contain itself. On the site it stays.
+- The three guide cards in the Live TV view now fill the width: three equal
+  columns on a computer or TV, and on a tablet the third card takes the whole
+  row instead of leaving an empty slot beside it.

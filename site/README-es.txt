@@ -289,3 +289,6 @@ Diciembre de 2026
   icono de inicio del iPhone se encuentra al abrir la página desde la carpeta.
 - Abierta desde la carpeta, el botón "descargar la página en un zip" se
   oculta, porque el zip no puede contenerse a sí mismo. En la web se mantiene.
+- Las tres tarjetas de guías de la vista de TV en directo ocupan ahora todo el
+  ancho: tres columnas iguales en ordenador o televisor, y en tableta la
+  tercera tarjeta usa la fila entera en vez de dejar un hueco a su lado.
