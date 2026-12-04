@@ -282,3 +282,6 @@ Diciembre de 2026
   (impresión, móvil, navegador), cada una en inglés y español. En pantallas
   estrechas los dos enlaces se mantienen juntos, así que ninguna línea
   empieza por el punto separador.
+- Los dos enlaces a las guías de navegador terminan ahora en .html, así que
+  también funcionan al abrir la página desde una carpeta descomprimida. En la
+  web esa dirección redirige a la misma guía, así que allí no cambia nada.

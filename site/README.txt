@@ -277,3 +277,6 @@ December 2026
 - The footer now lists all six guides on three short lines (print, phone,
   browser), each with English and Spanish. On a narrow screen the two links
   stay together, so a line never breaks after the dot.
+- The two browser guide links now end in .html, so they also work when the
+  page is opened from an unzipped folder. On the site that address redirects
+  to the same guide, so nothing changes there.
