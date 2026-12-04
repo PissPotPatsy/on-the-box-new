@@ -317,3 +317,5 @@ December 2026
   there as well, both free and streamed.
 - RTÉjr / Cúla4 has a card too, with its Northern Ireland numbers: Sky
   621 & 624, Sky Glass/Stream 213 & 214.
+- That RTÉjr / Cúla4 card is now two: RTÉjr (2011) on Sky 621 and Sky
+  Glass/Stream 213, and Cúla4 (2023) on Sky 624 and 214.

@@ -322,3 +322,5 @@ Diciembre de 2026
   tarjeta, ambos gratis y en streaming.
 - RTÉjr / Cúla4 tiene tarjeta, con sus números para Irlanda del Norte:
   Sky 621 y 624, Sky Glass/Stream 213 y 214.
+- Esa tarjeta son ahora dos: RTÉjr (2011) en Sky 621 y Sky Glass/Stream
+  213, y Cúla4 (2023) en Sky 624 y 214.
