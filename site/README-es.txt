@@ -306,3 +306,5 @@ Diciembre de 2026
 - El buscador encuentra ahora también canales, no solo películas y
   series: escribe «Cartoon Network» y aparece con sus números y un
   enlace para verlo en directo.
+- Boomerang también tiene tarjeta en la pestaña infantil: Sky 603,
+  Sky Glass/Stream 210, Virgin 730 y NOW.

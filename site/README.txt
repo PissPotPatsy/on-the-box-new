@@ -301,3 +301,5 @@ December 2026
 - The search box finds channels as well as films and shows now: type
   "Cartoon Network" and the channel comes up with its numbers and a
   watch-live link.
+- Boomerang has a card in the Kids tab too, with Sky 603, Sky
+  Glass/Stream 210, Virgin 730 and NOW.
