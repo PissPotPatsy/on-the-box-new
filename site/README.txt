@@ -280,3 +280,7 @@ December 2026
 - The two browser guide links now end in .html, so they also work when the
   page is opened from an unzipped folder. On the site that address redirects
   to the same guide, so nothing changes there.
+- The zip now carries icon-180.png at its top level as well, so the iPhone
+  home-screen icon is found when the page is opened from the folder.
+- Opened from the folder, the "Download the whole page as a zip" button now
+  hides itself, since the zip cannot contain itself. On the site it stays.

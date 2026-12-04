@@ -122,6 +122,7 @@
   .install:hover{background:#e8cd8a}
   .install-hint{margin:8px 0 0;font-size:12px;color:var(--muted)}
   .install-hint[hidden]{display:none}
+  .install-zip[hidden]{display:none}
   .install-zip{margin:16px 0 0;font-size:13px}
   .install-zip a{
     color:var(--brass);font-weight:700;text-decoration:none;
@@ -2621,6 +2622,20 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   addEventListener('appinstalled', hide);
   const mq = matchMedia('(display-mode: standalone)');
   if (mq.addEventListener) mq.addEventListener('change', e => { if (e.matches) hide(); });
+})();
+
+// The download button only makes sense when the zip sits beside the page, as it
+// does on the site. Opened from an unzipped folder there is no zip to get (it
+// cannot contain itself), so drop the dead button and keep the line that tells
+// people the page already works offline.
+(function () {
+  const a = document.getElementById('zipBtn');
+  if (!a) return;
+  const row = a.closest('.install-zip');
+  const drop = () => { if (row) row.hidden = true; };
+  fetch(a.getAttribute('href'), { method: 'HEAD', cache: 'no-store' })
+    .then(r => { if (!r.ok) drop(); })
+    .catch(drop);
 })();
 </script>
 </body>

@@ -285,3 +285,7 @@ Diciembre de 2026
 - Los dos enlaces a las guías de navegador terminan ahora en .html, así que
   también funcionan al abrir la página desde una carpeta descomprimida. En la
   web esa dirección redirige a la misma guía, así que allí no cambia nada.
+- El zip incluye ahora icon-180.png también en su nivel superior, así que el
+  icono de inicio del iPhone se encuentra al abrir la página desde la carpeta.
+- Abierta desde la carpeta, el botón "descargar la página en un zip" se
+  oculta, porque el zip no puede contenerse a sí mismo. En la web se mantiene.
