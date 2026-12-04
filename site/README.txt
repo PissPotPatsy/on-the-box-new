@@ -313,3 +313,5 @@ December 2026
   have cards in the Kids tab as well, each with its Freeview number.
 - The rest of the kids channels now have cards there too: Nick Jr,
   Nicktoons, Disney Jr, BabyTV and CBBC/CBeebies, with their numbers.
+- POP UP (Freeview 207) and Cartoon Classics (Freeview 210) have cards
+  there as well, both free and streamed.

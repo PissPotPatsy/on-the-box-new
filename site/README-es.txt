@@ -318,3 +318,5 @@ Diciembre de 2026
   tienen ya tarjeta en la pestaña infantil, con su número de Freeview.
 - El resto de canales infantiles también: Nick Jr, Nicktoons, Disney Jr,
   BabyTV y CBBC/CBeebies, cada uno con sus números.
+- POP UP (Freeview 207) y Cartoon Classics (Freeview 210) también tienen
+  tarjeta, ambos gratis y en streaming.
