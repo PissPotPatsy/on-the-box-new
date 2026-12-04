@@ -301,3 +301,5 @@ Diciembre de 2026
 - Cartoon Network tiene ahora su propia tarjeta en la pestaña infantil,
   con dónde encontrarlo: Sky 601-602, Virgin 704-705 y NOW, y sus series
   en HBO Max.
+- Cartoonito también tiene su propia tarjeta en la pestaña infantil, con
+  Sky 610, Sky Glass/Stream 211, Virgin 706 y NOW.

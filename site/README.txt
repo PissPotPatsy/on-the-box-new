@@ -296,3 +296,5 @@ December 2026
 - Cartoon Network now has its own card in the Kids tab, saying where to
   find it: Sky 601-602, Virgin 704-705 and NOW, with its shows on
   HBO Max.
+- Cartoonito has a card of its own in the Kids tab too, with Sky 610,
+  Sky Glass/Stream 211, Virgin 706 and NOW.
