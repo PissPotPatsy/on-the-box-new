@@ -1,0 +1,284 @@
+ON THE BOX — una web para saber dónde ver pelis y series en el Reino Unido
+==========================================================================
+
+Qué es
+------
+Una sola página web que responde a una pregunta: ¿qué servicio británico
+tiene la película o la serie que quieres, y dónde ves la tele en directo?
+Todo funciona en el navegador: sin servidor, sin base de datos, sin cuentas y
+sin analítica.
+
+Qué hay en la carpeta
+---------------------
+on-the-box.html         la descarga principal: toda la página en un archivo.
+                        Tócalo y se abre, sin descomprimir y sin instalar nada
+app-manifest.json       la copia que busca el propio archivo on-the-box.html
+guides/                 las guías imprimibles de TV: live-tv-guide.pdf y
+                        live-tv-guide-es.pdf, las mismas dos como webs, y
+                        live-tv-guide-phone.pdf / -es.pdf: una columna,
+                        para leer en el móvil
+on-the-box/             la misma página como carpeta, para publicarla online
+  index.html            toda la página: estructura, estilos y datos
+                        en un archivo
+  manifest.json         permite instalarla como app en el móvil
+  app-manifest.json     el manifiesto al que apunta la página
+  service-worker.js     copia sin conexión y renovación de la caché
+  icon-180.png          iconos para la pantalla de inicio
+  icon-192.png
+  icon-512.png
+  icon-maskable-512.png
+README.txt              la versión en inglés de este archivo
+install-android.png     los pasos de instalación en Android, en una imagen
+install-android-es.png  la misma imagen en español
+README-es.txt           este archivo en español
+
+Cómo usarla
+-----------
+La descarga principal es on-the-box.html. Es toda la página en un solo archivo:
+tócalo donde lo hayas descargado y se abre; no hay que descomprimir ni
+instalar nada, y todo menos los enlaces en vivo funciona sin conexión.
+
+El zip sirve para otras dos cosas. Para publicar la web, sube el contenido de
+on-the-box/ a cualquier alojamiento estático y mantén los nombres de los
+archivos como están: sin servidor, sin base de datos y sin nada que compilar.
+Para instalarla como app, usa la dirección web, como explica la sección de
+instalación: los navegadores solo la ofrecen por HTTPS. También puedes abrir
+on-the-box/index.html directamente desde la carpeta.
+
+Instalarla como app
+-------------------
+Solo se puede instalar desde la dirección web, no desde estos archivos: los
+navegadores no la ofrecen si la página no se sirve por HTTPS. Abre
+https://kitty-tickle-transport-78g9fv.freebuff.site y pulsa el botón
+«Instalar app» de la página o sigue los pasos de tu dispositivo.
+
+Android (Chrome) — se instala como app
+  1. Abre https://kitty-tickle-transport-78g9fv.freebuff.site en Chrome.
+     Escríbela o pégala; no la abras desde un enlace de otra app ni en una
+     pestaña de incógnito.
+  2. Toca el botón dorado «Instalar app» / Install app que hay bajo la
+     introducción (el texto depende del idioma del móvil) y luego «Instalar»
+     / Install en la ventana. Elige esa opción, no «Añadir a pantalla de
+     inicio».
+  3. Ábrela desde el cajón de aplicaciones, no desde un icono del escritorio.
+  4. Para comprobar que es una app de verdad: en Ajustes → Aplicaciones debe
+     aparecer On the Box con el botón Desinstalar.
+
+  Si en Ajustes > Aplicaciones no aparece On the Box, el móvil creó un acceso
+  directo en lugar de una app, y reinstalar no lo cambia. Chrome tampoco
+  instala desde una pestaña de incógnito, por eso el paso 1 pide no usarla.
+  En cualquier caso la página funciona con normalidad (buscador, pestañas,
+  idioma, enlaces y copia sin conexión), y la sección de accesos directos de
+  más abajo es la forma de usarla.
+
+Android (Samsung Internet, Firefox, otros navegadores)
+  Estos crean un acceso directo en la pantalla de inicio en lugar de una app,
+  y el acceso directo vuelve a abrir la web dentro del navegador con su
+  barra de direcciones. Firefox no puede instalar webs: la página te lo dice
+  cuando tocas el botón de instalar. Chrome es el que más probabilidades
+  tiene de crear una app de verdad en vez de un acceso directo.
+
+iPhone y iPad (solo Safari)
+  Chrome y Firefox en iPhone y iPad no pueden instalar webs. Abre la
+  dirección en Safari, toca el botón Compartir y luego «Añadir a pantalla de
+  inicio». Normalmente se abre a pantalla completa desde el icono.
+
+En iPhone y iPad, usa la dirección web en lugar de esta descarga: Safari no
+puede abrir una página que va dentro de un zip.
+
+Windows (Chrome o Edge)
+  Pulsa el icono de instalar del extremo derecho de la barra de direcciones,
+  o abre el menú y elige «Instalar página como app». En Edge es
+  «Aplicaciones», y luego «Instalar este sitio como aplicación». Se abre
+  en su propia ventana y aparece en el menú Inicio.
+
+Acceso directo en la pantalla de inicio (cuando no se puede instalar)
+---------------------------------------------------------------------
+Algunos móviles solo crean un acceso directo en lugar de una app: el icono
+abre la web en el navegador, con la barra de direcciones a la vista. Aun así
+funciona, se actualiza solo y guarda una copia sin conexión en cuanto abres
+la página una vez.
+
+Android (Chrome)
+  1. Abre la misma dirección en Chrome.
+  2. Toca el menú de tres puntos, arriba a la derecha, y luego Añadir a
+     pantalla de inicio.
+  3. Ponle de nombre «On the Box» y guarda.
+  4. Ábrelo desde el icono; carga en una pestaña del navegador.
+
+  En Edge: menú, luego «Añadir al teléfono» y luego «Añadir a pantalla de
+  inicio». En Samsung Internet: menú, luego «Añadir página a» y luego
+  «Pantalla de inicio». Abre la dirección en el navegador, no en una pestaña
+  de incógnito ni desde un enlace de otra app.
+
+iPhone y iPad (Safari)
+  Toca Compartir, luego «Añadir a pantalla de inicio» y luego Añadir. Suele
+  abrirse a pantalla completa; en algunos aparatos se abre con una barra.
+
+Lo que no te ofrece un acceso directo: ni una entrada en Ajustes >
+Aplicaciones, ni un sitio en el cajón de aplicaciones, ni una ventana propia,
+ni que se vea a pantalla completa. Para quitarlo, mantén pulsado el icono y
+bórralo. No deja nada en el móvil.
+
+Una copia abierta desde la carpeta (sin instalar)
+  Muestra la página completa, pero no se puede instalar: ni icono en la
+  pantalla de inicio, ni entrada en el cajón de aplicaciones, ni copia sin
+  conexión. Instálala desde la dirección web.
+
+Idiomas
+-------
+Inglés y español, con los botones EN / ES de arriba. Los títulos, los nombres
+de los canales y sus diales se quedan como están en las listas británicas;
+todo lo demás está traducido, incluidas las tarjetas de los servicios
+gratis.
+
+Qué hay en la página
+--------------------
+- 356 títulos (películas, series, tele infantil, anime y clásicos) con el
+  servicio británico que los tiene y un enlace a justwatch.com/uk para
+  comprobarlo.
+- Tarjetas de suscripción de 14 servicios con los precios «desde» actuales en
+  el Reino Unido.
+- 16 servicios gratis: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
+  Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
+  STV Player, S4C Clic y BFI Player.
+- 191 filas de canales en directo con los diales de Freeview, Sky,
+  Glass/Stream, Virgin y Freesat, más una sección con la guía de tele.
+- Filas de música y vídeos musicales, y qué pone cada canal.
+- Una sección de descargas que explica qué servicios dejan guardar
+  programas sin conexión y en qué aparatos.
+- Indicaciones sobre control parental y un botón para instalar la app que le
+  pide al navegador que la instale cuando puede y, si no, muestra las
+  instrucciones de tu dispositivo.
+
+Notas de precisión
+------------------
+Los precios y los números de canal se comprobaron en diciembre de 2026 en
+las webs de los propios servicios y en listas de canales publicadas. La
+disponibilidad cambia constantemente: por eso cada tarjeta enlaza al
+servicio o a JustWatch, que siempre está al día. Los catálogos gratis, en
+especial, rotan cada mes.
+
+Aquí no se aloja ninguna emisión y no se enlaza nada raro: cada enlace va a
+un servicio británico con licencia o a una cadena.
+
+Actualizaciones
+---------------
+Diciembre de 2026
+- El catálogo tiene ahora un filtro de un toque, «Protagonizadas por mujeres»,
+  junto a «Solo gratis», y otro, «Gratis y protagonizadas por mujeres»,
+  para los 18 títulos que cumplen las dos cosas.
+- Los pasos de instalación escritos en este archivo coinciden ahora palabra
+  por palabra con las dos imágenes de instalación, en los dos idiomas.
+- La redacción de estas notas se ha revisado para que suene a español y no a
+  una traducción del inglés.
+- El código de la web solo cambia en una cosa: Ghosts (BBC, 2019), que está en
+  BBC iPlayer y Netflix, deja el catálogo en 270 títulos.
+- Diez películas de amor se suman al estante de Romance, comprobadas en cada
+  servicio: The Notebook, Before Sunrise, 10 Things I Hate About You, Pretty
+  Woman, The Holiday, Past Lives, Rye Lane, Last Christmas, Crazy Rich Asians
+  y Roman Holiday. El catálogo llega ahora a 302 títulos.
+- Nueve películas para mayores de 18 años se suman a un estante nuevo,
+  Picante, comprobadas en cada servicio: Eyes Wide Shut, Showgirls, The
+  Handmaiden, Fatal Attraction, Unfaithful, Blue Is the Warmest Colour, Cruel
+  Intentions, The Dreamers y The Piano Teacher. El catálogo llega a 311.
+- Doce películas más protagonizadas por mujeres, comprobadas en cada
+  servicio: Kill Bill: Vol. 1, Erin Brockovich, Million Dollar Baby, The Devil
+  Wears Prada, Mean Girls, Bridesmaids, Hidden Figures, Lady Bird, Promising
+  Young Woman, Nomadland, The Favourite y CODA. El catálogo llega a 323.
+- Diez películas más para mayores de 18 en el estante Picante, comprobadas en
+  cada servicio: Crash, Boogie Nights, The Duke of Burgundy, Nymphomaniac
+  Vol. I y Vol. II, Benedetta, Titane, Blue Velvet, Mulholland Drive y Damage.
+  El catálogo llega a 333 títulos.
+- La descarga principal es ahora el archivo único on-the-box.html, que se abre
+  sin descomprimir; el zip queda para publicar la web e instalarla.
+- Doce series más protagonizadas por mujeres, comprobadas en cada servicio:
+  Mare of Easttown, Big Little Lies, Sharp Objects, Unbelievable, Dead to Me,
+  Bad Sisters, I May Destroy You, The Diplomat, Orange Is the New Black,
+  Gilmore Girls, Call the Midwife y Sex and the City. El catálogo llega a 345
+  títulos.
+- La insignia 18 aparece también en las películas de terror que la BBFC
+  clasifica para mayores de 18: The Substance, The Exorcist, The Thing,
+  Midsommar, Scream, Hellraiser, Barbarian, Ready or Not y Evil Dead Rise.
+  El resto del estante es para 15 años y no lleva insignia.
+- Siete películas de romance más y una serie, comprobadas en cada servicio:
+  Sleepless in Seattle, You've Got Mail, Portrait of a Lady on Fire, Moulin
+  Rouge!, Silver Linings Playbook, Palm Springs y Brooklyn, además de Buffy
+  la cazavampiros completa. El catálogo llega a 356 títulos.
+- La insignia 18 aparece también en las 25 series que la BBFC clasifica para
+  mayores de 18, desde The Sopranos, Breaking Bad y Peaky Blinders hasta The
+  White Lotus, The Boys, Sex and the City y The Inbetweeners. Las series con
+  calificación 15 o inferior, como Fleabag y Buffy, no llevan insignia.
+- Film4 +1 se suma a la lista de tele en directo: Freeview 47, Sky 314,
+  Virgin 430 y Freesat 301, comprobados en la guía de canales de Channel 4;
+  no está en Sky Glass ni Sky Stream.
+- La ficha de Buffy indica ahora que incluye las siete temporadas, en los dos
+  idiomas, para que nadie tenga que adivinar si está la serie completa.
+- El estante de Clásicos (todo lo anterior a 1990: 47 títulos, 27 películas y
+  20 series) tiene ahora un botón de descarga. Guarda la lista que estás viendo
+  en un CSV con título, año, género y dónde verlo, que se abre en Excel o
+  Numbers. Los filtros cuentan: con "Solo gratis" se descargan solo los gratis.
+- En el móvil, la descarga de Clásicos ocupa todo el ancho: es una
+  barra encima de las fichas en lugar de una píldora pequeña con hueco al lado.
+  En el ordenador sigue igual.
+- El botón de descarga está ahora en todos los estantes, no solo en Clásicos:
+  cualquier lista filtrada se puede guardar en CSV (los 356 títulos, Películas,
+  Series, Infantil, un género, solo gratis, con mujeres, o una búsqueda). El
+  nombre dice qué parte es: on-the-box-peliculas-comedia-gratis.csv.
+- El botón de descarga está en la barra, junto al buscador, así que sigue a la
+  vista mientras bajas por una lista larga. En el móvil se esconde el texto y
+  queda una flecha grande junto al buscador.
+- La barra fija ahora esquiva el reloj del móvil y el hueco de la cámara cuando
+  la página va como app instalada, así que la flecha de descarga nunca queda
+  bajo la barra de estado. En pantallas sin muesca no cambia nada.
+- How to Lose a Guy in 10 Days (2003) se suma a Romance, comprobada en
+  JustWatch UK: está en Netflix, Prime Video y Paramount+, y la BBFC le da
+  12A. Es cosa de dos, así que no cuenta como protagonizada por mujeres.
+  El catálogo llega a 356 títulos.
+- The Proposal (2009) y 27 Dresses (2008) se suman a Romance, comprobadas en
+  JustWatch UK: The Proposal está en Prime Video y Disney+, 27 Dresses en
+  Disney+, y la BBFC da 12 a las dos. El catálogo llega a 356 títulos.
+- La lista de canales en español vuelve a cuadrar con la inglesa: desde
+  Film4 +1 cada fila mostraba los números del canal siguiente. Ahora los 192
+  canales coinciden, y la guía imprimible de TV (inglés y español) se ha
+  rehecho con esa misma lista.
+- La franja que se queda fija arriba en el móvil ahora solo lleva el buscador
+  y la flecha de descarga, unos 65px en vez de 160: las pestañas bajan con la
+  página en lugar de viajar con la franja. La flecha sigue libre del reloj y
+  del notch, y la franja desaparece en la vista de TV en directo, donde no hay
+  nada que buscar ni descargar.
+- Las pestañas vuelven a viajar en la franja fija, en una sola fila fina que
+  se desliza de lado en el móvil, así que Cine o Series quedan a un toque
+  desde cualquier punto de la página. Con las pestañas la franja mide 113px en
+  un móvil de 320, frente a 65px sin ellas, y baja a 64px en la vista de TV en
+  directo, donde desaparece el buscador.
+- En el móvil las cinco pestañas pasan a Todo, Películas, Series, Infantil y
+  Directo, así que las cinco caben en una pantalla de 320 sin deslizar. En
+  pantallas anchas siguen diciendo Todo, Películas, Series, Infantil y TV en
+  directo y canales.
+- U&DaveJaVu se suma a la lista de TV en directo: U&Dave una hora después y
+  gratis. Freeview 74 (no en todas las zonas), Sky 211 (212 en Gales) y
+  Virgin 327, comprobados en la lista oficial de Freeview y en las guías de
+  canales británicas de noviembre de 2026. No está en Sky Glass/Stream ni en
+  Freesat, y no tiene directo en la app U. Las dos guías imprimibles se han
+  rehecho con él: 193 canales.
+- La zona de instalación ofrece ahora la página entera como descarga zip,
+  junto al botón de instalar, con una línea que explica que, una vez
+  descomprimida, se abre sin conexión en el móvil, la tablet o el navegador
+  de la tele.
+- El archivo suelto on-the-box.html tiene ahora su propia copia del
+  manifiesto de la app en el zip, así que al abrirlo desde la descarga ya no
+  aparece un manifiesto que falta en la consola del navegador.
+- El zip incluye ahora también las guías imprimibles de TV en directo: los
+  PDF en inglés y español y sus dos versiones web, en una carpeta guides.
+- La carpeta guides incluye ahora ediciones para el móvil:
+  live-tv-guide-phone.pdf y live-tv-guide-phone-es.pdf, en una columna A4,
+  para leerlas en el móvil sin desplazar de lado. Las ediciones de impresión
+  no cambian.
+- La vista de TV en directo enlaza ahora las seis guías en la propia página:
+  los PDF de impresión, los PDF para el móvil y las versiones de navegador,
+  en inglés y español. Se sirven desde la web en guides/, además de ir en el zip.
+- El pie de página enumera ahora las seis guías en tres líneas cortas
+  (impresión, móvil, navegador), cada una en inglés y español. En pantallas
+  estrechas los dos enlaces se mantienen juntos, así que ninguna línea
+  empieza por el punto separador.

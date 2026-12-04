@@ -1,0 +1,196 @@
+101 BBC One
+102 BBC Two HD
+103 ITV1 HD
+104 Channel 4 HD
+105 5 HD
+106 Sky One
+107 Sky Witness
+108 Sky Atlantic
+109 U&Alibi
+110 U&Gold
+111 U&Dave
+112 Comedy Central
+113 Sky Comedy
+114 Sky Documentaries
+115 BBC Three
+116 BBC Four
+118 ITV2
+119 ITV3
+120 ITV4
+121 Sky Crime
+122 Sky Arts
+123 Sky History
+124 Sky Nature
+125 Discovery Channel
+126 MTV
+127 Comedy Central Extra
+128 5Star
+129 National Geographic
+130 Challenge
+131 ITV Quiz
+132 U&W
+133 TLC
+134 S4C HD
+135 E4
+136 More4
+137 4seven
+138 E4 Extra
+139 Crime + Investigation
+140 Quest
+141 5USA
+142 Really
+143 U&Drama
+144 Food Network
+145 Sky Sci-Fi
+146 True Crime
+147 True Crime Xtra
+148 Legend
+149 Quest Red
+150 5Drama
+151 Sky Mix
+153 5Action
+154 ID
+155 U&Yesterday
+156 BLAZE
+157 GREAT! TV
+158 Discovery Turbo
+159 DMAX
+161 Discovery History
+162 Animal Planet
+163 MysteryX
+165 NatGeo Wild
+166 U&Eden
+167 Discovery Science
+169 BBC Alba HD
+170 Together TV
+173 PBS America
+178 Travelxp
+180 BBC Scotland
+182 Rewind TV
+301 Sky Cinema Premiere
+302 Sky Cinema Christmas
+303 Sky Cinema Chipmunks
+304 Sky Cinema Family
+305 Disney+ Cinema
+306 Sky Cinema Action
+307 Sky Cinema Greats
+308 Sky Cinema Comedy
+309 Sky Cinema Thriller
+310 Sky Cinema Drama
+311 Sky Cinema Sci-Fi and Horror
+312 Christmas24
+313 Film4
+314 Film4+1
+315 Christmas24+
+316 Legend Xtra
+317 Legend Xtra+1
+318 GREAT! Action
+319 GREAT! Action+1
+320 GREAT! Mystery
+321 GREAT! Mystery+1
+324 Talking Pictures TV
+354 NOW Xmas
+355 NOW 70s
+356 NOW 80s
+357 NOW 90s & 00s
+358 NOW Rock
+401 Sky Sports Main Event UHD
+402 Sky Sports Premier League
+403 Sky Sports Football
+404 Sky Sports+
+405 Sky Sports Cricket
+406 Sky Sports Golf
+407 Sky Sports F1 UHD
+408 Sky Sports Tennis
+409 Sky Sports News
+410 TNT Sports 1
+411 TNT Sports 2
+412 Sky Sports NFL
+413 TNT Sports 3
+414 TNT Sports 4
+415 Sky Sports Racing
+416 Sky Sports Mix
+418 MUTV
+419 Premier Sports 1
+420 Premier Sports 2
+423 LFCTV
+424 Racing TV
+490 TNT Sports Box Office
+491 Sky Sports Box Office
+493 TNT Sports Ultimate
+501 Sky News
+502 Bloomberg
+503 BBC News
+504 BBC Parliament
+505 CNBC Europe
+506 CNN International
+507 NHK World
+508 Euronews
+509 NDTV World
+510 France 24 English
+511 Al Jazeera English
+512 GB News
+513 TRT World
+515 Channels 24
+518 Arirang TV
+601 Cartoon Network
+602 Cartoon Network+1
+603 Boomerang
+604 Nickelodeon
+605 Nick SpongeBob
+606 Nick Jr
+607 CBBC
+608 CBeebies
+609 Sky Kids
+610 Cartoonito
+611 Boomerang+1
+613 Disney Jr
+615 Nickelodeon+1
+619 Nick Jr+1
+621 RTE KIDSjr
+623 BabyTV
+624 Cula4 HD
+660 QVC HD
+661 Must Have Ideas TV
+662 TJC
+663 QVC Beauty
+664 QVC Style HD
+665 Gemporia
+668 Ideal World
+670 Hobby Maker
+675 Cruise1st.tv
+701 B4U Movies
+702 B4U Music
+703 Sony Entertainment TV
+704 Star Bharat
+705 Star Plus
+706 Colors
+707 Zee TV
+708 Zee Cinema
+709 MATV National
+710 Aaj Tak
+712 Colors Rishtey
+713 Colors Cineplex
+714 Sony Max
+715 Star Gold
+716 Sony SAB TV
+717 Sony Max 2
+731 MTA1 World
+732 Hum News
+734 GEO News
+735 ARY World
+736 Islam Channel
+737 GEO TV
+738 Noor TV
+739 IQRA TV
+741 Islam TV
+742 Ahlebait TV
+748 ARY Digital
+751 QTV Religious
+760 PTC Punjabi
+761 Panjab TV
+762 Sikh Channel
+769 Zee Punjabi
+777 Channel S
+788 Sky News Arabia
+790 Colors Gujarati

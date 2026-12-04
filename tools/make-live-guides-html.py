@@ -1,0 +1,123 @@
+"""Printable HTML twins of the live TV guides, built from the same channel data
+as the PDFs so all four files always agree.
+
+Run with: python3 tools/make-live-guides-html.py
+Writes:   files/live-tv-guide.html, files/live-tv-guide-es.html
+"""
+import html
+import json
+
+SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
+PRINTED = {"en": "4 December 2026", "es": "4 de diciembre de 2026"}
+
+TEXT = {
+    "en": dict(
+        lang="en", title="On the Box — Live TV",
+        subtitle=f"United Kingdom — every channel on the live TV list, checked {PRINTED['en']}",
+        lead=f"Where to watch films and telly: {SITE}",
+        channels="Channels and where to find them", music="Music channels",
+        note="Channel numbers change; check the site for the current list.",
+    ),
+    "es": dict(
+        lang="es", title="On the Box — TV en directo",
+        subtitle=("Reino Unido — todos los canales de la lista de TV en directo, "
+                  f"comprobados el {PRINTED['es']}"),
+        lead=f"Dónde ver cine y series: {SITE}",
+        channels="Canales y dónde encontrarlos", music="Canales de música",
+        note="Los números de canal cambian; consulta la web para la lista actual.",
+    ),
+}
+
+CSS = """
+:root { --red:#b3122c; --ink:#14161a; --grey:#5c646f; --hair:#d8d3c6; }
+* { box-sizing: border-box; }
+body { margin:0; padding:26px 22px 40px; background:#faf8f3; color:var(--ink);
+  font:15px/1.4 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.wrap { max-width: 1000px; margin:0 auto; background:#fff; padding:26px 26px 30px;
+  border-top:5px solid var(--red); box-shadow:0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.4px; }
+p.sub { margin:0 0 4px; color:var(--grey); font-size:15px; }
+p.lead { margin:0 0 18px; color:var(--grey); font-size:13px; }
+p.lead a { color:var(--red); }
+h2 { font-size:17px; margin:26px 0 8px; padding-bottom:5px; border-bottom:2px solid var(--red); }
+ul.list { list-style:none; margin:0; padding:0; columns:2; column-gap:34px; }
+ul.list li { break-inside:avoid; padding:5px 0 6px; border-bottom:1px solid var(--hair);
+  display:flex; gap:10px; align-items:baseline; }
+ul.list .name { font-weight:700; font-size:13px; flex:0 0 122px; }
+ul.list .where { color:var(--grey); font-size:12.5px; }
+footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
+  color:var(--grey); font-size:12px; }
+/* One column on a phone: at two columns the rows sit on top of each other
+   below about 600px, so they stack instead - print keeps its two. */
+@media screen and (max-width:600px) {
+  body { padding:14px 12px 28px; }
+  .wrap { padding:18px 16px 22px; }
+  h1 { font-size:24px; }
+  ul.list { columns:1; }
+  ul.list li { display:block; }
+  ul.list .name { font-size:14px; }
+  ul.list .where { display:block; margin-top:2px; font-size:13px; }
+}
+@media print {
+  @page { size:A4; margin:12mm; }
+  body { background:#fff; padding:0; font-size:10pt; }
+  .wrap { box-shadow:none; padding:0; border-top:3px solid var(--red); }
+  h1 { font-size:20pt; }
+  h2 { font-size:11pt; margin:10pt 0 5pt; }
+  ul.list { columns:2; column-gap:8mm; }
+  ul.list li { padding:1.6pt 0; display:block; }
+  ul.list .name { font-size:7.6pt; display:block; }
+  ul.list .where { font-size:7.2pt; display:block; }
+  footer { font-size:7pt; }
+}
+"""
+
+
+def render(lang, channels, music, ch_es, music_es):
+    t = TEXT[lang]
+    es = lang == "es"
+
+    def rows(items):
+        out = []
+        for i, item in enumerate(items):
+            name, where = item[0], item[1]
+            w = ch_es[i] if es else where
+            out.append(
+                '<li><span class="name">%s</span>'
+                '<span class="where">%s</span></li>'
+                % (html.escape(name.replace("\xa0", " ")), html.escape((w or "").replace("\xa0", " ")))
+            )
+        return "\n".join(out)
+
+    return f"""<!doctype html>
+<html lang="{t['lang']}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t['title']}</title>
+<style>{CSS}</style>
+<div class="wrap">
+  <h1>{t['title']}</h1>
+  <p class="sub">{t['subtitle']}</p>
+  <p class="lead">{t['lead']}</p>
+
+  <h2>{t['channels']}</h2>
+  <ul class="list">
+{rows(channels)}
+  </ul>
+
+  <h2>{t['music']}</h2>
+  <ul class="list">
+{rows(music)}
+  </ul>
+
+  <footer>On the Box — {SITE} · {t['note']}</footer>
+</div>
+</html>
+"""
+
+
+data = json.load(open("/tmp/ch-guide.json"))
+for lang, path in (("en", "files/live-tv-guide.html"), ("es", "files/live-tv-guide-es.html")):
+    open(path, "w", encoding="utf-8").write(
+        render(lang, data["ch"], data["music"], data["chEs"], data["musicEs"]))
+    print(path, "written")

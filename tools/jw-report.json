@@ -1,0 +1,6692 @@
+[
+ {
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Dune: Part Two 2024",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Oppenheimer",
+  "year": 2023,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Oppenheimer 2023",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Barbie",
+  "year": 2023,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Barbie 2023",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Everything Everywhere All at Once",
+  "year": 2022,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Everything Everywhere All at Once 2022",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "Curzon"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Parasite",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "ITVX",
+   "MUBI"
+  ],
+  "jwTitle": "Parasite 2019",
+  "jwSub": [
+   "MUBI",
+   "BFI Player",
+   "ITVX",
+   "Amazon Video",
+   "Curzon"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Rakuten TV",
+   "Apple TV Store",
+   "Curzon"
+  ],
+  "jwRawSub": [
+   "MUBI",
+   "BFI Player",
+   "ITVX",
+   "BFI Player Amazon Channel",
+   "MUBI Amazon Channel",
+   "Curzon Amazon Channel",
+   "BFI Player Apple TV Channel",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": [
+   "BFI Player",
+   "Amazon Video",
+   "Curzon"
+  ]
+ },
+ {
+  "title": "The Godfather",
+  "year": 1972,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "The Godfather 1972",
+  "jwSub": [
+   "Prime Video",
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video"
+  ]
+ },
+ {
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Pulp Fiction 1994",
+  "jwSub": [
+   "Prime Video",
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Paramount Plus",
+   "Sky Go",
+   "Paramount+ Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video"
+  ]
+ },
+ {
+  "title": "Inception",
+  "year": 2010,
+  "kind": "movie",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Inception 2010",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "Apple TV",
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "Apple TV",
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "Apple TV Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Apple TV",
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Interstellar",
+  "year": 2014,
+  "kind": "movie",
+  "mine": [
+   "Netflix",
+   "HBO Max"
+  ],
+  "jwTitle": "Interstellar 2014",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "The Dark Knight",
+  "year": 2008,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "The Dark Knight 2008",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Spirited Away",
+  "year": 2001,
+  "kind": "movie",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Spirited Away 2001",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Mad Max: Fury Road",
+  "year": 2015,
+  "kind": "movie",
+  "mine": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "Mad Max: Fury Road 2015",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Top Gun: Maverick",
+  "year": 2022,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Top Gun: Maverick 2022",
+  "jwSub": [
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Paramount+ Amazon Channel"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Spider-Man: Across the Spider-Verse",
+  "year": 2023,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Spider-Man: Across the Spider-Verse 2023",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Get Out",
+  "year": 2017,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Get Out 2017",
+  "jwSub": [
+   "Prime Video",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "BBC iPlayer",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "BBC iPlayer"
+  ]
+ },
+ {
+  "title": "Whiplash",
+  "year": 2014,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Whiplash 2014",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Arrival",
+  "year": 2016,
+  "kind": "movie",
+  "mine": [
+   "Netflix",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "Arrival 2016",
+  "jwSub": [
+   "Netflix",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Sky Go",
+   "Now TV Cinema",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Knives Out",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "Knives Out 2019",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "The Grand Budapest Hotel",
+  "year": 2014,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "The Grand Budapest Hotel 2014",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "La La Land",
+  "year": 2016,
+  "kind": "movie",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "La La Land 2016",
+  "jwSub": [
+   "Netflix",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads",
+   "Lionsgate+ Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "The Shawshank Redemption 1994",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Alien",
+  "year": 1979,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Alien 1979",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Superman",
+  "year": 2025,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Superman 2025",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Sinners",
+  "year": 2025,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Sinners 2025",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "One Battle After Another",
+  "year": 2025,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "One Battle After Another 2025",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Harry Potter and the Philosopher's Stone 2001",
+  "jwSub": [
+   "HBO Max",
+   "ITVX",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "ITVX",
+   "Now TV Cinema",
+   "ITVX Premium",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Harry Potter and the Deathly Hallows: Part 2",
+  "year": 2011,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Harry Potter and the Deathly Hallows: Part 2 2011",
+  "jwSub": [
+   "HBO Max",
+   "ITVX",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "ITVX",
+   "Now TV Cinema",
+   "ITVX Premium",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "The Traitors (UK)",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Traitors: UK 2022",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Slow Horses",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Apple TV"
+  ],
+  "jwTitle": "Slow Horses 2022",
+  "jwSub": [
+   "Apple TV",
+   "Amazon Video",
+   "Prime Video"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Apple TV",
+   "Apple TV Amazon Channel",
+   "Amazon Prime Video"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Prime Video"
+  ]
+ },
+ {
+  "title": "Happy Valley",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Happy Valley 2014",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Line of Duty",
+  "year": 2012,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Line of Duty 2012",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Disney+",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Disney Plus",
+   "Acorn TV",
+   "AcornTV Amazon Channel",
+   "Netflix Standard with Ads",
+   "Acorn TV Apple TV channel",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix",
+   "Disney+",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Peaky Blinders",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Peaky Blinders 2013",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Great British Bake Off",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "The Great British Bake Off 2010",
+  "jwSub": [
+   "Channel 4",
+   "Disney+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Channel 4",
+   "Sky Go",
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Taskmaster",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Taskmaster 2015",
+  "jwSub": [
+   "Channel 4",
+   "Disney+",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Channel 4",
+   "Disney Plus",
+   "Sky Go",
+   "UKTV Play",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+",
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Derry Girls",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Derry Girls 2018",
+  "jwSub": [
+   "Netflix",
+   "Channel 4"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Channel 4",
+   "Sky Go",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Doctor Who",
+  "year": 2005,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Doctor Who 2005",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Crown",
+  "year": 2016,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "The Crown 2016",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "I'm a Celebrity… Get Me Out of Here!",
+  "year": 2002,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "I'm a Celebrity...Get Me Out of Here! 2002",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "STV Player"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Breaking Bad",
+  "year": 2008,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Breaking Bad 2008",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Sopranos",
+  "year": 1999,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "The Sopranos 1999",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Succession",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "Succession 2018",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max",
+   "Now TV",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Last of Us",
+  "year": 2023,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "The Last of Us 2023",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Chernobyl",
+  "year": 2019,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "Chernobyl 2019",
+  "jwSub": [
+   "NOW"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV"
+  ],
+  "lost": [
+   "HBO Max"
+  ],
+  "gained": []
+ },
+ {
+  "title": "The Wire",
+  "year": 2002,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "The Wire 2002",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "True Detective",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "True Detective 2014",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max",
+   "Sky Go",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Bear",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "The Bear 2022",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Shōgun",
+  "year": 2024,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Shōgun 2024",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Only Murders in the Building",
+  "year": 2021,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Only Murders in the Building 2021",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Severance",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Apple TV"
+  ],
+  "jwTitle": "Severance 2022",
+  "jwSub": [
+   "Apple TV",
+   "Amazon Video"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Apple TV",
+   "Apple TV Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Silo",
+  "year": 2023,
+  "kind": "tv",
+  "mine": [
+   "Apple TV"
+  ],
+  "jwTitle": "Silo 2023",
+  "jwSub": [
+   "Apple TV",
+   "Amazon Video"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Apple TV",
+   "Apple TV Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Ted Lasso",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "Apple TV"
+  ],
+  "jwTitle": "Ted Lasso 2020",
+  "jwSub": [
+   "Apple TV",
+   "Amazon Video"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Apple TV",
+   "Apple TV Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Fleabag",
+  "year": 2016,
+  "kind": "tv",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Fleabag 2016",
+  "jwSub": [
+   "Prime Video",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "BBC iPlayer",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "BBC iPlayer"
+  ]
+ },
+ {
+  "title": "Stranger Things",
+  "year": 2016,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Stranger Things 2016",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Black Mirror",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Black Mirror 2011",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Better Call Saul",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Better Call Saul 2015",
+  "jwSub": [
+   "Netflix",
+   "Plex"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads",
+   "Plex Live TV"
+  ],
+  "lost": [],
+  "gained": [
+   "Plex"
+  ]
+ },
+ {
+  "title": "Andor",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Andor 2022",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Office (US)",
+  "year": 2005,
+  "kind": "tv",
+  "mine": [
+   "Netflix",
+   "Disney+"
+  ],
+  "jwTitle": "The Office 2005",
+  "jwSub": [
+   "Netflix",
+   "Disney+",
+   "NOW"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Disney Plus",
+   "Sky Go",
+   "Netflix Standard with Ads",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW"
+  ]
+ },
+ {
+  "title": "Gavin & Stacey",
+  "year": 2007,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Gavin & Stacey 2007",
+  "jwSub": [
+   "BBC iPlayer",
+   "NOW"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW"
+  ]
+ },
+ {
+  "title": "Only Fools and Horses",
+  "year": 1981,
+  "kind": "tv",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Only Fools and Horses 1981",
+  "jwSub": [
+   "ITVX",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "ITVX Premium",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "Fawlty Towers",
+  "year": 1975,
+  "kind": "tv",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Fawlty Towers 1975",
+  "jwSub": [
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Blackadder",
+  "year": 1983,
+  "kind": "tv",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Blackadder 1983",
+  "jwSub": [
+   "ITVX",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "ITVX Premium",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "The Thick of It",
+  "year": 2005,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Thick of It 2005",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "This Country",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "This Country 2017",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Peep Show",
+  "year": 2003,
+  "kind": "tv",
+  "mine": [
+   "Channel 4",
+   "Netflix"
+  ],
+  "jwTitle": "Peep Show 2003",
+  "jwSub": [
+   "Netflix",
+   "Disney+",
+   "Channel 4"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Disney Plus",
+   "Channel 4",
+   "Sky Go",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+"
+  ]
+ },
+ {
+  "title": "The Inbetweeners",
+  "year": 2008,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "The Inbetweeners 2008",
+  "jwSub": [
+   "Channel 4"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Channel 4"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Mortimer & Whitehouse: Gone Fishing",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Mortimer & Whitehouse: Gone Fishing 2018",
+  "jwSub": [
+   "BBC iPlayer",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Channel 4",
+   "Sky Go",
+   "UKTV Play"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "EastEnders",
+  "year": 1985,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "EastEnders 1985",
+  "jwSub": [
+   "BBC iPlayer",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "UKTV Play",
+   "Channel 4",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "Coronation Street",
+  "year": 1960,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "Coronation Street 2010",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "STV Player"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Midsomer Murders",
+  "year": 1997,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "Midsomer Murders 1997",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "STV Player",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Vera",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "Vera 2011",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "STV Player"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Silent Witness",
+  "year": 1996,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Silent Witness 1996",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go",
+   "UKTV Play"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Strictly Come Dancing",
+  "year": 2004,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Strictly Come Dancing 2004",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Chase",
+  "year": 2009,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "The Chase 2009",
+  "jwSub": [],
+  "jwShop": [],
+  "jwRawSub": [],
+  "lost": [
+   "ITVX"
+  ],
+  "gained": []
+ },
+ {
+  "title": "First Dates",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "First Dates 2013",
+  "jwSub": [],
+  "jwShop": [],
+  "jwRawSub": [],
+  "lost": [
+   "Channel 4"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Celebs Go Dating",
+  "year": 2016,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Celebs Go Dating 2016",
+  "jwSub": [
+   "Channel 4",
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Channel 4",
+   "Sky Go",
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Love Is Blind",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Love Is Blind 2020",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Bridgerton",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Bridgerton 2020",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Normal People",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Normal People 2020",
+  "jwSub": [
+   "Disney+",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+"
+  ]
+ },
+ {
+  "title": "One Day",
+  "year": 2024,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "One Day 2024",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Pride & Prejudice",
+  "year": 2005,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Pride & Prejudice 2005",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Notting Hill",
+  "year": 1999,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "Channel 4"
+  ],
+  "jwTitle": "Notting Hill 1999",
+  "jwSub": [
+   "NOW (Sky Cinema)",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema",
+   "Channel 4 Plus"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Love Actually",
+  "year": 2003,
+  "kind": "movie",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Love Actually 2003",
+  "jwSub": [
+   "Prime Video",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Sky Go",
+   "Now TV Cinema",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Bridget Jones's Diary",
+  "year": 2001,
+  "kind": "movie",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Bridget Jones's Diary 2001",
+  "jwSub": [
+   "BBC iPlayer",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "BBC iPlayer",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Four Weddings and a Funeral",
+  "year": 1994,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Four Weddings and a Funeral 1994",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "About Time",
+  "year": 2013,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "About Time 2013",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "When Harry Met Sally",
+  "year": 1989,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "When Harry Met Sally... 1989",
+  "jwSub": [
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "MGM Plus Amazon Channel"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Attack on Titan",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Attack on Titan 2015",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [],
+  "lost": [
+   "Crunchyroll"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Demon Slayer",
+  "year": 2019,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train 2020",
+  "jwSub": [
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel"
+  ],
+  "lost": [
+   "Crunchyroll"
+  ],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Jujutsu Kaisen",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll",
+   "Netflix"
+  ],
+  "jwTitle": "Jujutsu Kaisen 2020",
+  "jwSub": [
+   "Amazon Video",
+   "Prime Video",
+   "Disney+",
+   "Netflix",
+   "Crunchyroll"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel",
+   "Amazon Prime Video",
+   "Disney Plus",
+   "Amazon Prime Video with Ads",
+   "Netflix",
+   "Crunchyroll",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Prime Video",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "My Hero Academia",
+  "year": 2016,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "My Hero Academia 2016",
+  "jwSub": [
+   "Amazon Video",
+   "Netflix",
+   "Crunchyroll",
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel",
+   "Netflix",
+   "Crunchyroll",
+   "Netflix Standard with Ads",
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Netflix",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Spy × Family",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll",
+   "Netflix"
+  ],
+  "jwTitle": "SPY x FAMILY 2022",
+  "jwSub": [
+   "Netflix",
+   "Amazon Video",
+   "Disney+",
+   "Crunchyroll"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Crunchyroll Amazon Channel",
+   "Disney Plus",
+   "Crunchyroll",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Chainsaw Man",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Chainsaw Man 2022",
+  "jwSub": [
+   "Crunchyroll",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Crunchyroll",
+   "Crunchyroll Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Frieren: Beyond Journey's End",
+  "year": 2023,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Frieren: Beyond Journey's End 2023",
+  "jwSub": [
+   "Crunchyroll",
+   "Amazon Video",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Crunchyroll",
+   "Crunchyroll Amazon Channel",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Fullmetal Alchemist: Brotherhood",
+  "year": 2009,
+  "kind": "tv",
+  "mine": [
+   "Netflix",
+   "Crunchyroll"
+  ],
+  "jwTitle": "Fullmetal Alchemist: Brotherhood 2009",
+  "jwSub": [
+   "Netflix",
+   "Amazon Video"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Crunchyroll Amazon Channel",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [
+   "Crunchyroll"
+  ],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Death Note",
+  "year": 2006,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Death Note 2006",
+  "jwSub": [
+   "Netflix",
+   "Crunchyroll",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads",
+   "Crunchyroll",
+   "Crunchyroll Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Crunchyroll",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "One Punch Man",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "One Punch Man: Wanpanman 2015",
+  "jwSub": [
+   "Crunchyroll",
+   "Amazon Video",
+   "Disney+",
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Crunchyroll",
+   "Crunchyroll Amazon Channel",
+   "Disney Plus",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Crunchyroll",
+   "Amazon Video",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Your Name",
+  "year": 2016,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Your Name. 2016",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Akira",
+  "year": 1988,
+  "kind": "movie",
+  "mine": [
+   "Netflix",
+   "Disney+"
+  ],
+  "jwTitle": "Akira 1988",
+  "jwSub": [
+   "Netflix",
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Disney Plus",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Naruto",
+  "year": 2002,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Naruto 2002",
+  "jwSub": [
+   "Netflix",
+   "Crunchyroll",
+   "Amazon Video",
+   "Disney+",
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Crunchyroll",
+   "Crunchyroll Amazon Channel",
+   "Netflix Standard with Ads",
+   "Disney Plus",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix",
+   "Amazon Video",
+   "Disney+",
+   "BBC iPlayer"
+  ]
+ },
+ {
+  "title": "Dragon Ball Z",
+  "year": 1989,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Dragon Ball Z Kai 2009",
+  "jwSub": [
+   "Amazon Video",
+   "Disney+",
+   "Crunchyroll"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel",
+   "Disney Plus",
+   "Crunchyroll"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "One Piece",
+  "year": 1999,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "One Piece 1999",
+  "jwSub": [
+   "Amazon Video",
+   "Disney+",
+   "Netflix",
+   "Crunchyroll",
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel",
+   "Disney Plus",
+   "Sky Go",
+   "Netflix",
+   "Netflix Standard with Ads",
+   "Crunchyroll",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Disney+",
+   "Netflix",
+   "BBC iPlayer"
+  ]
+ },
+ {
+  "title": "Bleach",
+  "year": 2004,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Bleach 2004",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Inuyasha",
+  "year": 2000,
+  "kind": "tv",
+  "mine": [
+   "Tubi"
+  ],
+  "jwTitle": "Inuyasha 2000",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Tubi TV"
+  ],
+  "lost": [
+   "Tubi"
+  ],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "Hunter x Hunter",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "Crunchyroll"
+  ],
+  "jwTitle": "Hunter x Hunter 2011",
+  "jwSub": [
+   "Amazon Video",
+   "Crunchyroll"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Crunchyroll Amazon Channel",
+   "Crunchyroll"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Yu-Gi-Oh! Duel Monsters",
+  "year": 2000,
+  "kind": "tv",
+  "mine": [
+   "Plex"
+  ],
+  "jwTitle": "Yu-Gi-Oh! 2000",
+  "jwSub": [
+   "Prime Video",
+   "Disney+",
+   "Plex",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Disney Plus",
+   "Amazon Prime Video with Ads",
+   "Plex Live TV",
+   "Sky Go",
+   "Crunchyroll Amazon Channel",
+   "Plex"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Disney+",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The White Lotus",
+  "year": 2021,
+  "kind": "tv",
+  "mine": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwTitle": "The White Lotus 2021",
+  "jwSub": [
+   "HBO Max",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max",
+   "Sky Go",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Boys",
+  "year": 2019,
+  "kind": "tv",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "The Boys 2019",
+  "jwSub": [
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads",
+   "Amazon Prime Video Free with Ads",
+   "Amazon MX Player"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video Free",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Yellowstone",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Yellowstone 2018",
+  "jwSub": [
+   "Paramount+",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Friends",
+  "year": 1994,
+  "kind": "tv",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Friends 1994",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Simpsons",
+  "year": 1989,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "The Simpsons 1989",
+  "jwSub": [
+   "Disney+",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus",
+   "Channel 4",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "Brooklyn Nine-Nine",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Brooklyn Nine-Nine 2013",
+  "jwSub": [
+   "Netflix",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Channel 4",
+   "Sky Go",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "Grey's Anatomy",
+  "year": 2005,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Grey's Anatomy 2005",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Goodfellas",
+  "year": 1990,
+  "kind": "movie",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "GoodFellas 1990",
+  "jwSub": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "The Matrix",
+  "year": 1999,
+  "kind": "movie",
+  "mine": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwTitle": "The Matrix 1999",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Forrest Gump",
+  "year": 1994,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Forrest Gump 1994",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "Paramount+",
+   "YouTube"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads",
+   "YouTube Free"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix",
+   "Prime Video",
+   "YouTube"
+  ]
+ },
+ {
+  "title": "Dark",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Dark 2017",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Money Heist",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Money Heist 2017",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Lupin",
+  "year": 2021,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Lupin 2021",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Borgen",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Borgen 2010",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "Rakuten TV",
+   "Plex"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "Rakuten TV",
+   "Plex",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Rakuten TV",
+   "Plex"
+  ]
+ },
+ {
+  "title": "Call My Agent!",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Call My Agent! 2015",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Babylon Berlin",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Babylon Berlin 2017",
+  "jwSub": [
+   "NOW"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Gomorrah",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Gomorra 2014",
+  "jwSub": [
+   "NOW",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV",
+   "Arrow tv Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW"
+  ]
+ },
+ {
+  "title": "The Bridge",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "The Bridge 2011",
+  "jwSub": [
+   "Prime Video",
+   "Rakuten TV",
+   "Plex",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Rakuten TV",
+   "Plex",
+   "Amazon Prime Video with Ads",
+   "Viaplay Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Rakuten TV",
+   "Plex",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Amélie",
+  "year": 2001,
+  "kind": "movie",
+  "mine": [
+   "ITVX",
+   "BFI Player"
+  ],
+  "jwTitle": "Amélie 2001",
+  "jwSub": [
+   "ITVX",
+   "Curzon",
+   "BFI Player"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Curzon"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "Curzon Amazon Channel",
+   "BFI Player Apple TV Channel",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": [
+   "Curzon"
+  ]
+ },
+ {
+  "title": "Pan's Labyrinth",
+  "year": 2006,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Pan's Labyrinth 2006",
+  "jwSub": [
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "STUDIOCANAL PRESENTS Apple TV Channel",
+   "Studiocanal Presents Amazon Channel"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Cinema Paradiso",
+  "year": 1988,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Nuovo Cinema Paradiso 1988",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "Curzon"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Full Monty",
+  "year": 1997,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "The Full Monty 1997",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Bend It Like Beckham",
+  "year": 2002,
+  "kind": "movie",
+  "mine": [
+   "Rakuten TV"
+  ],
+  "jwTitle": "Bend It Like Beckham 2002",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Rakuten TV",
+   "Apple TV Store",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Channel 4 Plus",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "Shaun of the Dead",
+  "year": 2004,
+  "kind": "movie",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Shaun of the Dead 2004",
+  "jwSub": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Hot Fuzz",
+  "year": 2007,
+  "kind": "movie",
+  "mine": [
+   "NOW"
+  ],
+  "jwTitle": "Hot Fuzz 2007",
+  "jwSub": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Billy Elliot",
+  "year": 2000,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Billy Elliot 2000",
+  "jwSub": [],
+  "jwShop": [
+   "Rakuten TV",
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The King's Speech",
+  "year": 2010,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "The King's Speech 2010",
+  "jwSub": [
+   "ITVX",
+   "YouTube",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "YouTube Free",
+   "Lionsgate+ Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX",
+   "YouTube"
+  ]
+ },
+ {
+  "title": "Slumdog Millionaire",
+  "year": 2008,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Slumdog Millionaire 2008",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "HBO Max"
+  ]
+ },
+ {
+  "title": "This Is England",
+  "year": 2006,
+  "kind": "movie",
+  "mine": [
+   "Apple TV Store"
+  ],
+  "jwTitle": "This Is England 2007",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Trainspotting",
+  "year": 1996,
+  "kind": "movie",
+  "mine": [
+   "Channel 4 (from 6 Dec)"
+  ],
+  "jwTitle": "Trainspotting 1996",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "BFI Player",
+   "Curzon"
+  ],
+  "jwRawSub": [],
+  "lost": [
+   "Channel 4 (from 6 Dec)"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Gogglebox",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Gogglebox 2013",
+  "jwSub": [
+   "Channel 4",
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Channel 4",
+   "Netflix",
+   "Sky Go",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix"
+  ]
+ },
+ {
+  "title": "The Great British Sewing Bee",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Great British Sewing Bee 2013",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Pointless",
+  "year": 2009,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Pointless 2009",
+  "jwSub": [
+   "ITVX",
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video",
+   "BBC iPlayer",
+   "Pluto TV",
+   "Plex"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Tubi TV",
+   "Amazon Prime Video",
+   "Amazon Prime Video Free with Ads",
+   "Amazon Prime Video with Ads",
+   "Amazon MX Player",
+   "Sky Go",
+   "BBC iPlayer",
+   "Pluto TV",
+   "Plex Live TV"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX",
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video",
+   "Pluto TV",
+   "Plex"
+  ]
+ },
+ {
+  "title": "Would I Lie to You?",
+  "year": 2007,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Would I Lie to You? 2007",
+  "jwSub": [
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video",
+   "BBC iPlayer",
+   "Channel 4",
+   "Disney+"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Amazon Prime Video",
+   "Amazon Prime Video Free with Ads",
+   "Amazon Prime Video with Ads",
+   "Amazon MX Player",
+   "UKTV Play",
+   "BBC iPlayer",
+   "Channel 4",
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video",
+   "Channel 4",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "QI",
+  "year": 2003,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "QI 2003",
+  "jwSub": [
+   "BBC iPlayer",
+   "Channel 4"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go",
+   "Channel 4",
+   "UKTV Play"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "The Repair Shop",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Repair Shop 2017",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Countryfile",
+  "year": 1988,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Countryfile 1988",
+  "jwSub": [],
+  "jwShop": [],
+  "jwRawSub": [],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Antiques Roadshow",
+  "year": 1979,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Antiques Roadshow 1979",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "UKTV Play"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Some Like It Hot",
+  "year": 1959,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Some Like It Hot 1959",
+  "jwSub": [
+   "Prime Video",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Sky Go",
+   "Now TV Cinema",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "12 Angry Men",
+  "year": 1957,
+  "kind": "movie",
+  "mine": [
+   "Prime Video Free",
+   "YouTube"
+  ],
+  "jwTitle": "12 Angry Men 1957",
+  "jwSub": [
+   "Prime Video",
+   "Prime Video Free",
+   "YouTube",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video Free with Ads",
+   "Amazon Prime Video with Ads",
+   "YouTube Free",
+   "Amazon MX Player"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Apartment",
+  "year": 1960,
+  "kind": "movie",
+  "mine": [
+   "Tubi",
+   "Prime Video Free"
+  ],
+  "jwTitle": "The Apartment 1960",
+  "jwSub": [
+   "Prime Video",
+   "ITVX",
+   "Prime Video Free",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Tubi TV",
+   "Amazon Prime Video Free with Ads",
+   "MUBI Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "Amazon MX Player"
+  ],
+  "lost": [
+   "Tubi"
+  ],
+  "gained": [
+   "Prime Video",
+   "ITVX",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Charade",
+  "year": 1963,
+  "kind": "movie",
+  "mine": [
+   "Pluto TV",
+   "Plex"
+  ],
+  "jwTitle": "Charade 1963",
+  "jwSub": [
+   "Prime Video",
+   "MUBI",
+   "Prime Video Free",
+   "Amazon Video",
+   "Plex",
+   "Pluto TV"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "JustWatch TV Free",
+   "JustWatch TV Plus",
+   "MUBI",
+   "Amazon Prime Video Free with Ads",
+   "MUBI Amazon Channel",
+   "Plex",
+   "Pluto TV",
+   "Amazon Prime Video with Ads",
+   "Bloodstream",
+   "Artiflix",
+   "Amazon MX Player"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "MUBI",
+   "Prime Video Free",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Rocky",
+  "year": 1976,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Rocky 1976",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Terminator",
+  "year": 1984,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "The Terminator 1984",
+  "jwSub": [
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "MGM Plus Amazon Channel"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Groundhog Day",
+  "year": 1993,
+  "kind": "movie",
+  "mine": [
+   "Apple TV Store"
+  ],
+  "jwTitle": "Groundhog Day 1993",
+  "jwSub": [
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Sony Pictures Core Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Clueless",
+  "year": 1995,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Clueless 1995",
+  "jwSub": [
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Rakuten TV",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Point Break",
+  "year": 1991,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Point Break 1991",
+  "jwSub": [
+   "Prime Video",
+   "MUBI",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Rakuten TV",
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "MUBI",
+   "MUBI Amazon Channel",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "MUBI",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Twilight Zone",
+  "year": 1959,
+  "kind": "tv",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "The Twilight Zone 1959",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Star Trek: The Original Series",
+  "year": 1966,
+  "kind": "tv",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Star Trek 1966",
+  "jwSub": [
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Frasier",
+  "year": 1993,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Frasier 1993",
+  "jwSub": [
+   "Paramount+",
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Channel 4",
+   "Sky Go",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Paramount+"
+  ]
+ },
+ {
+  "title": "The Intouchables",
+  "year": 2011,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Intouchables 2011",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Life Is Beautiful",
+  "year": 1997,
+  "kind": "movie",
+  "mine": [
+   "YouTube"
+  ],
+  "jwTitle": "Life Is Beautiful 1997",
+  "jwSub": [
+   "YouTube"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "YouTube Free"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Das Boot",
+  "year": 1981,
+  "kind": "movie",
+  "mine": [
+   "Apple TV Store"
+  ],
+  "jwTitle": "Das Boot 1981",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "La Haine",
+  "year": 1995,
+  "kind": "movie",
+  "mine": [
+   "BFI Player"
+  ],
+  "jwTitle": "La haine 1995",
+  "jwSub": [
+   "BFI Player"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Curzon"
+  ],
+  "jwRawSub": [
+   "BFI Player",
+   "BFI Player Amazon Channel",
+   "BFI Player Apple TV Channel"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Dinner Game",
+  "year": 1998,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "The Dinner Game 1998",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Halloween",
+  "year": 1978,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Halloween 1978",
+  "jwSub": [
+   "BBC iPlayer",
+   "Amazon Video",
+   "Pluto TV"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Shudder",
+   "Shudder Amazon Channel",
+   "Pluto TV"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video",
+   "Pluto TV"
+  ]
+ },
+ {
+  "title": "Longlegs",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Longlegs 2024",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Substance",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Substance 2024",
+  "jwSub": [
+   "Paramount+",
+   "BBC iPlayer",
+   "MUBI",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Rakuten TV",
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "BBC iPlayer",
+   "MUBI",
+   "MUBI Amazon Channel",
+   "Paramount+ Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Paramount+",
+   "MUBI",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Babadook",
+  "year": 2014,
+  "kind": "movie",
+  "mine": [
+   "ITVX",
+   "HBO Max"
+  ],
+  "jwTitle": "The Babadook 2014",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max",
+   "Prime Video Free",
+   "ITVX",
+   "Plex",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Amazon Prime Video Free with Ads",
+   "ITVX",
+   "Plex",
+   "Now TV Cinema",
+   "Icon Film Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "ITVX Premium",
+   "HBO Max",
+   "Amazon MX Player"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Prime Video Free",
+   "Plex",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Exorcist",
+  "year": 1973,
+  "kind": "movie",
+  "mine": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwTitle": "The Exorcist 1973",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Shining",
+  "year": 1980,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "HBO Max"
+  ],
+  "jwTitle": "The Shining 1980",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "The Thing",
+  "year": 1982,
+  "kind": "movie",
+  "mine": [
+   "MUBI"
+  ],
+  "jwTitle": "The Thing 1982",
+  "jwSub": [
+   "MUBI",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "MUBI",
+   "MUBI Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "The Conjuring",
+  "year": 2013,
+  "kind": "movie",
+  "mine": [
+   "Netflix",
+   "HBO Max"
+  ],
+  "jwTitle": "The Conjuring 2013",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "NOW (Sky Cinema)",
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "Now TV Cinema",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Hereditary",
+  "year": 2018,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Hereditary 2018",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Midsommar",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Midsommar 2019",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Us",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "Us 2019",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "It",
+  "year": 2017,
+  "kind": "movie",
+  "mine": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwTitle": "It 2017",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix",
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Sinister",
+  "year": 2012,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "HBO Max"
+  ],
+  "jwTitle": "Sinister 2012",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "Lionsgate+ Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Insidious",
+  "year": 2011,
+  "kind": "movie",
+  "mine": [
+   "Netflix",
+   "HBO Max"
+  ],
+  "jwTitle": "Insidious 2011",
+  "jwSub": [
+   "Netflix",
+   "HBO Max",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "HBO Max Amazon Channel",
+   "Netflix Standard with Ads",
+   "HBO Max",
+   "Fifty cent Action Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Scream",
+  "year": 1996,
+  "kind": "movie",
+  "mine": [
+   "Paramount+"
+  ],
+  "jwTitle": "Scream 1996",
+  "jwSub": [
+   "Paramount+"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "A Nightmare on Elm Street",
+  "year": 1984,
+  "kind": "movie",
+  "mine": [
+   "Prime Video"
+  ],
+  "jwTitle": "A Nightmare on Elm Street 1984",
+  "jwSub": [
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Descent",
+  "year": 2005,
+  "kind": "movie",
+  "mine": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwTitle": "The Descent 2005",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "BFI Player"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "BFI Player Apple TV Channel",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)",
+   "BFI Player"
+  ]
+ },
+ {
+  "title": "Hellraiser",
+  "year": 1987,
+  "kind": "movie",
+  "mine": [
+   "MUBI"
+  ],
+  "jwTitle": "Hellraiser 1987",
+  "jwSub": [
+   "MUBI",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "MUBI",
+   "Shudder",
+   "Arrow Video Amazon Channel",
+   "MUBI Amazon Channel",
+   "Shudder Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Barbarian",
+  "year": 2022,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Barbarian 2022",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Woman in Black",
+  "year": 2012,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "HBO Max"
+  ],
+  "jwTitle": "The Woman in Black 2012",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Ready or Not",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Ready or Not 2019",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Rakuten TV",
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Evil Dead Rise",
+  "year": 2023,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "HBO Max"
+  ],
+  "jwTitle": "Evil Dead Rise 2023",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "Studiocanal Presents Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Nosferatu",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Nosferatu 2024",
+  "jwSub": [
+   "Netflix",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Now TV Cinema",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Alien: Romulus",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "Alien: Romulus 2024",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Final Destination: Bloodlines",
+  "year": 2025,
+  "kind": "movie",
+  "mine": [
+   "NOW",
+   "HBO Max"
+  ],
+  "jwTitle": "Final Destination Bloodlines 2025",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "28 Days Later",
+  "year": 2002,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "28 Days Later 2002",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Nope",
+  "year": 2022,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Nope 2022",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Talk to Me",
+  "year": 2023,
+  "kind": "movie",
+  "mine": [
+   "Amazon Video"
+  ],
+  "jwTitle": "Talk to Me 2023",
+  "jwSub": [
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "Channel 4"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 4"
+  ]
+ },
+ {
+  "title": "Inside No. 9",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Inside No. 9 2014",
+  "jwSub": [
+   "BBC iPlayer",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "Now TV"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW"
+  ]
+ },
+ {
+  "title": "Interview with the Vampire",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Interview with the Vampire 2022",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Yellowjackets",
+  "year": 2021,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "Yellowjackets 2021",
+  "jwSub": [
+   "Paramount+",
+   "ITVX",
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads",
+   "ITVX",
+   "ITVX Premium",
+   "Amazon Prime Video"
+  ],
+  "lost": [],
+  "gained": [
+   "Paramount+",
+   "Prime Video"
+  ]
+ },
+ {
+  "title": "The Haunting of Hill House",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "The Haunting of Hill House 2018",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Midnight Mass",
+  "year": 2021,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Midnight Mass 2021",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Fall of the House of Usher",
+  "year": 2023,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "The Fall of the House of Usher 2023",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Guillermo del Toro's Cabinet of Curiosities",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Guillermo del Toro's Cabinet of Curiosities 2022",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Wednesday",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "Netflix"
+  ],
+  "jwTitle": "Wednesday 2022",
+  "jwSub": [
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "American Horror Story",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "American Horror Story 2011",
+  "jwSub": [
+   "Disney+"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Disney Plus"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Walking Dead",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "Disney+"
+  ],
+  "jwTitle": "The Walking Dead 2010",
+  "jwSub": [
+   "Prime Video",
+   "Disney+",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "Disney Plus",
+   "Sky Go",
+   "Now TV",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "NOW"
+  ]
+ },
+ {
+  "title": "Supernatural",
+  "year": 2005,
+  "kind": "tv",
+  "mine": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwTitle": "Supernatural 2005",
+  "jwSub": [
+   "Prime Video",
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Amazon Prime Video",
+   "HBO Max Amazon Channel",
+   "Amazon Prime Video with Ads",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "FROM",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "NOW",
+   "Netflix"
+  ],
+  "jwTitle": "FROM 2022",
+  "jwSub": [
+   "NOW",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Bluey",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Bluey 2018",
+  "jwSub": [
+   "Disney+",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Disney Plus",
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Hey Duggee",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Hey Duggee 2014",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Octonauts",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Octonauts 2010",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Bing",
+  "year": 2014,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Bing 2014",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "Disney+",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Amazon Prime Video",
+   "Disney Plus",
+   "Netflix Kids",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video with Ads",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video",
+   "Disney+"
+  ]
+ },
+ {
+  "title": "Go Jetters",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Go Jetters 2015",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Sarah & Duck",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Sarah & Duck 2013",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Numberblocks",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Numberblocks 2017",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Something Special",
+  "year": 2004,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Something Special 2007",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "In the Night Garden",
+  "year": 2007,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "In the Night Garden 2007",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Teletubbies",
+  "year": 1997,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Teletubbies 1997",
+  "jwSub": [
+   "Plex",
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Plex",
+   "Amazon Prime Video",
+   "Amazon Prime Video Free with Ads",
+   "Amazon Prime Video with Ads",
+   "Hopster Amazon Channel",
+   "Kidstream Amazon Channel"
+  ],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": [
+   "Plex",
+   "Prime Video",
+   "Prime Video Free",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Fireman Sam",
+  "year": 1987,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Fireman Sam 1987",
+  "jwSub": [
+   "BBC iPlayer",
+   "Channel 5",
+   "Paramount+",
+   "Prime Video",
+   "Amazon Video",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "5",
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads",
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads",
+   "Hopster Amazon Channel",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Channel 5",
+   "Paramount+",
+   "Prime Video",
+   "Amazon Video",
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Postman Pat: Special Delivery Service",
+  "year": 2008,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Postman Pat: Special Delivery Service 2008",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Peter Rabbit",
+  "year": 2012,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Peter Rabbit 2018",
+  "jwSub": [
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema",
+   "Sony Pictures Core Amazon Channel"
+  ],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": [
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Swashbuckle",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Swashbuckle 2013",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Topsy and Tim",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Topsy and Tim 2013",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "JoJo & Gran Gran",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "JoJo & Gran Gran 2020",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Andy's Safari Adventures",
+  "year": 2018,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Andy's Safari Adventures 2018",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Grace's Amazing Machines",
+  "year": 2019,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Grace's Amazing Machines 2019",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Yakka Dee!",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Yakka Dee! 2017",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Raa Raa the Noisy Lion",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Raa Raa the Noisy Lion 2011",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Old Jack's Boat",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Old Jack's Boat 2013",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Balamory",
+  "year": 2002,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Balamory 2002",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Chuggington",
+  "year": 2008,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Chuggington 2008",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Bob the Builder",
+  "year": 1998,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Bob the Builder 1999",
+  "jwSub": [
+   "BBC iPlayer",
+   "ITVX"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "ITVX",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "Horrible Histories",
+  "year": 2009,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Horrible Histories 2009",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Danger Mouse",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Danger Mouse 2015",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "ITVX",
+   "Netflix Kids",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "Shaun the Sheep",
+  "year": 2007,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Shaun the Sheep 2007",
+  "jwSub": [
+   "BBC iPlayer",
+   "Disney+",
+   "Prime Video",
+   "Amazon Video",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Disney Plus",
+   "Sky Go",
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads",
+   "Kidstream Amazon Channel",
+   "Netflix",
+   "Netflix Kids",
+   "Netflix Standard with Ads",
+   "Hopster Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "Disney+",
+   "Prime Video",
+   "Amazon Video",
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Deadly 60",
+  "year": 2009,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Deadly 60 2009",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Newsround",
+  "year": 1972,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Newsround 1972",
+  "jwSub": [],
+  "jwShop": [],
+  "jwRawSub": [],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Operation Ouch!",
+  "year": 2012,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Operation Ouch! 2012",
+  "jwSub": [
+   "BBC iPlayer",
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Prime Video"
+  ]
+ },
+ {
+  "title": "Blue Peter",
+  "year": 1958,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Blue Peter 1958",
+  "jwSub": [],
+  "jwShop": [],
+  "jwRawSub": [],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "The Next Step",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Next Step 2013",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Hetty Feather",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Hetty Feather 2015",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Malory Towers",
+  "year": 2020,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "Malory Towers 2020",
+  "jwSub": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Netflix",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Dodger",
+  "year": 2022,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Dodger 2022",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Worst Witch",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Netflix"
+  ],
+  "jwTitle": "The Worst Witch 2017",
+  "jwSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "BBC iPlayer",
+   "Netflix Standard with Ads",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": [
+   "ITVX"
+  ]
+ },
+ {
+  "title": "The Story of Tracy Beaker",
+  "year": 2002,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Story of Tracy Beaker 2002",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Dennis & Gnasher Unleashed!",
+  "year": 2017,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Dennis & Gnasher Unleashed! 2017",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Scooby-Doo and Guess Who?",
+  "year": 2019,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Scooby-Doo and Guess Who? 2019",
+  "jwSub": [],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Sky Go"
+  ],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "Grizzy and the Lemmings",
+  "year": 2015,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Grizzy & the Lemmings 2016",
+  "jwSub": [
+   "Netflix",
+   "Prime Video",
+   "BBC iPlayer",
+   "HBO Max",
+   "ITVX",
+   "Plex"
+  ],
+  "jwShop": [],
+  "jwRawSub": [
+   "Netflix",
+   "Sky Go",
+   "Netflix Kids",
+   "Netflix Standard with Ads",
+   "Amazon Prime Video",
+   "Amazon Prime Video with Ads",
+   "BBC iPlayer",
+   "HBO Max Amazon Channel",
+   "ITVX",
+   "Plex Live TV",
+   "ITVX Premium",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix",
+   "Prime Video",
+   "HBO Max",
+   "ITVX",
+   "Plex"
+  ]
+ },
+ {
+  "title": "The Amazing World of Gumball",
+  "year": 2011,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "HBO Max"
+  ],
+  "jwTitle": "The Amazing World of Gumball 2011",
+  "jwSub": [
+   "HBO Max",
+   "Netflix",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "HBO Max",
+   "Netflix",
+   "BBC iPlayer",
+   "Netflix Standard with Ads"
+  ],
+  "lost": [],
+  "gained": [
+   "Netflix"
+  ]
+ },
+ {
+  "title": "Teen Titans Go!",
+  "year": 2013,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Teen Titans Go! 2013",
+  "jwSub": [
+   "Netflix",
+   "HBO Max",
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "Sky Go",
+   "Netflix Kids",
+   "Netflix Standard with Ads",
+   "HBO Max Amazon Channel",
+   "HBO Max",
+   "ITVX",
+   "ITVX Premium"
+  ],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": [
+   "Netflix",
+   "HBO Max",
+   "ITVX"
+  ]
+ },
+ {
+  "title": "Adventure Time",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Adventure Time 2010",
+  "jwSub": [
+   "HBO Max",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max",
+   "Sky Go",
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": [
+   "HBO Max"
+  ]
+ },
+ {
+  "title": "Regular Show",
+  "year": 2010,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "HBO Max"
+  ],
+  "jwTitle": "Regular Show 2010",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "HBO Max"
+  ],
+  "lost": [
+   "BBC iPlayer"
+  ],
+  "gained": []
+ },
+ {
+  "title": "SpongeBob SquarePants",
+  "year": 1999,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "SpongeBob SquarePants 1999",
+  "jwSub": [
+   "Paramount+",
+   "Netflix",
+   "BBC iPlayer",
+   "Channel 5"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Paramount Plus",
+   "Paramount+ Amazon Channel",
+   "Paramount Plus Apple TV channel",
+   "Paramount Plus Premium",
+   "Paramount Plus Basic with Ads",
+   "Sky Go",
+   "Netflix",
+   "Netflix Standard with Ads",
+   "BBC iPlayer",
+   "5"
+  ],
+  "lost": [],
+  "gained": [
+   "Paramount+",
+   "Netflix",
+   "Channel 5"
+  ]
+ },
+ {
+  "title": "The Gruffalo",
+  "year": 2009,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Gruffalo 2009",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Room on the Broom",
+  "year": 2012,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Room on the Broom 2012",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Stick Man",
+  "year": 2015,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Stick Man 2015",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Zog",
+  "year": 2018,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Zog 2018",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Highway Rat",
+  "year": 2017,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Highway Rat 2017",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Superworm",
+  "year": 2021,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Superworm 2021",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Tiddler",
+  "year": 2024,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Tiddler 2024",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Snail and the Whale",
+  "year": 2019,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "The Snail and the Whale 2019",
+  "jwSub": [
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Shaun the Sheep Movie",
+  "year": 2015,
+  "kind": "movie",
+  "mine": [
+   "BBC iPlayer"
+  ],
+  "jwTitle": "Shaun the Sheep Movie 2015",
+  "jwSub": [
+   "BBC iPlayer",
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video",
+   "BFI Player"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "BBC iPlayer",
+   "STUDIOCANAL PRESENTS Apple TV Channel",
+   "Now TV Cinema",
+   "Studiocanal Presents Amazon Channel"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)",
+   "Amazon Video"
+  ]
+ },
+ {
+  "title": "Casablanca",
+  "year": 1942,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Casablanca 1943",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Gone with the Wind",
+  "year": 1939,
+  "kind": "movie",
+  "mine": [
+   "HBO Max"
+  ],
+  "jwTitle": "Gone with the Wind 1939",
+  "jwSub": [
+   "HBO Max"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Wizard of Oz",
+  "year": 1939,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "The Wizard of Oz 1939",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Sky Go",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Singin' in the Rain",
+  "year": 1952,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "Singin' in the Rain 1952",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "2001: A Space Odyssey",
+  "year": 1968,
+  "kind": "movie",
+  "mine": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "2001: A Space Odyssey 1968",
+  "jwSub": [
+   "HBO Max",
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Rakuten TV",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "HBO Max Amazon Channel",
+   "Now TV Cinema",
+   "HBO Max"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "kind": "movie",
+  "mine": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwTitle": "It's a Wonderful Life 1946",
+  "jwSub": [
+   "NOW (Sky Cinema)"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store",
+   "Rakuten TV"
+  ],
+  "jwRawSub": [
+   "Sky Go",
+   "Now TV Cinema"
+  ],
+  "lost": [],
+  "gained": [
+   "NOW (Sky Cinema)"
+  ]
+ },
+ {
+  "title": "Inspector Morse",
+  "year": 1987,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "Inspector Morse 1987",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Agatha Christie's Poirot",
+  "year": 1989,
+  "kind": "tv",
+  "mine": [
+   "ITVX",
+   "Netflix"
+  ],
+  "jwTitle": "Poirot 1989",
+  "jwSub": [
+   "Netflix",
+   "ITVX"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "Netflix",
+   "ITVX",
+   "Netflix Standard with Ads",
+   "ITVX Premium",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "The Sweeney",
+  "year": 1975,
+  "kind": "tv",
+  "mine": [
+   "ITVX"
+  ],
+  "jwTitle": "The Sweeney 1975",
+  "jwSub": [
+   "ITVX"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Father Ted",
+  "year": 1995,
+  "kind": "tv",
+  "mine": [
+   "Channel 4"
+  ],
+  "jwTitle": "Father Ted 1995",
+  "jwSub": [
+   "Channel 4"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Channel 4",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Yes Minister",
+  "year": 1980,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "Channel 4"
+  ],
+  "jwTitle": "Yes Minister 1980",
+  "jwSub": [
+   "Channel 4",
+   "BBC iPlayer"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "Channel 4",
+   "Sky Go",
+   "BBC iPlayer",
+   "UKTV Play"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Porridge",
+  "year": 1974,
+  "kind": "tv",
+  "mine": [
+   "BBC iPlayer",
+   "NOW"
+  ],
+  "jwTitle": "Porridge 1974",
+  "jwSub": [
+   "BBC iPlayer",
+   "NOW"
+  ],
+  "jwShop": [
+   "Amazon Video",
+   "Apple TV Store"
+  ],
+  "jwRawSub": [
+   "BBC iPlayer",
+   "Now TV",
+   "Sky Go"
+  ],
+  "lost": [],
+  "gained": []
+ },
+ {
+  "title": "Auf Wiedersehen, Pet",
+  "year": 1983,
+  "kind": "tv",
+  "mine": [
+   "Prime Video",
+   "ITVX"
+  ],
+  "jwTitle": "Auf Wiedersehen, Pet 1983",
+  "jwSub": [
+   "ITVX",
+   "Prime Video"
+  ],
+  "jwShop": [
+   "Apple TV Store",
+   "Amazon Video"
+  ],
+  "jwRawSub": [
+   "ITVX",
+   "ITVX Premium",
+   "Amazon Prime Video",
+   "Sky Go",
+   "Amazon Prime Video with Ads"
+  ],
+  "lost": [],
+  "gained": []
+ }
+]

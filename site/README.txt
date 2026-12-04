@@ -1,0 +1,279 @@
+ON THE BOX — a where-to-watch page for the UK
+=============================================
+
+What this is
+------------
+A single-page website that answers one question: which UK service has the
+film or series you want, and where do you watch live telly? Everything runs
+in the browser — no server, no database, no accounts, no analytics.
+
+What's in the folder
+--------------------
+on-the-box.html         the main download: the whole page in one file. Tap it
+                        and it opens, with no unzipping and nothing to install
+app-manifest.json       the copy the single on-the-box.html file looks for
+guides/                 the printable live TV guides: live-tv-guide.pdf and
+                        live-tv-guide-es.pdf, the same two as web pages, and
+                        live-tv-guide-phone.pdf / -es.pdf: one column, for a
+                        phone screen
+on-the-box/             the same page as a folder, for putting the site online
+  index.html            the whole page: markup, styles and data in one file
+  manifest.json         makes it installable as an app on a phone
+  app-manifest.json     the manifest the page points at
+  service-worker.js     offline support / cache refresh
+  icon-180.png          home-screen icons
+  icon-192.png
+  icon-512.png
+  icon-maskable-512.png
+README.txt              this file
+install-android.png     the Android install steps as a picture for your phone
+install-android-es.png  the same picture in Spanish
+README-es.txt           this file in Spanish
+
+How to use it
+-------------
+The main download is on-the-box.html. It is the whole page in one file: tap it
+where it downloaded and it opens - nothing to unzip, nothing to install, and
+everything except the live links works without a connection.
+
+The zip is for two other jobs. To put the site online, upload the contents of
+on-the-box/ to any static host, keeping the file names as they are: no server,
+no database, nothing to build. To install it as an app, use the live web
+address, as the install section explains - browsers only offer that over
+HTTPS. You can also open on-the-box/index.html straight from the folder.
+
+Installing it as an app
+-----------------------
+Installing only works from the live web address, not from these files:
+browsers won't offer it unless the page is served over HTTPS. Open
+https://kitty-tickle-transport-78g9fv.freebuff.site and either press the
+"Install app" button on the page or follow the steps for your device.
+
+Android (Chrome) - installs as an app
+  1. Open https://kitty-tickle-transport-78g9fv.freebuff.site in Chrome. Type
+     or paste it; don't open it from a link inside another app, and not in a
+     private tab.
+  2. Tap the gold Install app / «Instalar app» button under the intro (the
+     label follows the phone's language), then Install / «Instalar» in the
+     sheet. Choose that, not "Add to Home screen".
+  3. Open it from the app drawer, not a home-screen icon.
+  4. To be sure it is a real app: Settings → Apps should list On the Box with
+     an Uninstall button.
+
+  If Settings > Apps has no On the Box entry, the phone made a shortcut
+  rather than an app, and reinstalling won't change that. Chrome also won't
+  install from a private tab, which is why step 1 says not to use one. Either
+  way the page works normally - search, tabs, language, links and the offline
+  copy - and the shortcut section below is the way to use it.
+
+Android (Samsung Internet, Firefox, other browsers)
+  These make a home-screen shortcut rather than an installed app, and the
+  shortcut reopens the site inside the browser with its address bar. Firefox
+  can't install websites at all; the page says so when you tap its button.
+  Chrome is the one most likely to create a real app rather than a shortcut.
+
+iPhone and iPad (Safari only)
+  Chrome and Firefox on iPhone and iPad can't install sites. Open the address
+  in Safari, tap the Share button, then "Add to Home Screen". It usually
+  opens full screen from the home-screen icon.
+
+On iPhone and iPad, use the live address rather than this download: Safari
+can't open a page from inside a zip file.
+
+Windows (Chrome or Edge)
+  Click the install icon at the right-hand end of the address bar, or open the
+  menu and choose "Install page as app" (Edge: "Apps", then "Install this site
+  as an app"). It opens in its own window and gets a Start menu entry.
+
+Home-screen shortcut (when installing isn't available)
+------------------------------------------------------
+Some phones only make a shortcut rather than an installed app: the icon opens
+the site in the browser, with the address bar showing. It still works, still
+updates itself, and still keeps an offline copy once the page has been opened.
+
+Android (Chrome)
+  1. Open the same address in Chrome.
+  2. Tap the three-dot menu at the top right, then Add to Home screen.
+  3. Name it "On the Box" and save.
+  4. Open it from the icon; it loads in a browser tab.
+
+  On Edge: menu, then "Add to phone", then "Add to Home screen". On Samsung
+  Internet: menu, then "Add page to", then "Home screen". Open the address in
+  the browser itself, not in a private tab and not from a link inside another
+  app.
+
+iPhone and iPad (Safari)
+  Tap Share, then "Add to Home Screen", then Add. It usually opens full
+  screen; on a few devices it opens with a bar instead.
+
+What a shortcut doesn't give you: an entry in Settings > Apps, a place in the
+app drawer, its own window, or the full-screen look. To remove it, long-press
+the icon and delete it. Nothing is left behind on the phone.
+
+A copy opened straight from the folder (no install)
+  It shows the full page, but can't be installed: no home-screen icon, no app
+  drawer entry, and no offline copy. Install from the live address instead.
+
+Languages
+---------
+English and Spanish, switched with the EN / ES buttons at the top. Titles,
+channel names and channel positions stay as they are in the UK listings;
+everything else is translated, including the free-service cards.
+
+What's on the page
+------------------
+- 356 catalogue titles (films, series, kids' TV, anime, classics) with the
+  UK service that has them and a link to justwatch.com/uk to check.
+- Subscription cards for 14 services with current UK "from" prices.
+- 16 free services: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
+  Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
+  STV Player, S4C Clic and BFI Player.
+- 191 live channel rows with Freeview, Sky, Glass/Stream, Virgin and Freesat
+  numbers, plus a live TV guide section.
+- Music and music-video rows, and what each channel plays.
+- A downloads section explaining which services let you save programmes
+  offline and on what devices.
+- Parental-control pointers, plus an install-as-app button that asks the
+  browser to install where it can and otherwise shows instructions for your
+  device.
+
+Accuracy notes
+--------------
+Prices and channel numbers were checked in December 2026 against the
+services' own websites and published channel lists. Availability moves
+around constantly — that's why every card links out to the service or to
+JustWatch, which is the live source of truth. Free catalogues in particular
+rotate monthly.
+
+No streams are hosted here and nothing dodgy is linked: every link points at
+a licensed British service or a broadcaster.
+
+Updates
+-------
+December 2026
+- The catalogue now has a one-tap “Led by women” filter, next to “Free to
+  watch only”, and a “Free and led by women” switch for the 18 titles
+  that are both. The genre counts follow whichever filters are on.
+- The install steps written in this file now match the two install pictures
+  word for word, in both languages.
+- The Spanish notes were rewritten to read as Spanish rather than as a
+  translation of the English.
+- The site itself is unchanged apart from one addition: Ghosts (BBC, 2019),
+  which is on BBC iPlayer and Netflix, brings the catalogue to 270 titles.
+- Vigil (BBC, 2021) is in there as well: all three series are free on BBC
+  iPlayer.
+- Killing Eve (BBC, 2018) joins them: all four series are free on BBC iPlayer,
+  and it is also on Netflix and Disney+.
+- Broadchurch (ITV, 2013) is in too: free with ads on ITVX, and also on Netflix
+  and Disney+.
+- Twenty more titles, checked against each service: five action films (John
+  Wick, Mission: Impossible - Fallout, The Batman, Baby Driver, Heat), five
+  science fiction (Blade Runner 2049, The Martian, Tenet, The Expanse,
+  Fallout), five anime (Vinland Saga, Solo Leveling, Dandadan, Delicious in
+  Dungeon, Blue Lock) and five led by women (Wicked, Poor Things, The
+  Handmaid's Tale, The Queen's Gambit, Maid).
+- Ten love films join the Romance shelf, each checked against the services:
+  The Notebook, Before Sunrise, 10 Things I Hate About You, Pretty Woman,
+  The Holiday, Past Lives, Rye Lane, Last Christmas, Crazy Rich Asians and
+  Roman Holiday. The catalogue is now 302 titles.
+- Nine 18-rated films join a new Steamy shelf, each checked against the
+  services: Eyes Wide Shut, Showgirls, The Handmaiden, Fatal Attraction,
+  Unfaithful, Blue Is the Warmest Colour, Cruel Intentions, The Dreamers and
+  The Piano Teacher. The catalogue is now 311 titles.
+- Twelve more films led by women, each checked against the services: Kill
+  Bill: Vol. 1, Erin Brockovich, Million Dollar Baby, The Devil Wears Prada,
+  Mean Girls, Bridesmaids, Hidden Figures, Lady Bird, Promising Young Woman,
+  Nomadland, The Favourite and CODA. The catalogue is now 323 titles.
+- Ten more 18-rated films on the Steamy shelf, each checked against the
+  services: Crash, Boogie Nights, The Duke of Burgundy, Nymphomaniac Vol. I
+  and Vol. II, Benedetta, Titane, Blue Velvet, Mulholland Drive and Damage.
+  The catalogue is now 333 titles.
+- The main download is now the single on-the-box.html file, which opens
+  without unzipping; the zip is kept for hosting and installing.
+- Twelve more series led by women, checked against the services: Mare of
+  Easttown, Big Little Lies, Sharp Objects, Unbelievable, Dead to Me, Bad
+  Sisters, I May Destroy You, The Diplomat, Orange Is the New Black, Gilmore
+  Girls, Call the Midwife and Sex and the City. The catalogue is now 345
+  titles.
+- The small 18 badge now also sits on the horror films the BBFC rates 18:
+  The Substance, The Exorcist, The Thing, Midsommar, Scream, Hellraiser,
+  Barbarian, Ready or Not and Evil Dead Rise. The rest of the shelf is 15 and
+  carries no badge.
+- Seven more romance films and one series, each checked against the services:
+  Sleepless in Seattle, You've Got Mail, Portrait of a Lady on Fire, Moulin
+  Rouge!, Silver Linings Playbook, Palm Springs and Brooklyn, plus the whole
+  of Buffy the Vampire Slayer. The catalogue is now 356 titles.
+- The 18 badge now also sits on the 25 series the BBFC rates 18, from The
+  Sopranos, Breaking Bad, Peaky Blinders and The Wire's shelf-mates to The
+  White Lotus, The Boys, Sex and the City and The Inbetweeners. Series the
+  BBFC passes at 15 or lower, such as Fleabag and Buffy, carry no badge.
+- Film4 +1 joins the live TV list: Freeview 47, Sky 314, Virgin 430 and
+  Freesat 301, checked on Channel 4's own channel guide; it is not carried on
+  Sky Glass or Sky Stream.
+- The Buffy card now says it covers all seven seasons, in both languages, so
+  nobody has to guess whether it is the whole run.
+- The Classics shelf (everything from before 1990: 47 titles, 27 films and 20
+  series) now has a download button. It saves the list you are looking at as a
+  CSV with title, year, genre and where to watch, which opens in Excel or
+  Numbers. Filters apply, so "Free to watch only" downloads just the free ones.
+- On a phone the Classics download now runs the full width of the column, so it
+  is a proper bar above the cards instead of a small pill with empty space
+  beside it. On a computer it stays a small button.
+- The download button now sits on every shelf, not just Classics, so any list
+  you have filtered to can leave as a CSV: all 356 titles, Films, Telly, Kids,
+  one genre, free only, led by women, or a search. The file name says which
+  slice it is, e.g. on-the-box-films-comedy-free.csv, so they do not collide.
+- The download button now sits in the bar beside the search box, so it stays on
+  screen while you scroll a long shelf. On a phone the label folds away and it
+  becomes a large download arrow next to the search field.
+- The pinned bar now keeps clear of the phone's own clock and camera notch when
+  the page runs as an installed app, so the download arrow is never tucked
+  under the status bar. On screens without a notch nothing moves.
+- How to Lose a Guy in 10 Days (2003) joins the Romance shelf, checked on
+  JustWatch UK: it streams on Netflix, Prime Video and Paramount+, and the BBFC
+  rates it 12A. It is a two-hander, so it is not counted as led by women.
+  The catalogue is now 356 titles.
+- The Proposal (2009) and 27 Dresses (2008) join the Romance shelf, both checked
+  on JustWatch UK: The Proposal streams on Prime Video and Disney+, 27 Dresses
+  on Disney+, and the BBFC rates both 12. The catalogue is now 356 titles.
+- The Spanish channel list lines up with the English one again: from Film4 +1
+  onwards each Spanish row was showing the next channel's numbers. All 192
+  channels match now, and the printable live TV guide (English and Spanish)
+  has been rebuilt from that same list.
+- The strip that pins to the top on a phone is now just the search field and
+  the download arrow, about 65px instead of 160px: the tabs scroll with the
+  page rather than travelling with it. The arrow still clears the phone's
+  clock and notch, and the strip disappears on the live TV view, where there
+  is nothing to search for or download.
+- The tabs travel with the pinned strip again, as one slim row that slides
+  sideways on a phone, so Films or Telly is one tap away from anywhere on the
+  page. With the tabs the strip is 113px tall on a 320px phone, against 65px
+  without them, and drops to 64px on the live TV view, where the search field
+  goes away.
+- On a phone the five tabs now read All, Films, Telly, Kids and Live TV, so
+  all five fit across a 320px screen without sliding. Wider screens still say
+  Everything and Live TV & channels. In Spanish they read Todo, Películas,
+  Series, Infantil and Directo.
+- U&DaveJaVu joins the live TV list: U&Dave an hour behind, free. Freeview
+  74 (not every transmitter carries it), Sky 211 (212 in Wales) and Virgin
+  327, checked against Freeview's own channel list and the UK channel guides
+  for November 2026. It is not on Sky Glass/Stream or Freesat, and there is no
+  live stream of it in the U app. Both printable live TV guides have been
+  rebuilt with it, so they now list 193 channels.
+- The install area now offers the whole page as a zip download, next to the
+  install button, with a line saying that unzipped it opens without a
+  connection on a phone, tablet or TV browser.
+- The single on-the-box.html file now has its own copy of the app manifest
+  beside it in the zip, so opening it from the download no longer reports a
+  missing manifest in the browser console.
+- The zip now carries the printable live TV guides as well: the English and
+  Spanish PDFs and their two web-page versions, in a guides folder.
+- The guides folder now has phone editions too: live-tv-guide-phone.pdf and
+  live-tv-guide-phone-es.pdf, one column on A4, so a phone can read them
+  without panning sideways. The print editions are unchanged.
+- The live TV view now links all six guides on the page itself: the print
+  PDFs, the phone PDFs and the browser versions, each in English and Spanish.
+  They are served from the site under guides/ as well as being in the zip.
+- The footer now lists all six guides on three short lines (print, phone,
+  browser), each with English and Spanish. On a narrow screen the two links
+  stay together, so a line never breaks after the dot.
