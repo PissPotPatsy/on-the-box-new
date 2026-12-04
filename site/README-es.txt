@@ -292,3 +292,9 @@ Diciembre de 2026
 - Las tres tarjetas de guías de la vista de TV en directo ocupan ahora todo el
   ancho: tres columnas iguales en ordenador o televisor, y en tableta la
   tercera tarjeta usa la fila entera en vez de dejar un hueco a su lado.
+- La zona de instalación ahora explica los pasos de cada móvil además de
+  mostrar el botón: iPhone e iPad (Compartir, «Añadir a pantalla de
+  inicio» y «Añadir»), Android en Chrome (los tres puntos, «Instalar app»
+  e «Instalar») y Android en Samsung Internet («Añadir página a» y
+  «Pantalla de inicio», que solo abre dentro del navegador). Los pasos
+  aparecen en móviles y tabletas, en inglés y en español.

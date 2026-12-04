@@ -122,6 +122,12 @@
   .install:hover{background:#e8cd8a}
   .install-hint{margin:8px 0 0;font-size:12px;color:var(--muted)}
   .install-hint[hidden]{display:none}
+  .install-steps{margin:10px auto 0;max-width:440px;font-size:12px;line-height:1.5;
+    color:var(--muted);text-align:left}
+  .install-steps[hidden]{display:none}
+  .install-steps p{margin:0 0 5px}
+  .install-steps p:last-child{margin:0}
+  .install-steps b{color:var(--text)}
   .install-zip[hidden]{display:none}
   .install-zip{margin:16px 0 0;font-size:13px}
   .install-zip a{
@@ -598,6 +604,11 @@
     <p class="tag" data-i18n="tag">Find out which UK service has the film or series you're after, and where to watch live telly. Prices in pounds, no dodgy streams.</p>
     <button type="button" class="install" id="installBtn" data-i18n="installApp" hidden>Install app</button>
     <p class="install-hint" id="installHint" data-i18n="installHint" hidden>Tap Share, then “Add to Home Screen”.</p>
+    <div class="install-steps" id="installSteps" hidden>
+      <p data-i18n="installStepsIOS"><b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.</p>
+      <p data-i18n="installStepsChrome"><b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.</p>
+      <p data-i18n="installStepsSamsung"><b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.</p>
+    </div>
     <p class="install-zip"><a id="zipBtn" href="on-the-box-site.zip" download data-i18n="installZip">⤓ Download the whole page as a zip</a></p>
     <p class="install-zip-hint" data-i18n="installZipHint">Unzip it, then open on-the-box.html — the whole guide works without a connection, on a phone, tablet or TV browser.</p>
   </header>
@@ -1889,6 +1900,9 @@ const LANG = {
     installHintChrome: 'This browser can’t install websites — open the same address in Chrome and install it from there.',
     installZip: '⤓ Download the whole page as a zip',
     installZipHint: 'Unzip it, then open on-the-box.html — the whole guide works without a connection, on a phone, tablet or TV browser.',
+    installStepsIOS: '<b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.',
+    installStepsChrome: '<b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.',
+    installStepsSamsung: '<b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.',
     noUkStore: 'US only — no UK app',
     noAppTv: 'On your TV only — no app',
     noAppNotUk: 'Not carried in the UK — no app',
@@ -1961,6 +1975,9 @@ const LANG = {
     installHintChrome: 'Este navegador no puede instalar webs: abre la misma dirección en Chrome y instálala desde ahí.',
     installZip: '⤓ Descargar la página entera en un zip',
     installZipHint: 'Descomprímelo y abre on-the-box.html: toda la guía funciona sin conexión, en el móvil, la tablet o el navegador de la tele.',
+    installStepsIOS: '<b>iPhone o iPad</b> — abre esta página en Safari, toca Compartir (el cuadrado con la flecha), luego «Añadir a pantalla de inicio» y «Añadir».',
+    installStepsChrome: '<b>Android, en Chrome</b> — toca los tres puntos (⋮), luego «Instalar app» y «Instalar».',
+    installStepsSamsung: '<b>Android, en Samsung Internet</b> — toca las tres rayas (≡), luego «Añadir página a» y «Pantalla de inicio». Se abre dentro del navegador; para tener la app a pantalla completa, usa Chrome.',
     noUkStore: 'Solo en EE. UU. — sin app británica',
     noAppTv: 'Solo en la tele — sin app',
     noAppNotUk: 'No se emite en el Reino Unido — sin app',
@@ -2561,7 +2578,11 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     || matchMedia('(display-mode: minimal-ui)').matches
     || navigator.standalone === true;
   const onPhone = () => matchMedia('(max-width: 640px)').matches;
-  const hide = () => { btn.hidden = true; hint.hidden = true; };
+  const steps = document.getElementById('installSteps');
+  const hide = () => {
+    btn.hidden = true; hint.hidden = true;
+    if (steps) steps.hidden = true;
+  };
   const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent)
     || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   // Chrome and Edge on a computer install sites too, so don't hide the button there
@@ -2594,6 +2615,10 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   // shown wherever installing is possible, whatever the browser offers,
   // so the button is never a dead end — and iPad is wider than the phone cutoff
   if (onPhone() || isIOS() || isAndroid() || isDesktopChromium()) btn.hidden = false;
+
+  // On a phone the steps are spelled out next to the button, so nobody has to
+  // hunt for Share or for the browser's menu to install it.
+  if (steps && (onPhone() || isIOS() || isAndroid())) steps.hidden = false;
 
   let deferred = null;
   addEventListener('beforeinstallprompt', event => {

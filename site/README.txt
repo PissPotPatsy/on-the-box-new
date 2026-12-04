@@ -287,3 +287,9 @@ December 2026
 - The three guide cards in the Live TV view now fill the width: three equal
   columns on a computer or TV, and on a tablet the third card takes the whole
   row instead of leaving an empty slot beside it.
+- The install area now spells out the steps for each phone as well as
+  showing the button: iPhone and iPad (Share, then Add to Home Screen,
+  then Add), Android in Chrome (the three dots, then Install app, then
+  Install), and Android in Samsung Internet (Add page to, then Home
+  screen, which only opens inside the browser). The steps show on phones
+  and tablets, in English and Spanish.
