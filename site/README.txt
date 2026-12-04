@@ -305,3 +305,5 @@ December 2026
   Glass/Stream 210, Virgin 730 and NOW.
 - A search stays in the tab you are on: in Kids it only brings up kids
   shows and kids channels, and the Films tab leaves channels out.
+- Nickelodeon has a card in the Kids tab too, with Sky 604, Sky
+  Glass/Stream 205, Virgin 712 and NOW.
