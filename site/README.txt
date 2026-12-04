@@ -303,3 +303,5 @@ December 2026
   watch-live link.
 - Boomerang has a card in the Kids tab too, with Sky 603, Sky
   Glass/Stream 210, Virgin 730 and NOW.
+- A search stays in the tab you are on: in Kids it only brings up kids
+  shows and kids channels, and the Films tab leaves channels out.

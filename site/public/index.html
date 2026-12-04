@@ -1875,6 +1875,11 @@ let womenOnly = false;
 let shown = [];            // what is on screen, so the download matches exactly
 
 // broadcasters that cost nothing beyond the licence
+// channels that belong to the Kids tab, so a search there stays in its lane
+const KIDS_CHANNELS = new Set(['CBBC', 'CBeebies', 'Sky Kids', 'Cartoon Network',
+  'Cartoonito', 'Boomerang', 'Nickelodeon', 'Nicktoons', 'Nick Jr', 'Disney Jr',
+  'BabyTV', 'POP', 'Tiny Pop', 'Ketchup TV', 'Ketchup Too', 'RTÉjr / Cúla4']);
+
 const FREE_SERVICES = new Set(['BBC iPlayer', 'ITVX', 'Channel 4', '5', 'U',
   'Pluto TV', 'Tubi', 'Plex', 'YouTube', 'Prime Video Free']);
 const isFree = it => it.s.some(s => FREE_SERVICES.has(s));
@@ -2231,7 +2236,8 @@ function renderCatalog(){
   });
 
   shown = items;
-  const chanHits = q ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {
+  const chanHits = q && filter !== 'movie' ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {
+    if (filter === 'kids' && !KIDS_CHANNELS.has(r[0])) return false;
     const nm = (lang === 'es' && CH_NAME_ES[i]) ? CH_NAME_ES[i] : r[0];
     const wh = (lang === 'es' && CH_ES[i]) ? CH_ES[i] : r[1];
     return (nm + ' ' + wh).toLowerCase().includes(q);

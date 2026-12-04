@@ -308,3 +308,5 @@ Diciembre de 2026
   enlace para verlo en directo.
 - Boomerang también tiene tarjeta en la pestaña infantil: Sky 603,
   Sky Glass/Stream 210, Virgin 730 y NOW.
+- La búsqueda respeta la pestaña en la que estás: en Infantil solo salen
+  series y canales infantiles, y en Películas no salen canales.
