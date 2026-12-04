@@ -303,3 +303,6 @@ Diciembre de 2026
   en HBO Max.
 - Cartoonito también tiene su propia tarjeta en la pestaña infantil, con
   Sky 610, Sky Glass/Stream 211, Virgin 706 y NOW.
+- El buscador encuentra ahora también canales, no solo películas y
+  series: escribe «Cartoon Network» y aparece con sus números y un
+  enlace para verlo en directo.

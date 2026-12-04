@@ -260,6 +260,12 @@
 
   /* ---------- grid ---------- */
   .count{color:var(--muted);font-size:13.5px;margin:6px 2px 16px}
+  .chan-hits{margin:0 0 22px}
+  .chan-hits[hidden]{display:none}
+  .chan-hits h3{
+    margin:0 0 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;
+  }
   /* the search field and the download button share the pinned bar, so the button
      is never left behind when you scroll down a long shelf */
   .searchrow{display:flex;align-items:stretch;gap:10px;max-width:820px;margin:0 auto}
@@ -645,6 +651,10 @@
     <section id="catalog">
       <p class="steamy-note" id="steamyNote" hidden data-i18n="steamyNote">18-rated: adult films with sex and nudity — not for family viewing.</p>
       <div class="count" id="count"></div>
+      <div class="chan-hits" id="chanHits" hidden>
+        <h3 id="chanHitsTitle"></h3>
+        <div class="channels" id="chanHitsList"></div>
+      </div>
       <div class="grid" id="grid"></div>
       <div class="empty" id="empty" hidden>
         <div id="emptyMsg">Nothing doing. Try a shorter search — or have a proper look on JustWatch UK.</div>
@@ -1877,8 +1887,9 @@ const LANG = {
     strapline: 'Films · Telly · Live channels',
     region: '🇬🇧 United Kingdom',
     tag: "Find out which UK service has the film or series you're after, and where to watch live telly. Prices in pounds, no dodgy streams.",
-    searchPh: 'Search a title… e.g. Slow Horses, Dune, Bake Off',
-    searchPhShort: 'Search a title… e.g. Dune',
+    searchPh: 'Search a film, show or channel… e.g. Slow Horses, Dune, Bake Off',
+    searchPhShort: 'Search a film, show or channel… e.g. Dune',
+    chanHits: 'Channels that match',
     tabAll: 'Everything', tabMovie: 'Films', tabTv: 'Telly', tabKids: 'Kids', tabLive: 'Live TV & channels',
     // short forms, used on a phone so all five tabs fit across the screen
     tabAllS: 'All', tabMovieS: 'Films', tabTvS: 'Telly', tabKidsS: 'Kids', tabLiveS: 'Live TV',
@@ -1953,8 +1964,9 @@ const LANG = {
     strapline: 'Cine · Series · Canales en directo',
     region: '🇬🇧 Reino Unido',
     tag: 'Descubre qué servicio británico tiene la película o la serie que buscas, y dónde ver la tele en directo. Precios en libras, sin streams pirata.',
-    searchPh: 'Busca un título… p. ej. Slow Horses, Dune, Bake Off',
-    searchPhShort: 'Busca un título… p. ej. Dune',
+    searchPh: 'Busca una película, serie o canal… p. ej. Slow Horses, Dune, Bake Off',
+    searchPhShort: 'Busca una película, serie o canal… p. ej. Dune',
+    chanHits: 'Canales que coinciden',
     tabAll: 'Todo', tabMovie: 'Películas', tabTv: 'Series', tabKids: 'Infantil', tabLive: 'TV en directo y canales',
     tabAllS: 'Todo', tabMovieS: 'Películas', tabTvS: 'Series', tabKidsS: 'Infantil', tabLiveS: 'Directo',
     freeOnly: '✦ Solo gratis',
@@ -2218,6 +2230,11 @@ function renderCatalog(){
   });
 
   shown = items;
+  const chanHits = q ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {
+    const nm = (lang === 'es' && CH_NAME_ES[i]) ? CH_NAME_ES[i] : r[0];
+    const wh = (lang === 'es' && CH_ES[i]) ? CH_ES[i] : r[1];
+    return (nm + ' ' + wh).toLowerCase().includes(q);
+  }) : [];
   // showing or hiding the button changes how much room the search field has,
   // so the hint has to be re-picked whenever that happens
   const dlBtn = document.getElementById('dlClassics');
@@ -2262,7 +2279,17 @@ function renderCatalog(){
   if (freeOnly) msg += N.free;
   if (q) msg += N.match(qEl.value.trim());
   countEl.textContent = msg;
-  emptyEl.hidden = items.length > 0;
+  emptyEl.hidden = items.length > 0 || chanHits.length > 0;
+  const chanHitsEl = document.getElementById('chanHits');
+  if (chanHitsEl) {
+    chanHitsEl.hidden = chanHits.length === 0;
+    if (chanHits.length) {
+      document.getElementById('chanHitsTitle').textContent =
+        t('chanHits') + ' (' + chanHits.length + ')';
+      document.getElementById('chanHitsList').innerHTML =
+        chanHits.map(([r, i]) => chanRow(r, i, CH_ES, CH_NAME_ES)).join('');
+    }
+  }
   if (!items.length) {
     document.getElementById('emptyMsg').textContent = womenOnly
       ? N.noneWomen

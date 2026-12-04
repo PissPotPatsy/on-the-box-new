@@ -298,3 +298,6 @@ December 2026
   HBO Max.
 - Cartoonito has a card of its own in the Kids tab too, with Sky 610,
   Sky Glass/Stream 211, Virgin 706 and NOW.
+- The search box finds channels as well as films and shows now: type
+  "Cartoon Network" and the channel comes up with its numbers and a
+  watch-live link.
