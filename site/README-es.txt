@@ -298,3 +298,6 @@ Diciembre de 2026
   e «Instalar») y Android en Samsung Internet («Añadir página a» y
   «Pantalla de inicio», que solo abre dentro del navegador). Los pasos
   aparecen en móviles y tabletas, en inglés y en español.
+- Cartoon Network tiene ahora su propia tarjeta en la pestaña infantil,
+  con dónde encontrarlo: Sky 601-602, Virgin 704-705 y NOW, y sus series
+  en HBO Max.

@@ -293,3 +293,6 @@ December 2026
   Install), and Android in Samsung Internet (Add page to, then Home
   screen, which only opens inside the browser). The steps show on phones
   and tablets, in English and Spanish.
+- Cartoon Network now has its own card in the Kids tab, saying where to
+  find it: Sky 601-602, Virgin 704-705 and NOW, with its shows on
+  HBO Max.
