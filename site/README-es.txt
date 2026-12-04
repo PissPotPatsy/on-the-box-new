@@ -316,3 +316,5 @@ Diciembre de 2026
   Sky Glass/Stream 203, Virgin 707 y NOW.
 - Los canales infantiles gratis (POP, Tiny Pop, Ketchup TV y Ketchup Too)
   tienen ya tarjeta en la pestaña infantil, con su número de Freeview.
+- El resto de canales infantiles también: Nick Jr, Nicktoons, Disney Jr,
+  BabyTV y CBBC/CBeebies, cada uno con sus números.

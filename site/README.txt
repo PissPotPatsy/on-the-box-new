@@ -311,3 +311,5 @@ December 2026
   Glass/Stream 203, Virgin 707 and NOW.
 - The free kids channels — POP, Tiny Pop, Ketchup TV and Ketchup Too —
   have cards in the Kids tab as well, each with its Freeview number.
+- The rest of the kids channels now have cards there too: Nick Jr,
+  Nicktoons, Disney Jr, BabyTV and CBBC/CBeebies, with their numbers.
