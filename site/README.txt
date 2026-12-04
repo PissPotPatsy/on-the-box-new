@@ -307,3 +307,5 @@ December 2026
   shows and kids channels, and the Films tab leaves channels out.
 - Nickelodeon has a card in the Kids tab too, with Sky 604, Sky
   Glass/Stream 205, Virgin 712 and NOW.
+- Sky Kids has a card in the Kids tab too, with Sky 609, Sky
+  Glass/Stream 203, Virgin 707 and NOW.

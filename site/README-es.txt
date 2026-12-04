@@ -312,3 +312,5 @@ Diciembre de 2026
   series y canales infantiles, y en Películas no salen canales.
 - Nickelodeon también tiene tarjeta en la pestaña infantil: Sky 604,
   Sky Glass/Stream 205, Virgin 712 y NOW.
+- Sky Kids también tiene tarjeta en la pestaña infantil: Sky 609,
+  Sky Glass/Stream 203, Virgin 707 y NOW.
