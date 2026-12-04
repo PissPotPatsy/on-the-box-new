@@ -314,3 +314,5 @@ Diciembre de 2026
   Sky Glass/Stream 205, Virgin 712 y NOW.
 - Sky Kids también tiene tarjeta en la pestaña infantil: Sky 609,
   Sky Glass/Stream 203, Virgin 707 y NOW.
+- Los canales infantiles gratis (POP, Tiny Pop, Ketchup TV y Ketchup Too)
+  tienen ya tarjeta en la pestaña infantil, con su número de Freeview.

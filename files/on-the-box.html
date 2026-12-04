@@ -1175,6 +1175,10 @@ const TITLES = [
   {t:"Boomerang", y:2000, k:"tv", g:"Kids", s:["HBO Max","NOW"], d:{en:"Tom and Jerry, Scooby-Doo and Looney Tunes — Sky 603, Sky Glass/Stream 210, Virgin 730 and NOW.", es:"Tom y Jerry, Scooby-Doo y Looney Tunes: Sky 603, Sky Glass/Stream 210, Virgin 730 y NOW."}},
   {t:"Nickelodeon", y:1993, k:"tv", g:"Kids", s:["Paramount+","NOW"], d:{en:"SpongeBob and The Loud House: Sky 604, Sky Glass/Stream 205, Virgin 712 and NOW.", es:"Bob Esponja y The Loud House: Sky 604, Sky Glass/Stream 205, Virgin 712 y NOW."}},
   {t:"Sky Kids", y:2023, k:"tv", g:"Kids", s:["NOW"], d:{en:"Morph, Pip and Posy: Sky 609, Sky Glass/Stream 203, Virgin 707 and NOW.", es:"Morph, Pip y Posy: Sky 609, Sky Glass/Stream 203, Virgin 707 y NOW."}},
+  {t:"POP", y:2003, k:"tv", g:"Kids", s:["Freeview"], d:{en:"Pokémon and Miraculous: Freeview 205, free and streamed.", es:"Pokémon y Miraculous: Freeview 205, gratis y en streaming."}},
+  {t:"Tiny Pop", y:2004, k:"tv", g:"Kids", s:["Freeview"], d:{en:"Pre-school cartoons: Freeview 206, free and streamed.", es:"Dibujos para preescolar: Freeview 206, gratis y en streaming."}},
+  {t:"Ketchup TV", y:2016, k:"tv", g:"Kids", s:["Freeview"], d:{en:"Peppa Pig and Ben and Holly: Freeview 208, free and streamed.", es:"Peppa Pig y Ben y Holly: Freeview 208, gratis y en streaming."}},
+  {t:"Ketchup Too", y:2022, k:"tv", g:"Kids", s:["Freeview"], d:{en:"PAW Patrol, Thomas and CoComelon: Freeview 209, free and streamed.", es:"PAW Patrol, Thomas y CoComelon: Freeview 209, gratis y en streaming."}},
   {t:"The Amazing World of Gumball", y:2011, k:"tv", g:"Kids", s:["BBC iPlayer","HBO Max","Netflix"], d:{en:"A cat and his odd family in a mixed-up town.", es:"Un gato y su extraña familia en un pueblo de lo más variado."}},
   {t:"Teen Titans Go!", y:2013, k:"tv", g:"Kids", s:["BBC iPlayer","HBO Max","Netflix","ITVX"], d:{en:"The Teen Titans do chores and fights, mostly messing about.", es:"Los Teen Titans hacen tareas y peleas, casi siempre a lo tonto."}},
   {t:"Adventure Time", y:2010, k:"tv", g:"Kids", s:["BBC iPlayer","HBO Max"], d:{en:"A boy and his dog have strange adventures in a post-apocalyptic land.", es:"Un niño y su perro corren aventuras extrañas en una tierra post-apocalíptica."}},
@@ -1882,7 +1886,7 @@ const KIDS_CHANNELS = new Set(['CBBC', 'CBeebies', 'Sky Kids', 'Cartoon Network'
   'Cartoonito', 'Boomerang', 'Nickelodeon', 'Nicktoons', 'Nick Jr', 'Disney Jr',
   'BabyTV', 'POP', 'Tiny Pop', 'Ketchup TV', 'Ketchup Too', 'RTÉjr / Cúla4']);
 
-const FREE_SERVICES = new Set(['BBC iPlayer', 'ITVX', 'Channel 4', '5', 'U',
+const FREE_SERVICES = new Set(['BBC iPlayer', 'ITVX', 'Channel 4', '5', 'U', 'Freeview',
   'Pluto TV', 'Tubi', 'Plex', 'YouTube', 'Prime Video Free']);
 const isFree = it => it.s.some(s => FREE_SERVICES.has(s));
 

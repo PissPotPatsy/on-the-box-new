@@ -309,3 +309,5 @@ December 2026
   Glass/Stream 205, Virgin 712 and NOW.
 - Sky Kids has a card in the Kids tab too, with Sky 609, Sky
   Glass/Stream 203, Virgin 707 and NOW.
+- The free kids channels — POP, Tiny Pop, Ketchup TV and Ketchup Too —
+  have cards in the Kids tab as well, each with its Freeview number.
