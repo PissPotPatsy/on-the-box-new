@@ -320,3 +320,5 @@ Diciembre de 2026
   BabyTV y CBBC/CBeebies, cada uno con sus números.
 - POP UP (Freeview 207) y Cartoon Classics (Freeview 210) también tienen
   tarjeta, ambos gratis y en streaming.
+- RTÉjr / Cúla4 tiene tarjeta, con sus números para Irlanda del Norte:
+  Sky 621 y 624, Sky Glass/Stream 213 y 214.

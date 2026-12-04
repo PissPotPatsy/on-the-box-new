@@ -315,3 +315,5 @@ December 2026
   Nicktoons, Disney Jr, BabyTV and CBBC/CBeebies, with their numbers.
 - POP UP (Freeview 207) and Cartoon Classics (Freeview 210) have cards
   there as well, both free and streamed.
+- RTÉjr / Cúla4 has a card too, with its Northern Ireland numbers: Sky
+  621 & 624, Sky Glass/Stream 213 & 214.
