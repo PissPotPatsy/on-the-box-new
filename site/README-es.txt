@@ -452,3 +452,6 @@ Diciembre de 2026
   así que ninguna de las dos etiquetas anteriores era correcta.
 - Strictly Come Dancing muestra la etiqueta de solo compra, porque
   algunas de sus temporadas se venden en Apple TV.
+- Antiques Roadshow incluye ahora U junto a BBC iPlayer: 68
+  episodios, al parecer de una sola temporada reciente, gratis con
+  anuncios.

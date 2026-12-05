@@ -440,3 +440,5 @@ December 2026
   bought or rented in the UK, so neither old badge told the truth.
 - Strictly Come Dancing now shows the buy-only badge, as some of its
   series are sold on Apple TV.
+- Antiques Roadshow now lists U next to BBC iPlayer: 68 episodes,
+  apparently one recent series, are free with ads there.
