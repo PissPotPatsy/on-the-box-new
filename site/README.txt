@@ -375,3 +375,7 @@ December 2026
   Maverick moved to Paramount+ and NOW Cinema, 28 Days Later to BBC
   iPlayer, Halloween to Shudder, Gomorrah and Chernobyl to NOW, and
   The King's Speech keeps only ITVX.
+- Cards with no subscription now carry a small "To rent only" badge
+  (Solo para alquilar in Spanish) in the slot where service chips go,
+  instead of the sentence tacked onto the description, and The Twilight
+  Zone shows "To buy only". Those cards no longer look empty.

@@ -380,3 +380,7 @@ Diciembre de 2026
   Top Gun: Maverick pasa a Paramount+ y NOW Cinema, 28 Days Later a
   BBC iPlayer, Halloween a Shudder, Gomorrah y Chernobyl a NOW, y
   The King's Speech se queda solo con ITVX.
+- Las fichas sin suscripción llevan ahora una etiqueta "Solo para
+  alquilar" (To rent only en inglés) en el hueco de los canales, en vez
+  de la frase al final de la descripción, y The Twilight Zone muestra
+  "Solo para comprar". Así esas fichas ya no quedan vacías.
