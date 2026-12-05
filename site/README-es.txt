@@ -415,3 +415,6 @@ Diciembre de 2026
   Lion el 30 de abril de 2027, Yes Minister el 6 de mayo de 2027 y
   Grizzy and the Lemmings para el 2 de junio de 2027. La nota de This
   Country dice ahora que se va del todo el 26 de mayo de 2027.
+- La ficha de QI dice ahora que 339 de sus episodios salen de BBC
+  iPlayer para el 3 de marzo de 2027, mientras que cuatro siguen
+  hasta marzo de 2028.

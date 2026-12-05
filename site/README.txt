@@ -407,3 +407,5 @@ December 2026
   Lion on 30 April 2027, Yes Minister on 6 May 2027, and Grizzy and
   the Lemmings by 2 June 2027. This Country's note now says it goes
   for good on 26 May 2027.
+- The QI card now says 339 of its episodes leave BBC iPlayer by
+  3 March 2027, while four stay until March 2028.
