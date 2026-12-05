@@ -361,3 +361,5 @@ Diciembre de 2026
   5ACTION, además de los canales de Paramount, y la tarjeta de Freely ya
   dice que también se vende como aparato que se enchufa. Se ha quitado la
   frase sin confirmar sobre CBS News 24/7 de la tarjeta de CBS en Pluto TV.
+- Ya está Red One (2024): la película navideña de acción con Dwayne
+  Johnson y Chris Evans, en streaming en Prime Video.

@@ -356,3 +356,5 @@ December 2026
   5ACTION as well as the Paramount channels, and the Freely card says it
   can come as a plug-in puck. The unverified CBS News 24/7 line is gone
   from the CBS on Pluto TV card.
+- Red One (2024) is on the list: the Christmas action film with Dwayne
+  Johnson and Chris Evans, streaming on Prime Video.
