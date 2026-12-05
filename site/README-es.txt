@@ -393,3 +393,9 @@ Diciembre de 2026
   servicios, y Past Lives, Blue Velvet, Longlegs y Zog llevan ahora la
   etiqueta de solo alquiler. (Sus ventanas en iPlayer terminan entre
   el 8 de diciembre de 2026 y el 31 de enero de 2027.)
+- Hetty Feather sale de BBC iPlayer el 5 de marzo de 2027, cuando
+  caducan sus últimos episodios, así que la ficha muestra ahora la
+  etiqueta de solo compra (Apple TV y Amazon venden la serie).
+  Mortimer & Whitehouse: Gone Fishing, Gavin & Stacey y This Country
+  siguen en iPlayer: sus episodios restantes llegan hasta diciembre
+  de 2027, diciembre de 2034 y mayo de 2027.

@@ -387,3 +387,8 @@ December 2026
   Get Out and The Substance. Each keeps its other services, and Past
   Lives, Blue Velvet, Longlegs and Zog now show the rent-only badge.
   (Their iPlayer windows end between 8 Dec 2026 and 31 Jan 2027.)
+- Hetty Feather leaves BBC iPlayer on 5 March 2027, when its last
+  episodes expire, so the card now shows the buy-only badge (Apple TV
+  and Amazon sell the series). Mortimer & Whitehouse: Gone Fishing,
+  Gavin & Stacey and This Country stay on iPlayer: their remaining
+  episodes run to Dec 2027, Dec 2034 and May 2027.
