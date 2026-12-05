@@ -343,3 +343,10 @@ Diciembre de 2026
   CBBC y CBeebies, y Freeview 98 en Travelxp.
 - La tarjeta de CBBC / CBeebies ya da también los números de Sky, así
   que dice lo mismo que las filas de canales de abajo.
+- La lista de canales se ha cotejado con la lista oficial de Freeview del
+  18 de noviembre de 2026. Cartoon Classics ya no está en Freeview 210,
+  y su fila y su tarjeta lo dicen; POP es el 205 y Tiny Pop el 206, no
+  un rango 205-207; Travelxp se queda solo con su número de Sky, porque
+  Freeview 98 es wedotv Movies UK; Great! Romance también está en
+  Freeview 52, con su nombre navideño hasta enero. Añadidos: POP UP
+  (207), wedotv Movies UK (98), Great! Player (62) y Lucky Cat TV (63).

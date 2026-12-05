@@ -338,3 +338,10 @@ December 2026
   CBeebies rows, and Freeview 98 on Travelxp.
 - The CBBC / CBeebies card now gives the Sky numbers too, so it reads
   like the channel rows below it.
+- The Live TV channel list was checked against Freeview's own list of
+  18 November 2026. Cartoon Classics is no longer on Freeview 210, so
+  its row and its Kids card say so; POP is 205 and Tiny Pop 206 rather
+  than a 205-207 range; Travelxp keeps only its Sky number, since
+  Freeview 98 is wedotv Movies UK; Great! Romance is on Freeview 52 as
+  well, under its Christmas name until January. Added: POP UP (207),
+  wedotv Movies UK (98), Great! Player (62) and Lucky Cat TV (63).
