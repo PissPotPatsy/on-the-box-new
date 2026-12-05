@@ -414,3 +414,8 @@ December 2026
   Silent Witness series 29, 1 and 5 by 28 May, Something Special's
   We're All Friends episodes on 25 April, The Next Step series 1 on
   30 April and Malory Towers series 1 on 17 May.
+- Six cards now show the buy-only badge, as none has another
+  streaming home: Raa Raa the Noisy Lion, This Country, Dodger,
+  Silent Witness, The Traitors and Something Special, all sold on
+  Apple TV. Topsy and Tim and The Next Step are gone from the list:
+  neither is sold or streamed anywhere else in the UK.
