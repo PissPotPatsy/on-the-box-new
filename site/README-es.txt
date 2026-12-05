@@ -450,3 +450,5 @@ Diciembre de 2026
   and the Whale — muestran una nueva etiqueta «Para comprar o
   alquilar». Todas se pueden comprar o alquilar en el Reino Unido,
   así que ninguna de las dos etiquetas anteriores era correcta.
+- Strictly Come Dancing muestra la etiqueta de solo compra, porque
+  algunas de sus temporadas se venden en Apple TV.

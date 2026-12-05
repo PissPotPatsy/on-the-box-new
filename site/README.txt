@@ -438,3 +438,5 @@ December 2026
   Stick Man, The Highway Rat, Superworm, Tiddler and The Snail and
   the Whale — now show a new "To buy or rent" badge. Each can be
   bought or rented in the UK, so neither old badge told the truth.
+- Strictly Come Dancing now shows the buy-only badge, as some of its
+  series are sold on Apple TV.
