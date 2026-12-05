@@ -354,6 +354,7 @@
   .sub{color:var(--muted);font-size:12.5px;margin:0}
   .desc{color:#aab3c2;font-size:12px;line-height:1.45;margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
   @media (min-width:641px){ .desc{min-height:calc(1.45em * 4)} .meta h3{min-height:2.6em} }
+  .desc.cue{color:var(--accent);margin-top:3px;-webkit-line-clamp:3}
   .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
   .chip{
     font-size:11px;font-weight:600;
@@ -961,15 +962,15 @@ const TITLES = [
   {t:"Better Call Saul", y:2015, k:"tv", g:"Crime", s:["Netflix"], d:{en:"A small-time lawyer becomes the man criminals call.", es:"Un abogado de poca monta se convierte en el hombre al que llaman los criminales."}},
   {t:"Andor", y:2022, k:"tv", g:"Sci-Fi", s:["Disney+"], d:{en:"A thief becomes a spy in the early days of the rebellion.", es:"Un ladrón se convierte en espía en los primeros días de la rebelión."}},
   {t:"The Office (US)", y:2005, k:"tv", g:"Comedy", s:["Netflix","Disney+"], d:{en:"A mockumentary about the staff of a paper company branch.", es:"Un falso documental sobre el personal de una sucursal de papelería."}},
-  {t:"Gavin & Stacey", y:2007, k:"tv", g:"Comedy", s:["BBC iPlayer","NOW"], d:{en:"Two families, one in Essex and one in Wales, meet over a new romance.", es:"Dos familias, una en Essex y otra en Gales, se conocen por un nuevo romance."}},
+  {t:"Gavin & Stacey", y:2007, k:"tv", g:"Comedy", s:["BBC iPlayer","NOW"], n:{en:"Every series and special leaves BBC iPlayer on 14 February 2027.",es:"Todas las temporadas y especiales salen de BBC iPlayer el 14 de febrero de 2027."}, d:{en:"Two families, one in Essex and one in Wales, meet over a new romance.", es:"Dos familias, una en Essex y otra en Gales, se conocen por un nuevo romance."}},
   {t:"Only Fools and Horses", y:1981, k:"tv", g:"Comedy", s:["NOW"], d:{en:"Two brothers wheel and deal in Peckham, dreaming of riches.", es:"Dos hermanos trapichean en Peckham soñando con hacerse ricos."}},
   {t:"Fawlty Towers", y:1975, k:"tv", g:"Comedy", s:["NOW"], d:{en:"A hotelier with no people skills runs a seaside hotel badly.", es:"Un hotelero sin habilidades sociales lleva fatal su hotel de la costa."}},
   {t:"Blackadder", y:1983, k:"tv", g:"Comedy", s:["NOW"], d:{en:"Cynical schemers claw for advancement through centuries of history.", es:"Trepa­mundos cínicos buscan medrar a lo largo de siglos de historia."}},
   {t:"The Thick of It", y:2005, k:"tv", g:"Comedy", r:18, s:["BBC iPlayer"], d:{en:"Ministers and spin doctors fight to survive a day in government.", es:"Ministros y asesores luchan por sobrevivir a un día de gobierno."}},
-  {t:"This Country", y:2017, k:"tv", g:"Comedy", s:["BBC iPlayer"], d:{en:"Two cousins with nothing to do stir up trouble in a Cotswold village.", es:"Dos primos sin nada que hacer lían las cosas en un pueblo de los Cotswolds."}},
+  {t:"This Country", y:2017, k:"tv", g:"Comedy", s:["BBC iPlayer"], n:{en:"Series 2–3 leave BBC iPlayer on 27 January 2027; series 1 stays until May.",es:"Las temporadas 2–3 salen de BBC iPlayer el 27 de enero de 2027; la 1 sigue hasta mayo."}, d:{en:"Two cousins with nothing to do stir up trouble in a Cotswold village.", es:"Dos primos sin nada que hacer lían las cosas en un pueblo de los Cotswolds."}},
   {t:"Peep Show", y:2003, k:"tv", g:"Comedy", r:18, s:["Channel 4","Netflix","Disney+"], d:{en:"Two mismatched flatmates bicker through their thirties.", es:"Dos compañeros de piso incompatibles conviven a base de reproches."}},
   {t:"The Inbetweeners", y:2008, k:"tv", g:"Comedy", r:18, s:["Channel 4"], d:{en:"Four sixth-form boys fail at everything that matters.", es:"Cuatro estudiantes de secundaria fracasan en todo lo importante."}},
-  {t:"Mortimer & Whitehouse: Gone Fishing", y:2018, k:"tv", g:"Comedy", s:["BBC iPlayer","Channel 4"], d:{en:"Two comedians go fishing and talk about life and health.", es:"Dos cómicos pescan y hablan de la vida y la salud."}},
+  {t:"Mortimer & Whitehouse: Gone Fishing", y:2018, k:"tv", g:"Comedy", s:["BBC iPlayer","Channel 4"], n:{en:"Series 1–3 and 5 leave BBC iPlayer on 31 January 2027.",es:"Las temporadas 1–3 y 5 salen de BBC iPlayer el 31 de enero de 2027."}, d:{en:"Two comedians go fishing and talk about life and health.", es:"Dos cómicos pescan y hablan de la vida y la salud."}},
   {t:"EastEnders", y:1985, k:"tv", g:"Drama", s:["BBC iPlayer"], d:{en:"Families in Albert Square deal with love, money and trouble.", es:"Las familias de Albert Square afrontan amores, dinero y problemas."}},
   {t:"Coronation Street", y:1960, k:"tv", g:"Drama", s:["ITVX"], d:{en:"Life on a Salford street, running for more than sixty years.", es:"La vida en una calle de Salford desde hace más de sesenta años."}},
   {t:"Midsomer Murders", y:1997, k:"tv", g:"Crime", s:["ITVX"], d:{en:"A detective solves murders in deceptively pretty English villages.", es:"Un detective resuelve asesinatos en pueblos ingleses de postal."}},
@@ -2317,6 +2318,7 @@ function renderCatalog(){
         <h3>${esc(it.t)}</h3>
         <p class="sub">${it.y} · ${esc(gname(it.g))}</p>
         <p class="desc">${esc(it.d ? (lang === 'es' ? it.d.es : it.d.en) : '')}</p>
+        ${it.n ? `<p class="desc cue">${esc(lang === 'es' ? it.n.es : it.n.en)}</p>` : ''}
         <div class="chips">${chips}</div>
         <div class="acts">
           <a class="watch" href="${jw}" target="_blank" rel="noopener">${esc(t('whereToWatch'))}</a>

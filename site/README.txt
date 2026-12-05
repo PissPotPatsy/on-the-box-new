@@ -392,3 +392,7 @@ December 2026
   and Amazon sell the series). Mortimer & Whitehouse: Gone Fishing,
   Gavin & Stacey and This Country stay on iPlayer: their remaining
   episodes run to Dec 2027, Dec 2034 and May 2027.
+- Three cards now say which episodes leave BBC iPlayer soon: Gone
+  Fishing series 1–3 and 5 go on 31 January 2027, This Country series
+  2–3 on 27 January 2027, and Gavin & Stacey, every series and special,
+  on 14 February 2027.
