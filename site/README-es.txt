@@ -357,3 +357,7 @@ Diciembre de 2026
   español) se han rehecho con la lista actual: 198 canales y 8 filas de
   música, con los cambios de nombre y las últimas incorporaciones, y
   fechadas el 5 de diciembre de 2026.
+- Se han corregido las tarjetas de gratis: la app de 5 incluye 5DRAMA y
+  5ACTION, además de los canales de Paramount, y la tarjeta de Freely ya
+  dice que también se vende como aparato que se enchufa. Se ha quitado la
+  frase sin confirmar sobre CBS News 24/7 de la tarjeta de CBS en Pluto TV.

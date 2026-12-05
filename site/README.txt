@@ -352,3 +352,7 @@ December 2026
   were rebuilt from the current channel list: 198 channels and 8
   music rows, including the renames and the recent additions, and
   dated 5 December 2026.
+- The free-to-watch cards were corrected: the 5 app now lists 5DRAMA and
+  5ACTION as well as the Paramount channels, and the Freely card says it
+  can come as a plug-in puck. The unverified CBS News 24/7 line is gone
+  from the CBS on Pluto TV card.
