@@ -350,3 +350,6 @@ Diciembre de 2026
   Freeview 98 es wedotv Movies UK; Great! Romance también está en
   Freeview 52, con su nombre navideño hasta enero. Añadidos: POP UP
   (207), wedotv Movies UK (98), Great! Player (62) y Lucky Cat TV (63).
+- La tarjeta de Sky Stream da el precio real sin permanencia (18 £, no
+  15 £) y Ultimate desde 24 £; HBO Max dice tres planes, no cuatro, y
+  da el precio de TNT Sports con 12 meses.
