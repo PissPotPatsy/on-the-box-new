@@ -373,3 +373,10 @@ Diciembre de 2026
   sobre todo una suscripción de 6,99 £ al mes, con alquileres y una
   sección de archivo gratis; y la tarjeta de CBS aclara que la cadena
   estadounidense no emite aquí, en vez de decir que CBS no tiene canal.
+- Se han revisado y corregido veinticinco fichas de películas y series.
+  La mayoría decía Prime Video cuando Prime solo las alquila, así que
+  ahora ponen "Solo para alquilar" (Oppenheimer, Whiplash, Nope,
+  Showgirls y otras), y The Twilight Zone pone "Solo para comprar".
+  Top Gun: Maverick pasa a Paramount+ y NOW Cinema, 28 Days Later a
+  BBC iPlayer, Halloween a Shudder, Gomorrah y Chernobyl a NOW, y
+  The King's Speech se queda solo con ITVX.

@@ -368,3 +368,10 @@ December 2026
   says it is mainly a 6.99 a month subscription, with rentals and a free
   archive section; and the CBS card says the American network has no
   home here, rather than "CBS has no UK channel".
+- Twenty-five film and TV cards were checked against UK listings and
+  corrected. Most had said Prime Video when Prime only rents them, so
+  they now say "To rent only" (Oppenheimer, Whiplash, Nope, Showgirls
+  and others), and The Twilight Zone says "To buy only". Top Gun:
+  Maverick moved to Paramount+ and NOW Cinema, 28 Days Later to BBC
+  iPlayer, Halloween to Shudder, Gomorrah and Chernobyl to NOW, and
+  The King's Speech keeps only ITVX.
