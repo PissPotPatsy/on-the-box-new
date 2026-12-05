@@ -338,3 +338,6 @@ Diciembre de 2026
 - Las tres filas de Utsav vuelven a ser Star Plus, Star Gold y Star
   Bharat, como las lista la guía de Sky desde el 13 de agosto de 2026;
   la nota dice qué nombre tenía cada una antes.
+- Ya están las tres filas de canales que faltaban: Cartoon Classics en
+  Freeview 210 (entre los infantiles), Sky 607 y 608 en las filas de
+  CBBC y CBeebies, y Freeview 98 en Travelxp.

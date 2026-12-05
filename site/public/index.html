@@ -1582,7 +1582,7 @@ const CHANNELS = [
   ["Nat Geo Wild", "Sky 165 · Sky Glass/Stream 145 · Virgin 182 — pay TV, not on Freeview or Freesat", null],
   ["Together TV", "Freeview 83 (6pm–12am, not Wales) · Sky 170 · Sky Glass/Stream 171 · Virgin 136 · Freesat 162 — free; Together TV+1 on Freeview 90", null],
   ["Blaze", "Freeview 64 (5am–2am) · Sky 156 · Sky Glass/Stream 169 · Virgin 174 · Freesat 161 — free", 'blaze'],
-  ["Travelxp", "Sky 178 — free, travel and food", 'blaze'],
+  ["Travelxp", "Freeview 98 · Sky 178 — free, travel and food", 'blaze'],
   ["Ginx eSports", "Sky Glass/Stream 417 — esports and gaming coverage", 'blaze'],
   ["Red Bull TV", "Virgin 540 — free, sport, music and adventure", 'blaze'],
   ["Star Plus", "Sky 705 · Sky Glass/Stream 702 · Virgin 803 — pay TV, Hindi entertainment, formerly Utsav Plus", 'blaze'],
@@ -1606,9 +1606,9 @@ const CHANNELS = [
   ["AAJ Tak", "Sky 710 · Sky Glass/Stream 716 — pay TV, news and entertainment", null],
   ["PBS America", "Freeview 84 (1pm–5am on air, streamed midnight–1pm) · Sky 173 · Sky Glass/Stream 170 · Virgin 187 · Freesat 155 — free", 'pbs'],
   ["That’s TV", "Freeview 56 (79 in Manchester), That’s TV 2 on 65 and That’s Classics on 93, with local versions on 7 or 8 in some areas — free, aerial only; not on Sky, Virgin or Freesat", 'thatstv'],
-  ["CBBC", "BBC iPlayer (free) · Freeview 201–204 · Freesat 600–601", 'cbbc'],
-  ["CBeebies", "BBC iPlayer (free) · Freeview 201–204 · Freesat 600–601", 'cbbc'],
-    ["Sky Kids", "Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (Kids Pack) — pay TV, £8 as a Sky add-on", 'now'],
+  ["CBBC", "BBC iPlayer (free) · Freeview 201–204 · Sky 607 · Freesat 600–601", 'cbbc'],
+  ["CBeebies", "BBC iPlayer (free) · Freeview 201–204 · Sky 608 · Freesat 600–601", 'cbbc'],
+  ["Sky Kids", "Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (Kids Pack) — pay TV, £8 as a Sky add-on", 'now'],
   ["Cartoon Network", "Sky 601–602 · Sky Glass/Stream 209 · Virgin 704–705 · NOW Entertainment — pay TV", 'now'],
   ["Adult Swim", "not a UK channel — the E4 late-night block ended in October 2025; Rick and Morty and the rest now stream on HBO Max", 'hbo'],
   ["Toonami", "not a UK channel — the UK Toonami channel closed in 2007; it is now Adult Swim's Saturday-night anime block in the US, and its shows stream on HBO Max", 'hbo'],
@@ -1623,6 +1623,7 @@ const CHANNELS = [
   ["Tiny Pop", "Freeview 205–207 — free, streamed", null, 'noAppTv'],
   ["Ketchup TV", "Freeview 208 — free, streamed", null, 'noAppTv'],
   ["Ketchup Too", "Freeview 209 — free, streamed", null, 'noAppTv'],
+  ["Cartoon Classics", "Freeview 210 — free, streamed", null, 'noAppTv'],
   ["BBC News", "iPlayer · Freeview 231 · Freesat 200 · YouTube (free)", 'bbcnews'],
   ["BBC Parliament", "Freeview 232 · Sky 504 · Sky Glass/Stream 503 · Virgin 605 · Freesat 201 — free", 'parl'],
   ["BBC Red Button", "Freeview 250 & 601 · Sky 970 — free, extra BBC streams and live events", 'parl'],
@@ -1779,7 +1780,7 @@ const CH_ES = [
   "Sky 165 · Sky Glass/Stream 145 · Virgin 182 — de pago, no está en Freeview ni en Freesat",
   "Freeview 83 (de 18:00 a 0:00, no en Gales) · Sky 170 · Sky Glass/Stream 171 · Virgin 136 · Freesat 162 — gratis; Together TV+1 en Freeview 90",
   "Freeview 64 (5:00–2:00) · Sky 156 · Sky Glass/Stream 169 · Virgin 174 · Freesat 161 — gratis",
-  "Sky 178 — gratis, viajes y comida",
+  "Freeview 98 · Sky 178 — gratis, viajes y comida",
   "Sky Glass/Stream 417 — deportes electrónicos y videojuegos",
   "Virgin 540 — gratis, deporte, música y aventura",
   "Sky 705 · Sky Glass/Stream 702 · Virgin 803 — de pago, entretenimiento en hindi, antes Utsav Plus",
@@ -1803,8 +1804,8 @@ const CH_ES = [
   "Sky 710 · Sky Glass/Stream 716 — de pago, noticias y entretenimiento",
   "Freeview 84 (13:00–5:00 en antena, en streaming de 0:00 a 13:00) · Sky 173 · Sky Glass/Stream 170 · Virgin 187 · Freesat 155 — gratis",
   "Freeview 56 (79 en Mánchester), That’s TV 2 en el 65 y That’s Classics en el 93, con versiones locales en el 7 o el 8 en algunas zonas — gratis, solo por antena; no está en Sky, Virgin ni Freesat",
-  "BBC iPlayer (gratis) · Freeview 201–204 · Freesat 600–601",
-  "BBC iPlayer (gratis) · Freeview 201–204 · Freesat 600–601",
+  "BBC iPlayer (gratis) · Freeview 201–204 · Sky 607 · Freesat 600–601",
+  "BBC iPlayer (gratis) · Freeview 201–204 · Sky 608 · Freesat 600–601",
     "Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (paquete infantil) — de pago, 8 £ como extra de Sky",
   "Sky 601–602 · Sky Glass/Stream 209 · Virgin 704–705 · NOW Entertainment — de pago",
   "no es un canal británico: el bloque nocturno de E4 terminó en octubre de 2025; Rick and Morty y el resto se ven ahora en HBO Max",
@@ -1820,6 +1821,7 @@ const CH_ES = [
   "Freeview 205–207 — gratis, en streaming",
   "Freeview 208 — gratis, en streaming",
   "Freeview 209 — gratis, en streaming",
+  "Freeview 210 — gratis, en streaming",
   "iPlayer · Freeview 231 · Freesat 200 · YouTube\u00A0(gratis)",
   "Freeview 232 · Sky 504 · Sky Glass/Stream 503 · Virgin 605 · Freesat 201 — gratis",
   "Freeview 250 y 601 · Sky 970 — gratis, emisiones extra de la BBC y eventos en directo",
@@ -1870,11 +1872,11 @@ const CH_NAME_ES = {
   56: "Apple TV (originales de Apple)",
   61: "Netflix (originales y películas)",
   62: "Prime Video (originales y películas de Amazon)",
-  158: "Noticias locales",
-  160: "CNBC (el canal de negocios de NBC)",
-  177: "NBC 6 (Miami)",
-  178: "Radio y pódcast",
-  179: "EWTN católico"
+  159: "Noticias locales",
+  161: "CNBC (el canal de negocios de NBC)",
+  178: "NBC 6 (Miami)",
+  179: "Radio y pódcast",
+  180: "EWTN católico"
 };
 
 const MUSIC_NAME_ES = {};
@@ -1902,7 +1904,8 @@ let shown = [];            // what is on screen, so the download matches exactly
 // channels that belong to the Kids tab, so a search there stays in its lane
 const KIDS_CHANNELS = new Set(['CBBC', 'CBeebies', 'Sky Kids', 'Cartoon Network',
   'Cartoonito', 'Boomerang', 'Nickelodeon', 'Nicktoons', 'Nick Jr', 'Disney Jr',
-  'BabyTV', 'POP', 'Tiny Pop', 'Ketchup TV', 'Ketchup Too', 'RTÉjr / Cúla4']);
+  'BabyTV', 'POP', 'Tiny Pop', 'Ketchup TV', 'Ketchup Too', 'Cartoon Classics',
+  'RTÉjr / Cúla4']);
 
 const FREE_SERVICES = new Set(['BBC iPlayer', 'ITVX', 'Channel 4', '5', 'U', 'Freeview',
   'Pluto TV', 'Tubi', 'Plex', 'YouTube', 'Prime Video Free']);

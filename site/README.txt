@@ -333,3 +333,6 @@ December 2026
 - The three Utsav rows are Star Plus, Star Gold and Star Bharat again,
   as Sky's guide lists them since 13 August 2026; the notes say which
   name each one used to carry.
+- Three channel rows the audit found missing are in: Cartoon Classics on
+  Freeview 210 (in the kids stretch), Sky 607 and 608 on the CBBC and
+  CBeebies rows, and Freeview 98 on Travelxp.
