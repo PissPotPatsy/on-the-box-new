@@ -384,3 +384,6 @@ Diciembre de 2026
   alquilar" (To rent only en inglés) en el hueco de los canales, en vez
   de la frase al final de la descripción, y The Twilight Zone muestra
   "Solo para comprar". Así esas fichas ya no quedan vacías.
+- 28 Days Later ya no está en BBC iPlayer y solo se puede alquilar
+  (3,49 £), así que lleva la etiqueta de solo alquiler. Notting Hill ya
+  no es gratis en Channel 4; está en NOW (Sky Cinema).

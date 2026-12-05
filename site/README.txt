@@ -379,3 +379,6 @@ December 2026
   (Solo para alquilar in Spanish) in the slot where service chips go,
   instead of the sentence tacked onto the description, and The Twilight
   Zone shows "To buy only". Those cards no longer look empty.
+- 28 Days Later has left BBC iPlayer and now only rents (£3.49), so it
+  carries the rent-only badge. Notting Hill is no longer free on
+  Channel 4; it is on NOW (Sky Cinema).
