@@ -324,6 +324,8 @@ Diciembre de 2026
   Sky 621 y 624, Sky Glass/Stream 213 y 214.
 - Esa tarjeta son ahora dos: RTÉjr (2011) en Sky 621 y Sky Glass/Stream
   213, y Cúla4 (2023) en Sky 624 y 214.
+- La fila de Sony Entertainment TV ahora solo dice Sony TV, el nombre que
+  usa la guía de Sky.
 - BritBox tiene tarjeta avisando de que ya no existe: desde abril de
   2024 sus series solo están en ITVX Premium.
 - Esa tarjeta sigue arriba en la pestaña Telly con cualquier género

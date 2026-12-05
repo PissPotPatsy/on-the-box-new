@@ -319,6 +319,8 @@ December 2026
   621 & 624, Sky Glass/Stream 213 & 214.
 - That RTÉjr / Cúla4 card is now two: RTÉjr (2011) on Sky 621 and Sky
   Glass/Stream 213, and Cúla4 (2023) on Sky 624 and 214.
+- The Sony Entertainment TV row now just says Sony TV, the name in Sky's
+  guide.
 - BritBox has a card saying it has gone: since April 2024 its shows
   are only on ITVX Premium.
 - The BritBox card stays at the top of the Telly tab whatever genre
