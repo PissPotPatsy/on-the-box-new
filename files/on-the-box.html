@@ -2062,12 +2062,14 @@ const LANG = {
 const NUM = {
   en: { one: {title:'title', film:'film', series:'series'}, many: {title:'titles', film:'films', series:'series'},
         inG: g => ' in ' + g, free: ' — free to watch', women: ' — led by women', match: q => ` matching “${q}”`,
+        svc: ' and 1 service',
         none: 'Nothing doing. Try a shorter search — or have a proper look on JustWatch UK.',
         noneFree: 'Nothing free matches that. Clear the filters and have another go.',
         noneWomen: 'No titles led by women match that. Clear the filters and have another go.',
         noneFreeG: g => `Nothing free in ${g} just yet. Clear the filters and have another go.` },
   es: { one: {title:'título', film:'película', series:'serie'}, many: {title:'títulos', film:'películas', series:'series'},
         inG: g => ' de ' + g, free: ' — gratis', women: ' — protagonizadas por mujeres', match: q => ` que coinciden con “${q}”`,
+        svc: ' y 1 servicio',
         none: 'Nada por aquí. Prueba con una búsqueda más corta — o échale un vistazo a JustWatch UK.',
         noneFree: 'No hay nada gratis que coincida. Borra los filtros y vuelve a probar.',
         noneWomen: 'No hay títulos protagonizados por mujeres que coincidan. Borra los filtros y vuelve a probar.',
@@ -2302,7 +2304,13 @@ function renderCatalog(){
 
   const N = NUM[lang] || NUM.en;
   const label = filter === 'movie' ? 'film' : filter === 'tv' ? 'series' : 'title';
-  let msg = items.length + ' ' + (items.length === 1 ? N.one[label] : N.many[label]);
+  // a service notice is not a programme, so it is counted apart
+  const svcN = items.filter(it => it.k === 'svc').length;
+  const progs = items.length - svcN;
+  let msg;
+  if (svcN && progs) msg = progs + ' ' + (progs === 1 ? N.one[label] : N.many[label]) + N.svc;
+  else if (svcN) msg = items.length + ' ' + (items.length === 1 ? N.one.title : N.many.title);
+  else msg = items.length + ' ' + (items.length === 1 ? N.one[label] : N.many[label]);
   if (genre !== 'all') msg += N.inG(gname(genre));
   if (womenOnly) msg += N.women;
   if (freeOnly) msg += N.free;

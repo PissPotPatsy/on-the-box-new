@@ -327,4 +327,6 @@ Diciembre de 2026
 - BritBox tiene tarjeta avisando de que ya no existe: desde abril de
   2024 sus series solo están en ITVX Premium.
 - Esa tarjeta sigue arriba en la pestaña Telly con cualquier género
-  elegido, para que nadie busque una app que cerró.
+  elegido, para que nadie busque una app que cerró. El recuento de
+  arriba dice "13 series y 1 servicio de Terror" en vez de contar el
+  aviso como una serie.

@@ -322,4 +322,6 @@ December 2026
 - BritBox has a card saying it has gone: since April 2024 its shows
   are only on ITVX Premium.
 - The BritBox card stays at the top of the Telly tab whatever genre
-  is picked, so nobody goes looking for an app that closed.
+  is picked, so nobody goes looking for an app that closed. The count
+  above the cards reads "13 series and 1 service in Horror" rather
+  than calling the notice a series.
