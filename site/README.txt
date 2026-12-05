@@ -396,3 +396,6 @@ December 2026
   Fishing series 1–3 and 5 go on 31 January 2027, This Country series
   2–3 on 27 January 2027, and Gavin & Stacey, every series and special,
   on 14 February 2027.
+- BBC iPlayer is gone from six cards whose runs end before March:
+  Octonauts, Bluey, Fireman Sam, Bob the Builder, Peter Rabbit and
+  The Worst Witch. Each keeps its other services.

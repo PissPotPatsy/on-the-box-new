@@ -403,3 +403,6 @@ Diciembre de 2026
   temporadas 1–3 y 5 de Gone Fishing el 31 de enero de 2027, las
   temporadas 2–3 de This Country el 27 de enero de 2027, y Gavin &
   Stacey, todas sus temporadas y especiales, el 14 de febrero de 2027.
+- BBC iPlayer desaparece de seis fichas cuya emisión acaba antes de
+  marzo: Octonauts, Bluey, Fireman Sam, Bob the Builder, Peter Rabbit
+  y The Worst Witch. Cada una mantiene sus otros servicios.
