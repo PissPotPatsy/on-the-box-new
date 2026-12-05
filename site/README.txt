@@ -382,3 +382,8 @@ December 2026
 - 28 Days Later has left BBC iPlayer and now only rents (£3.49), so it
   carries the rent-only badge. Notting Hill is no longer free on
   Channel 4; it is on NOW (Sky Cinema).
+- Nine films have left BBC iPlayer: Bridget Jones's Diary, Longlegs,
+  Shaun the Sheep Movie, Past Lives, Blue Velvet, Zog, Last Christmas,
+  Get Out and The Substance. Each keeps its other services, and Past
+  Lives, Blue Velvet, Longlegs and Zog now show the rent-only badge.
+  (Their iPlayer windows end between 8 Dec 2026 and 31 Jan 2027.)

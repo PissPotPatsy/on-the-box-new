@@ -387,3 +387,9 @@ Diciembre de 2026
 - 28 Days Later ya no está en BBC iPlayer y solo se puede alquilar
   (3,49 £), así que lleva la etiqueta de solo alquiler. Notting Hill ya
   no es gratis en Channel 4; está en NOW (Sky Cinema).
+- Nueve películas han salido de BBC iPlayer: Bridget Jones's Diary,
+  Longlegs, Shaun the Sheep Movie, Past Lives, Blue Velvet, Zog,
+  Last Christmas, Get Out y The Substance. Mantienen sus otros
+  servicios, y Past Lives, Blue Velvet, Longlegs y Zog llevan ahora la
+  etiqueta de solo alquiler. (Sus ventanas en iPlayer terminan entre
+  el 8 de diciembre de 2026 y el 31 de enero de 2027.)
