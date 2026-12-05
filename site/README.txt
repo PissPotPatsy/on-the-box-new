@@ -434,3 +434,7 @@ December 2026
   Bee, The Repair Shop, Interview with the Vampire, Postman Pat:
   Special Delivery Service, Chuggington, Horrible Histories, Deadly
   60 and Scooby-Doo and Guess Who?.
+- The seven Julia Donaldson films — The Gruffalo, Room on the Broom,
+  Stick Man, The Highway Rat, Superworm, Tiddler and The Snail and
+  the Whale — now show a new "To buy or rent" badge. Each can be
+  bought or rented in the UK, so neither old badge told the truth.

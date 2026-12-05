@@ -445,3 +445,8 @@ Diciembre de 2026
   Great British Sewing Bee, The Repair Shop, Interview with the
   Vampire, Postman Pat: Special Delivery Service, Chuggington,
   Horrible Histories, Deadly 60 y Scooby-Doo and Guess Who?.
+- Las siete películas de Julia Donaldson — The Gruffalo, Room on the
+  Broom, Stick Man, The Highway Rat, Superworm, Tiddler y The Snail
+  and the Whale — muestran una nueva etiqueta «Para comprar o
+  alquilar». Todas se pueden comprar o alquilar en el Reino Unido,
+  así que ninguna de las dos etiquetas anteriores era correcta.
