@@ -428,3 +428,9 @@ December 2026
   a download on Amazon Video and Sky Store. Old Jack's Boat and The
   Story of Tracy Beaker are gone from the list, as neither is sold
   digitally here.
+- Thirteen more cards now show the buy-only badge, as each is sold in
+  the UK but has no other stream: Happy Valley, Vigil, I May Destroy
+  You, Call the Midwife, The Thick of It, The Great British Sewing
+  Bee, The Repair Shop, Interview with the Vampire, Postman Pat:
+  Special Delivery Service, Chuggington, Horrible Histories, Deadly
+  60 and Scooby-Doo and Guess Who?.

@@ -439,3 +439,9 @@ Diciembre de 2026
   se vende en descarga en Amazon Video y Sky Store. Old Jack's Boat y
   The Story of Tracy Beaker salen de la lista, porque ninguna se vende
   en digital aquí.
+- Otras trece fichas muestran la etiqueta de solo compra, porque se
+  venden en el Reino Unido y no tienen otro servicio: Happy Valley,
+  Vigil, I May Destroy You, Call the Midwife, The Thick of It, The
+  Great British Sewing Bee, The Repair Shop, Interview with the
+  Vampire, Postman Pat: Special Delivery Service, Chuggington,
+  Horrible Histories, Deadly 60 y Scooby-Doo and Guess Who?.
