@@ -406,3 +406,8 @@ Diciembre de 2026
 - BBC iPlayer desaparece de seis fichas cuya emisión acaba antes de
   marzo: Octonauts, Bluey, Fireman Sam, Bob the Builder, Peter Rabbit
   y The Worst Witch. Cada una mantiene sus otros servicios.
+- Cinco fichas avisan ahora de cuándo acaban sus episodios en BBC
+  iPlayer: Topsy and Tim el 31 de marzo de 2027, Would I Lie to You?
+  para el 1 de abril de 2027, y cuatro episodios de Grace's Amazing
+  Machines (10 de abril), Swashbuckle (15 de abril) y los especiales
+  de Dodger (18 de abril).

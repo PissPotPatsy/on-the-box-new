@@ -399,3 +399,7 @@ December 2026
 - BBC iPlayer is gone from six cards whose runs end before March:
   Octonauts, Bluey, Fireman Sam, Bob the Builder, Peter Rabbit and
   The Worst Witch. Each keeps its other services.
+- Five cards now say when their BBC iPlayer episodes end: Topsy and
+  Tim on 31 March 2027, Would I Lie to You? by 1 April 2027, and
+  four episodes each of Grace's Amazing Machines (10 April),
+  Swashbuckle (15 April) and Dodger's specials (18 April).
