@@ -430,3 +430,8 @@ Diciembre de 2026
   todas a la venta en Apple TV. Topsy and Tim y The Next Step salen
   de la lista: no se venden ni se emiten en ningún otro sitio del
   Reino Unido.
+- Las seis fichas de solo compra dan ya una idea del precio en
+  Apple TV: 8,99 £ Raa Raa, 7,99 £ los volúmenes de Something
+  Special, 9,99 £ Dodger, entre 7,99 y 9,99 £ The Traitors, 9,99 £
+  por temporada This Country (The Aftermath 2,49 £) y entre 9,99 y
+  15,99 £ Silent Witness.

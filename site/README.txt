@@ -419,3 +419,8 @@ December 2026
   Silent Witness, The Traitors and Something Special, all sold on
   Apple TV. Topsy and Tim and The Next Step are gone from the list:
   neither is sold or streamed anywhere else in the UK.
+- The six buy-only cards now give an idea of the Apple TV price:
+  £8.99 for Raa Raa, £7.99 for Something Special's volumes, £9.99 for
+  Dodger, £7.99 to £9.99 for The Traitors, £9.99 a series for This
+  Country (The Aftermath £2.49) and £9.99 to £15.99 for Silent
+  Witness.
