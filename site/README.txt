@@ -327,3 +327,6 @@ December 2026
   is picked, so nobody goes looking for an app that closed. The count
   above the cards reads "13 series and 1 service in Horror" rather
   than calling the notice a series.
+- The channel list and the music list on the Live TV tab each have a
+  "Download this list (CSV)" button, so the whole channel list can be
+  kept as a spreadsheet, in whichever language is on screen.

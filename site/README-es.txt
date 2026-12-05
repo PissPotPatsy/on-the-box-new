@@ -332,3 +332,6 @@ Diciembre de 2026
   elegido, para que nadie busque una app que cerró. El recuento de
   arriba dice "13 series y 1 servicio de Terror" en vez de contar el
   aviso como una serie.
+- La lista de canales y la de música de la pestaña Live TV tienen su
+  botón "Descargar esta lista (CSV)", para guardar todos los canales
+  como hoja de cálculo, en el idioma que esté en pantalla.

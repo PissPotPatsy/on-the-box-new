@@ -275,6 +275,12 @@
   }
   .gchip.dl-search:hover{color:var(--text);border-color:rgba(216,180,90,.55)}
   .gchip.dl-search[hidden]{display:none}
+  .list-dl{margin:14px 0 0}
+  .gchip.list-csv{
+    border-radius:14px;background:var(--panel);
+    color:var(--muted);font-size:13.5px;gap:8px;white-space:nowrap;
+  }
+  .gchip.list-csv:hover{color:var(--text);border-color:rgba(216,180,90,.55)}
   .dl-ico{font-size:15px;line-height:1}
   .grid{
     display:grid;
@@ -713,10 +719,12 @@
       <p class="section-sub" data-i18n="chanSub">For when you know the channel but not the app or the box it comes on.</p>
       <p class="section-sub chan-note" data-i18n="chanNote">Sky no longer publishes a channel list for Sky Q, so the satellite numbers here come from published listings — if one looks wrong, trust the TV guide on your box.</p>
       <div class="channels" id="channels"></div>
+      <p class="list-dl"><button class="gchip list-csv" type="button" data-csv="channels" data-i18n="dlList">⤓ Download this list (CSV)</button></p>
 
       <h2 class="section-title" data-i18n="musicTitle">Music and music videos</h2>
       <p class="section-sub" data-i18n="musicSub">The Box channels — 4Music, Kiss, Kerrang! — shut in 2024, so the videos moved. These are the music channels still running — all free — plus Spotify, which streams the songs rather than showing videos.</p>
       <div class="channels" id="music"></div>
+      <p class="list-dl"><button class="gchip list-csv" type="button" data-csv="music" data-i18n="dlList">⤓ Download this list (CSV)</button></p>
 
       <h2 class="section-title" data-i18n="dlTitle">Downloads: films and telly to take with you</h2>
       <p class="section-sub" data-i18n="dlSub">Most paid services let you keep things on a phone or tablet for when the signal goes — but the plan you need, the devices, and how long the download lasts all differ. None of them download to a TV box or a browser; it only works inside the service's own app.</p>
@@ -1921,6 +1929,7 @@ const LANG = {
     allGenres: 'All genres',
     gClassics: 'Classics (pre-1990)',
     dlClassics: '⤓ Download this list (CSV)',
+    dlList: '⤓ Download this list (CSV)',
     clearFilters: 'Clear all filters',
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
@@ -1997,6 +2006,7 @@ const LANG = {
     allGenres: 'Todos los géneros',
     gClassics: 'Clásicos (antes de 1990)',
     dlClassics: '⤓ Descargar esta lista (CSV)',
+    dlList: '⤓ Descargar esta lista (CSV)',
     clearFilters: 'Borrar filtros',
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
@@ -2606,6 +2616,31 @@ document.getElementById('dlClassics').addEventListener('click', () => {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+
+// the channel lists leave as a spreadsheet too, and it is the list on screen:
+// names and numbers come from the rendered rows, so Spanish exports Spanish
+const DL_FILE = { channels: ['canales', 'channels'], music: ['musica', 'music'] };
+document.querySelectorAll('[data-csv]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const cell = v => '"' + String(v).replace(/"/g, '""') + '"';
+    const head = lang === 'es' ? ['Canal', 'Dónde verlo'] : ['Channel', 'Where to watch'];
+    const lines = [head.map(cell).join(',')];
+    document.getElementById(btn.dataset.csv).querySelectorAll('.chan').forEach(row => {
+      const name = row.querySelector('.name').textContent.trim();
+      const where = row.querySelector('.where').textContent.trim();
+      lines.push([name, where].map(cell).join(','));
+    });
+    const blob = new Blob(['\ufeff' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    const [esName, enName] = DL_FILE[btn.dataset.csv];
+    a.href = URL.createObjectURL(blob);
+    a.download = 'on-the-box-' + (lang === 'es' ? esName : enName) + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
 });
 
 // a rotated phone changes the room in the search field, so re-pick the hint
