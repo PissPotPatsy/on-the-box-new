@@ -363,3 +363,8 @@ December 2026
   Store price we could not confirm in favour of the 4.99 Prime Video
   channel, and Virgin TV starts at 31.99 for the 200+ channel bundle,
   with the 28.99 Flex TV deal named separately.
+- Three free-to-watch cards were brought up to date: U now includes
+  U&Eden and names both paid channels (U&Gold and U&Alibi); BFI Player
+  says it is mainly a 6.99 a month subscription, with rentals and a free
+  archive section; and the CBS card says the American network has no
+  home here, rather than "CBS has no UK channel".

@@ -368,3 +368,8 @@ Diciembre de 2026
   cambia el precio de la App Store, que no pudimos confirmar, por el
   canal de Prime Video de 4,99 £, y Virgin TV empieza en 31,99 £ con el
   paquete de más de 200 canales; el de Flex TV (28,99 £) va aparte.
+- Se han puesto al día tres tarjetas de gratis: U incluye U&Eden y nombra
+  los dos canales de pago (U&Gold y U&Alibi); BFI Player dice que es
+  sobre todo una suscripción de 6,99 £ al mes, con alquileres y una
+  sección de archivo gratis; y la tarjeta de CBS aclara que la cadena
+  estadounidense no emite aquí, en vez de decir que CBS no tiene canal.
