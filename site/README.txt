@@ -321,3 +321,5 @@ December 2026
   Glass/Stream 213, and Cúla4 (2023) on Sky 624 and 214.
 - BritBox has a card saying it has gone: since April 2024 its shows
   are only on ITVX Premium.
+- The BritBox card stays at the top of the Telly tab whatever genre
+  is picked, so nobody goes looking for an app that closed.

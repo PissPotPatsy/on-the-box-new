@@ -2233,13 +2233,15 @@ function posterArt(it, idx, c1, c2){
 
 function renderCatalog(){
   const q = qEl.value.trim().toLowerCase();
+  // a service notice keeps its place in Telly whatever genre is picked
+  const notice = it => it.k === 'svc' && filter === 'tv';
   const items = TITLES.filter(it => {
     if (filter === 'movie' && it.k !== 'movie') return false;
-    if (filter === 'tv' && it.k !== 'tv') return false;
+    if (filter === 'tv' && it.k !== 'tv' && !notice(it)) return false;
     if (filter === 'kids' && it.g !== 'Kids') return false;
     if (womenOnly && !it.w) return false;
     if (genre === 'classics' && it.y >= 1990) return false;
-    if (genre !== 'all' && genre !== 'classics' && it.g !== genre) return false;
+    if (genre !== 'all' && genre !== 'classics' && it.g !== genre && !notice(it)) return false;
     if (freeOnly && !isFree(it)) return false;
     if (!q) return true;
     return (it.t + ' ' + it.g + ' ' + it.y + ' ' + it.s.join(' ')).toLowerCase().includes(q);
@@ -2250,6 +2252,10 @@ function renderCatalog(){
     const bi = b.t.toLowerCase().startsWith(q) ? 0 : 1;
     return ai - bi || a.t.localeCompare(b.t);
   });
+  if (genre !== 'all') {
+    const at = items.findIndex(notice);
+    if (at > 0) items.unshift(items.splice(at, 1)[0]);
+  }
 
   shown = items;
   const chanHits = q && filter !== 'movie' ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {

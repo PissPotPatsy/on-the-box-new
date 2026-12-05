@@ -326,3 +326,5 @@ Diciembre de 2026
   213, y Cúla4 (2023) en Sky 624 y 214.
 - BritBox tiene tarjeta avisando de que ya no existe: desde abril de
   2024 sus series solo están en ITVX Premium.
+- Esa tarjeta sigue arriba en la pestaña Telly con cualquier género
+  elegido, para que nadie busque una app que cerró.
