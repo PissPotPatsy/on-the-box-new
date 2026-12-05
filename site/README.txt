@@ -336,3 +336,5 @@ December 2026
 - Three channel rows the audit found missing are in: Cartoon Classics on
   Freeview 210 (in the kids stretch), Sky 607 and 608 on the CBBC and
   CBeebies rows, and Freeview 98 on Travelxp.
+- The CBBC / CBeebies card now gives the Sky numbers too, so it reads
+  like the channel rows below it.

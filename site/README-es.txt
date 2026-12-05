@@ -341,3 +341,5 @@ Diciembre de 2026
 - Ya están las tres filas de canales que faltaban: Cartoon Classics en
   Freeview 210 (entre los infantiles), Sky 607 y 608 en las filas de
   CBBC y CBeebies, y Freeview 98 en Travelxp.
+- La tarjeta de CBBC / CBeebies ya da también los números de Sky, así
+  que dice lo mismo que las filas de canales de abajo.
