@@ -330,3 +330,6 @@ December 2026
 - The channel list and the music list on the Live TV tab each have a
   "Download this list (CSV)" button, so the whole channel list can be
   kept as a spreadsheet, in whichever language is on screen.
+- The three Utsav rows are Star Plus, Star Gold and Star Bharat again,
+  as Sky's guide lists them since 13 August 2026; the notes say which
+  name each one used to carry.

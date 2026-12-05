@@ -335,3 +335,6 @@ Diciembre de 2026
 - La lista de canales y la de música de la pestaña Live TV tienen su
   botón "Descargar esta lista (CSV)", para guardar todos los canales
   como hoja de cálculo, en el idioma que esté en pantalla.
+- Las tres filas de Utsav vuelven a ser Star Plus, Star Gold y Star
+  Bharat, como las lista la guía de Sky desde el 13 de agosto de 2026;
+  la nota dice qué nombre tenía cada una antes.
