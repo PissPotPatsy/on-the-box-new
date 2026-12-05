@@ -348,3 +348,7 @@ December 2026
 - The Sky Stream card gives the real rolling price (£18, not £15) and
   Ultimate from £24; HBO Max now says three plans, not four, and gives
   the 12-month TNT Sports price.
+- The printable Live TV guides (HTML and PDF, English and Spanish)
+  were rebuilt from the current channel list: 198 channels and 8
+  music rows, including the renames and the recent additions, and
+  dated 5 December 2026.

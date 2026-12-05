@@ -353,3 +353,7 @@ Diciembre de 2026
 - La tarjeta de Sky Stream da el precio real sin permanencia (18 £, no
   15 £) y Ultimate desde 24 £; HBO Max dice tres planes, no cuatro, y
   da el precio de TNT Sports con 12 meses.
+- Las guías imprimibles de TV en directo (HTML y PDF, en inglés y en
+  español) se han rehecho con la lista actual: 198 canales y 8 filas de
+  música, con los cambios de nombre y las últimas incorporaciones, y
+  fechadas el 5 de diciembre de 2026.
