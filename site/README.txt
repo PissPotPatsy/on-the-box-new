@@ -403,3 +403,7 @@ December 2026
   Tim on 31 March 2027, Would I Lie to You? by 1 April 2027, and
   four episodes each of Grace's Amazing Machines (10 April),
   Swashbuckle (15 April) and Dodger's specials (18 April).
+- Three cards now give their iPlayer exit dates: Raa Raa the Noisy
+  Lion on 30 April 2027, Yes Minister on 6 May 2027, and Grizzy and
+  the Lemmings by 2 June 2027. This Country's note now says it goes
+  for good on 26 May 2027.
