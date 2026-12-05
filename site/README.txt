@@ -424,3 +424,7 @@ December 2026
   Dodger, £7.99 to £9.99 for The Traitors, £9.99 a series for This
   Country (The Aftermath £2.49) and £9.99 to £15.99 for Silent
   Witness.
+- Doctor Who now shows the buy-only badge: the 2005 series is sold as
+  a download on Amazon Video and Sky Store. Old Jack's Boat and The
+  Story of Tracy Beaker are gone from the list, as neither is sold
+  digitally here.
