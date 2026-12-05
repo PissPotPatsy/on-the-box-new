@@ -363,3 +363,8 @@ Diciembre de 2026
   frase sin confirmar sobre CBS News 24/7 de la tarjeta de CBS en Pluto TV.
 - Ya está Red One (2024): la película navideña de acción con Dwayne
   Johnson y Chris Evans, en streaming en Prime Video.
+- Se han revisado las tarjetas de pago. HBO Max ya tiene cuatro planes
+  (faltaba el de 5,99 £ estándar con anuncios), la tarjeta de Shudder
+  cambia el precio de la App Store, que no pudimos confirmar, por el
+  canal de Prime Video de 4,99 £, y Virgin TV empieza en 31,99 £ con el
+  paquete de más de 200 canales; el de Flex TV (28,99 £) va aparte.

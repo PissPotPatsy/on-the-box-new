@@ -358,3 +358,8 @@ December 2026
   from the CBS on Pluto TV card.
 - Red One (2024) is on the list: the Christmas action film with Dwayne
   Johnson and Chris Evans, streaming on Prime Video.
+- The pay-TV cards were rechecked. HBO Max now has four plans (the 5.99
+  standard with adverts was missing), the Shudder card drops the App
+  Store price we could not confirm in favour of the 4.99 Prime Video
+  channel, and Virgin TV starts at 31.99 for the 200+ channel bundle,
+  with the 28.99 Flex TV deal named separately.
