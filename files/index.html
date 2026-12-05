@@ -1209,6 +1209,7 @@ const TITLES = [
   {t:"The Wizard of Oz", y:1939, k:"movie", g:"Musical", w:1, s:["HBO Max","NOW (Sky Cinema)"], d:{en:"A girl in Oz walks a yellow road with new friends.", es:"Una niña en Oz recorre un camino amarillo con nuevos amigos."}},
   {t:"Singin' in the Rain", y:1952, k:"movie", g:"Musical", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"A silent-film star learns to survive the arrival of sound.", es:"Una estrella del cine mudo aprende a sobrevivir a la llegada del sonoro."}},
   {t:"2001: A Space Odyssey", y:1968, k:"movie", g:"Sci-Fi", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"A ship's computer takes over while two astronauts investigate a signal.", es:"El ordenador de una nave toma el control mientras dos astronautas investigan una señal."}},
+  {t:"BritBox", y:2019, k:"svc", g:"Drama", s:["ITVX Premium"], d:{en:"Gone as a separate service: its shows now sit on ITVX Premium.", es:"Ya no existe como servicio propio: sus series están en ITVX Premium."}},
   {t:"It's a Wonderful Life", y:1946, k:"movie", g:"Drama", s:["NOW (Sky Cinema)"], d:{en:"A desperate man is shown what his town would be like without him.", es:"A un hombre desesperado le muestran cómo sería su pueblo sin él."}},
   {t:"Inspector Morse", y:1987, k:"tv", g:"Crime", s:["ITVX"], d:{en:"A cultured Oxford detective works murders with his sergeant.", es:"Un detective culto de Oxford resuelve asesinatos con su sargento."}},
   {t:"Agatha Christie's Poirot", y:1989, k:"tv", g:"Crime", s:["ITVX","Netflix"], d:{en:"Christie's Belgian detective solves tidy crimes with fussy genius.", es:"El detective belga de Christie resuelve crímenes ordenados con genio maniático."}},
@@ -1923,7 +1924,7 @@ const LANG = {
     clearFilters: 'Clear all filters',
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
-    kindFilm: 'Film', kindSeries: 'Series',
+    kindFilm: 'Film', kindSeries: 'Series', kindService: 'Service',
     watchLive: 'Watch live ↗', listings: 'Listings ↗', openSky: 'Open Sky ↗',
     androidApp: 'Android app ↗',
     installApp: 'Install app',
@@ -1999,7 +2000,7 @@ const LANG = {
     clearFilters: 'Borrar filtros',
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
-    kindFilm: 'Película', kindSeries: 'Serie',
+    kindFilm: 'Película', kindSeries: 'Serie', kindService: 'Servicio',
     watchLive: 'Ver en directo ↗', listings: 'Programación ↗', openSky: 'Abrir Sky ↗',
     androidApp: 'App Android ↗',
     installApp: 'Instalar app',
@@ -2273,7 +2274,7 @@ function renderCatalog(){
     return `<article class="card">
       <div class="poster" style="--c1:${c1};--c2:${c2}">
         ${posterArt(it, i, c1, c2)}
-        <span class="kind">${esc(it.k === 'movie' ? t('kindFilm') : t('kindSeries'))}</span>
+        <span class="kind">${esc(it.k === 'movie' ? t('kindFilm') : it.k === 'svc' ? t('kindService') : t('kindSeries'))}</span>
         ${(it.g === 'Steamy' || it.r === 18) ? '<span class="rate" title="18-rated">18</span>' : ''}
         <span class="mono">${esc(monogram(it.t))}</span>
       </div>
