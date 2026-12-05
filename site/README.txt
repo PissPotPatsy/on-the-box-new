@@ -409,3 +409,8 @@ December 2026
   for good on 26 May 2027.
 - The QI card now says 339 of its episodes leave BBC iPlayer by
   3 March 2027, while four stay until March 2028.
+- Five cards now say which of their episodes leave BBC iPlayer in
+  2027: The Traitors loses its Fireplace extra on 4 February,
+  Silent Witness series 29, 1 and 5 by 28 May, Something Special's
+  We're All Friends episodes on 25 April, The Next Step series 1 on
+  30 April and Malory Towers series 1 on 17 May.

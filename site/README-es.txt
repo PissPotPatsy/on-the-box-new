@@ -418,3 +418,9 @@ Diciembre de 2026
 - La ficha de QI dice ahora que 339 de sus episodios salen de BBC
   iPlayer para el 3 de marzo de 2027, mientras que cuatro siguen
   hasta marzo de 2028.
+- Cinco fichas dicen ya qué episodios suyos salen de BBC iPlayer en
+  2027: The Traitors pierde su extra The Fireplace el 4 de febrero,
+  Silent Witness las temporadas 29, 1 y 5 para el 28 de mayo, los
+  episodios de We're All Friends de Something Special el 25 de abril,
+  la temporada 1 de The Next Step el 30 de abril y la 1 de Malory
+  Towers el 17 de mayo.
