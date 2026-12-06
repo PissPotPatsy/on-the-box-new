@@ -499,3 +499,4 @@ Diciembre de 2026
 - Modo tele: géneros y buscador más compactos; se ve más la primera fila.
 - Modo tele: cabecera de 286 a 183px; el idioma pasa a la esquina.
 - Teles grandes: la página se ensancha desde 2000px y llena la pantalla.
+- Modo tele: botón «Volver arriba» al bajar por la página.

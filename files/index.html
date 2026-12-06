@@ -654,6 +654,10 @@
     .chip{font-size:10.5px;padding:2px 6px}
   }
 
+  /* Back to top is a television-only control (see TV mode below); on a phone or
+     a laptop the browser's own scrolling is close to hand, so it stays hidden. */
+  .toTop{display:none}
+
   /* ── TV mode ─────────────────────────────────────────────────────────────────
      A television reports 1920 or 1280 CSS pixels across a screen well over a
      metre wide, so the 12–13px text a laptop finds comfortable came out about
@@ -751,6 +755,29 @@
      cards keep roughly their old width and simply fit more onto a row. */
   @media (min-width:2000px){
     .wrap{max-width:min(2300px,92vw)}
+  }
+
+  /* A television is driven with a remote, and the catalogue runs to hundreds of
+     films: getting from the bottom of a shelf back up to the search bar and the
+     tabs meant holding "up" for a very long time. Once the header is out of
+     sight this button appears in the bottom corner, sized for a remote rather
+     than a fingertip, and one press returns to the top. */
+  @media (min-width:1200px){
+    .toTop{
+      display:none;position:fixed;right:28px;bottom:28px;z-index:30;
+      align-items:center;gap:9px;
+      font:inherit;font-size:17px;font-weight:700;
+      color:var(--text);background:rgba(20,25,34,.94);
+      border:1px solid rgba(216,180,90,.5);border-radius:999px;
+      padding:14px 24px;cursor:pointer;
+      box-shadow:0 12px 30px rgba(0,0,0,.55);
+      transition:border-color .16s, background .16s;
+    }
+    .toTop.show{display:inline-flex}
+    .toTop:hover,.toTop:focus-visible{
+      border-color:var(--brass);background:rgba(28,34,46,.98);
+    }
+    .toTop:focus-visible{outline:3px solid rgba(216,180,90,.55);outline-offset:3px}
   }
 </style>
 </head>
@@ -978,6 +1005,8 @@
 
     <span style="white-space:nowrap"> ·&nbsp;<a href="https://www.crunchyroll.com" target="_blank" rel="noopener">Crunchyroll</a></span>
   </footer>
+
+  <button type="button" class="toTop" id="toTop" data-i18n="backTop">↑ Back to top</button>
 </div>
 
 <script>
@@ -2127,6 +2156,7 @@ const LANG = {
     dlClassics: '⤓ Download this list (CSV)',
     dlList: '⤓ Download this list (CSV)',
     clearFilters: 'Clear all filters',
+    backTop: '↑ Back to top',
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     rentOnly: 'To rent only', buyOnly: 'To buy only', buyOrRent: 'To buy or rent',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
@@ -2211,6 +2241,7 @@ const LANG = {
     dlClassics: '⤓ Descargar esta lista (CSV)',
     dlList: '⤓ Descargar esta lista (CSV)',
     clearFilters: 'Borrar filtros',
+    backTop: '↑ Volver arriba',
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     rentOnly: 'Solo para alquilar', buyOnly: 'Solo para comprar', buyOrRent: 'Para comprar o alquilar',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
@@ -2986,6 +3017,30 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   fetch(a.getAttribute('href'), { method: 'HEAD', cache: 'no-store' })
     .then(r => { if (!r.ok) drop(); })
     .catch(drop);
+})();
+
+// In TV mode a Back to top button appears as soon as the header has scrolled
+// away, so one press of the remote is enough to get back to the search bar and
+// the tabs instead of holding "up" for a few hundred films. Phones and laptops
+// keep the browser's own scrolling, so there the button never shows.
+(function () {
+  const btn = document.getElementById('toTop');
+  if (!btn) return;
+  const tv = matchMedia('(min-width:1200px)');
+  let raf = null;
+  function sync(){
+    raf = null;
+    btn.classList.toggle('show', tv.matches && scrollY > 600);
+  }
+  function schedule(){ if (raf === null) raf = requestAnimationFrame(sync); }
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule, {passive:true});
+  if (tv.addEventListener) tv.addEventListener('change', sync);
+  btn.addEventListener('click', () => {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+  });
+  sync();
 })();
 </script>
 </body>
