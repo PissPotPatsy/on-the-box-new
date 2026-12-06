@@ -479,3 +479,4 @@ Diciembre de 2026
 - Añadido Late Fee TV: canales retro de dominio público, gratis y sin cuenta.
 - Añadido 90sTV: música, dibujos y anuncios de los 90, desde YouTube.
 - La intro de la lista gratis ahora nombra 90sTV para clips de los 90.
+- Añadido Turnstr+: películas y series gratis de cineastas independientes.
