@@ -657,11 +657,12 @@
   /* ── TV mode ─────────────────────────────────────────────────────────────────
      A television reports 1920 or 1280 CSS pixels across a screen well over a
      metre wide, so the 12–13px text a laptop finds comfortable came out about
-     6mm tall — half of what reads from a sofa three metres away. From 1400px
+     6mm tall — half of what reads from a sofa three metres away. From 1200px
      every piece of text steps up, and the header sheds the phone, install and
      zip furniture (the TV steps fold into one line) so the first row of films
-     is on screen without scrolling. */
-  @media (min-width:1400px){
+     is on screen without scrolling. 1200 rather than 1400 because plenty of
+     televisions report a 1280-wide viewport. */
+  @media (min-width:1200px){
     .wrap{max-width:1460px;padding:0 32px 80px}
     body{font-size:18px}
     h1{font-size:42px}
@@ -2826,7 +2827,7 @@ applyLang();
 // line so the films start on the first screen
 (function(){
   const tv=document.getElementById('tvSteps');
-  const sync=()=>{ if(tv) tv.open = innerWidth < 1400; };
+  const sync=()=>{ if(tv) tv.open = innerWidth < 1200; };
   sync();
   addEventListener('resize', sync);
 })();

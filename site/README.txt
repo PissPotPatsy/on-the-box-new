@@ -480,3 +480,4 @@ December 2026
 - New "On your TV" section: Samsung and LG browser steps, plus mirroring.
 - TV mode from 1400px: larger text and a compact header.
 - TV steps: type the address from the SmartThings or ThinQ app.
+- TV mode now starts at 1200px, so 1280-wide TVs get the bigger text.
