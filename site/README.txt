@@ -449,3 +449,4 @@ December 2026
 - Seven more kids shows now list YouTube: Fireman Sam, Postman Pat,
   Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher and
   Go Jetters.
+- Go Jetters no longer lists YouTube: only compilations, not full episodes.

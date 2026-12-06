@@ -462,3 +462,4 @@ Diciembre de 2026
 - Siete series infantiles más incluyen ahora YouTube: Fireman Sam,
   Postman Pat, Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher
   y Go Jetters.
+- Go Jetters ya no incluye YouTube: solo hay recopilaciones, no episodios completos.
