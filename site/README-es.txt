@@ -477,3 +477,4 @@ Diciembre de 2026
 - Añadida El tercer hombre: de 1949, en blanco y negro, gratis en Plex.
 - Añadido Christmas Plus: películas y canales navideños gratis.
 - Añadido Late Fee TV: canales retro de dominio público, gratis y sin cuenta.
+- Añadido 90sTV: música, dibujos y anuncios de los 90, desde YouTube.
