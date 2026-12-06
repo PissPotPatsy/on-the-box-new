@@ -485,6 +485,12 @@
 
   .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px;margin-top:6px}
 
+  /* The guide links wrapped onto a second row that was taller than the first,
+     because only that row held the longest text. Equal rows keep the block even. */
+  @media (min-width:641px){
+    #guide{grid-auto-rows:1fr}
+  }
+
   /* Each download row used to size to its own tallest card, so the rows stepped
      in height (164, then 132, then 148). Equal rows make the block even and put
      every "How it works" link on one line. */

@@ -489,3 +489,4 @@ Diciembre de 2026
 - Los nombres de canal tienen dos líneas fijas: las ubicaciones alinean.
 - Las descargas comparten altura de fila: los enlaces "Cómo funciona" alinean.
 - Las filas gratis comparten altura: los enlaces "Abrir" alinean.
+- Las filas de la guía de TV comparten altura: la segunda ya no es más alta.

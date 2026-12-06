@@ -476,3 +476,4 @@ December 2026
 - Channel names get a two-line slot on wide screens; locations align.
 - Download rows share one height; every "How it works" link lines up.
 - Free-list rows share one height; every "Open" link lines up.
+- TV-guide link rows share one height, so the second row matches.
