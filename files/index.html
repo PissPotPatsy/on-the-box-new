@@ -696,17 +696,22 @@
     .chan-note{font-size:15px}
 
     /* A 1280×720 set is only 720px tall, and the search bar, tabs and genre
-       chips were using 400px of it before the first film appeared. The letter
-       sizes stay as they were; the padding and margins around them shrink, and
-       the genre row runs the full width, so the first shelf starts much higher. */
+       chips were using over 400px of it before the first film appeared. The
+       padding around them shrinks, the genre strip runs the full width, and
+       the free/women toggles flow in with the genres instead of taking a row
+       of their own, so the chips need two rows rather than three or four and
+       the first shelf starts about 200px higher up the screen. */
+    .controls{padding-top:10px;padding-bottom:8px}
     .tabs{margin:6px 0 0}
     .tabs button{font-size:17px;padding:6px 15px}
-    .genres{margin:4px auto 0;max-width:1200px;gap:6px}
-    .gchip{font-size:15px;padding:5px 11px}
-    .gchip .n{font-size:12px}
-    .search input{font-size:18px;padding:7px 0}
+    .filters{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;
+      margin-top:4px;width:calc(100% + 64px);margin-left:-32px}
+    .filters > .genres{display:contents}
+    .gchip{font-size:14px;padding:4px 7px}
+    .gchip .n{font-size:11.5px}
+    .search input{font-size:18px;padding:5px 0}
     .search{padding:0 14px}
-    .count{margin:2px 2px 10px}
+    .count{margin:0 2px 8px}
     .more-free{font-size:16px}
 
     .chan .name{font-size:17px;line-height:1.45;min-height:calc(1.45em * 2)}
@@ -717,6 +722,12 @@
     .grow .gl a{font-size:15px;padding:7px 13px}
     footer{font-size:15px}
     .note{font-size:16px}
+  }
+
+  /* the Spanish genre names run a little longer than the English ones, so a
+     1200-wide set needs a touch less padding to keep the chips on two rows */
+  @media (min-width:1200px) and (max-width:1279px){
+    .gchip{font-size:13.5px;padding:4px 6px}
   }
 </style>
 </head>
@@ -2696,8 +2707,7 @@ document.getElementById('tabs').addEventListener('click', e => {
   live.hidden = !isLive;
   catalog.hidden = isLive;
   document.querySelector('.searchrow').style.display = isLive ? 'none' : '';
-  document.getElementById('genres').style.display = isLive ? 'none' : 'flex';
-  document.getElementById('freeRow').style.display = isLive ? 'none' : 'flex';
+  document.querySelector('.filters').style.display = isLive ? 'none' : '';
   if (!isLive) { renderGenres(); renderCatalog(); }
   // switching tab while scrolled down: bring the new view's top up under the pinned bar
   const to = Math.max(0, (isLive ? live : catalog).getBoundingClientRect().top + scrollY - document.querySelector('.controls').offsetHeight - 10);
@@ -2753,8 +2763,7 @@ document.getElementById('clearBtn').addEventListener('click', () => {
   live.hidden = true;
   catalog.hidden = false;
   document.querySelector('.searchrow').style.display = '';
-  document.getElementById('genres').style.display = 'flex';
-  document.getElementById('freeRow').style.display = 'flex';
+  document.querySelector('.filters').style.display = '';
   renderGenres();
   renderCatalog();
 });

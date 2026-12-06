@@ -496,3 +496,4 @@ Diciembre de 2026
 - Modo tele ahora desde 1200px: también en televisores de 1280.
 - Modo tele: las etiquetas de servicio y género suben a 16px.
 - Modo tele: buscador, pestañas y géneros más compactos; se ven las películas.
+- Modo tele: géneros y buscador más compactos; se ve más la primera fila.

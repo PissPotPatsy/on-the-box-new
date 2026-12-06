@@ -483,3 +483,4 @@ December 2026
 - TV mode now starts at 1200px, so 1280-wide TVs get the bigger text.
 - TV mode: service and tag chips are 16px, not 14px.
 - TV mode: tighter search, tabs and genre chips; 1280x720 shows the films.
+- TV mode: genre chips and search tighter; more of the first film row shows.
