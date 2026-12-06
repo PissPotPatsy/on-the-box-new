@@ -467,3 +467,5 @@ Diciembre de 2026
 - Spelunkr se suma a la lista de tele gratis: 39 canales retro hechos con cintas del archivo.
 - Texto de la ficha de Spelunkr recortado a dos líneas para que el enlace quede alineado.
 - Pluto TV UK enlaza ya directamente a pluto.tv/gb/, no al viejo redireccionamiento /uk/.
+- Channelbox entra en la lista gratis: más de 90 canales en Freeview 271 y Freely 561.
+- Añadida la videoteca gratis de YouTube: películas de estudio con anuncios, sin suscripción.

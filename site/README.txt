@@ -454,3 +454,5 @@ December 2026
 - Spelunkr joins the free TV list: 39 retro channels made from archive tapes.
 - Spelunkr card text trimmed to two lines so its link lines up.
 - Pluto TV UK now links straight to pluto.tv/gb/, not the old /uk/ redirect.
+- Channelbox joins the free list: 90+ channels on Freeview 271 and Freely 561.
+- YouTube's free film library added: studio films with ads, no subscription.
