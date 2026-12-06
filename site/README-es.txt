@@ -469,3 +469,4 @@ Diciembre de 2026
 - Pluto TV UK enlaza ya directamente a pluto.tv/gb/, no al viejo redireccionamiento /uk/.
 - Channelbox entra en la lista gratis: más de 90 canales en Freeview 271 y Freely 561.
 - Añadida la videoteca gratis de YouTube: películas de estudio con anuncios, sin suscripción.
+- La ficha de Channelbox ya no da cifra: canales gratis en 271 y 561.
