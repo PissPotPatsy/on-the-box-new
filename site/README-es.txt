@@ -488,3 +488,4 @@ Diciembre de 2026
 - Tarjetas de pago alineadas: descripción, etiquetas y enlace a la misma altura.
 - Los nombres de canal tienen dos líneas fijas: las ubicaciones alinean.
 - Las descargas comparten altura de fila: los enlaces "Cómo funciona" alinean.
+- Las filas gratis comparten altura: los enlaces "Abrir" alinean.

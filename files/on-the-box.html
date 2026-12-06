@@ -431,6 +431,12 @@
      link still sits level with its neighbours. */
   #freebies .bundle{min-height:159px}
   #freebies .bundle p{flex:1 1 auto}
+  /* Each free row used to size to its own tallest card (198, then 178, then
+     159), so the block stepped up and down. Equal rows give every card the same
+     height and put all the "Open" links on one line. */
+  @media (min-width:641px){
+    #freebies{grid-auto-rows:1fr}
+  }
   @media (max-width:380px){
     #freebies .bundle{min-height:176px}
   }

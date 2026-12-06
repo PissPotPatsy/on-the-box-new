@@ -475,3 +475,4 @@ December 2026
 - Pay TV cards line up: price, description, chips and link share a height.
 - Channel names get a two-line slot on wide screens; locations align.
 - Download rows share one height; every "How it works" link lines up.
+- Free-list rows share one height; every "Open" link lines up.
