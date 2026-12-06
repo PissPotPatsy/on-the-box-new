@@ -442,3 +442,5 @@ December 2026
   series are sold on Apple TV.
 - Antiques Roadshow now lists U next to BBC iPlayer: 68 episodes,
   apparently one recent series, are free with ads there.
+- In the Night Garden now lists YouTube next to BBC iPlayer: its
+  official channel posts full episodes.
