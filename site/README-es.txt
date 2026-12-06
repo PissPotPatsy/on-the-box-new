@@ -485,3 +485,4 @@ Diciembre de 2026
 - Las tarjetas gratis tienen altura mínima: las cortas ya no encogen.
 - Tarjetas gratis: las descripciones ya empiezan a la misma altura.
 - Descripciones más largas para BBC iPlayer, Plex, Samsung TV Plus y Rakuten TV.
+- Tarjetas de pago alineadas: descripción, etiquetas y enlace a la misma altura.

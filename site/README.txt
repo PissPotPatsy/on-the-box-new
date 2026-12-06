@@ -472,3 +472,4 @@ December 2026
 - Free cards now keep a minimum height, so short entries no longer shrink.
 - Free cards: descriptions sit level under the name, even when short.
 - Longer descriptions for BBC iPlayer, Plex, Samsung TV Plus and Rakuten TV.
+- Pay TV cards line up: price, description, chips and link share a height.
