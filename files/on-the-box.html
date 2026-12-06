@@ -478,6 +478,13 @@
   }
 
   .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px;margin-top:6px}
+
+  /* Each download row used to size to its own tallest card, so the rows stepped
+     in height (164, then 132, then 148). Equal rows make the block even and put
+     every "How it works" link on one line. */
+  @media (min-width:641px){
+    #downloads{grid-auto-rows:1fr}
+  }
   /* tablet: the third guide card has no partner, so let it use the whole row
      instead of leaving an empty slot beside it */
   /* stops at the width where three 255px cards start to fit side by side */

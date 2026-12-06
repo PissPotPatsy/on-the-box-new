@@ -474,3 +474,4 @@ December 2026
 - Longer descriptions for BBC iPlayer, Plex, Samsung TV Plus and Rakuten TV.
 - Pay TV cards line up: price, description, chips and link share a height.
 - Channel names get a two-line slot on wide screens; locations align.
+- Download rows share one height; every "How it works" link lines up.
