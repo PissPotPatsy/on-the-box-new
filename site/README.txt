@@ -469,3 +469,4 @@ December 2026
 - Turnstr+ added: free films and series from independent filmmakers.
 - Turnstr+ description shortened so its card matches the others.
 - Plex description lengthened so its card matches the others.
+- Free cards now keep a minimum height, so short entries no longer shrink.

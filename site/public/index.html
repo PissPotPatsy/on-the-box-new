@@ -425,6 +425,14 @@
     .price{font-size:12.5px}
   }
 
+  /* A one-line description used to shrink its free card below the two-line ones
+     beside it, so every card in the free list keeps the height of a two-line
+     description and its "Open" link sits level with its neighbours. */
+  #freebies .bundle{min-height:159px;justify-content:space-between}
+  @media (max-width:380px){
+    #freebies .bundle{min-height:176px}
+  }
+
   .channels{
     display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:10px;
     margin-top:6px;

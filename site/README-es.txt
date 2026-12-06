@@ -482,3 +482,4 @@ Diciembre de 2026
 - Añadido Turnstr+: películas y series gratis de cineastas independientes.
 - Descripción de Turnstr+ acortada para igualar la tarjeta a las demás.
 - La tarjeta de Plex ya tiene el mismo alto que las de al lado.
+- Las tarjetas gratis tienen altura mínima: las cortas ya no encogen.
