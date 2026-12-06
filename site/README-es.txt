@@ -495,3 +495,4 @@ Diciembre de 2026
 - Pasos de tele: escribe la dirección desde SmartThings o ThinQ.
 - Modo tele ahora desde 1200px: también en televisores de 1280.
 - Modo tele: las etiquetas de servicio y género suben a 16px.
+- Modo tele: buscador, pestañas y géneros más compactos; se ven las películas.

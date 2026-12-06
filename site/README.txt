@@ -482,3 +482,4 @@ December 2026
 - TV steps: type the address from the SmartThings or ThinQ app.
 - TV mode now starts at 1200px, so 1280-wide TVs get the bigger text.
 - TV mode: service and tag chips are 16px, not 14px.
+- TV mode: tighter search, tabs and genre chips; 1280x720 shows the films.
