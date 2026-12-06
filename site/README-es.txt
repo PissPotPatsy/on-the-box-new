@@ -471,3 +471,4 @@ Diciembre de 2026
 - Añadida la videoteca gratis de YouTube: películas de estudio con anuncios, sin suscripción.
 - La ficha de Channelbox ya no da cifra: canales gratis en 271 y 561.
 - Las fichas de iPlayer, ITVX, Channel 4 y 5 avisan de que hace falta cuenta gratis.
+- CBS en Pluto TV enlaza ya con la página británica de Pluto, no la estadounidense.

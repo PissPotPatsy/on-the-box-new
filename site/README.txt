@@ -458,3 +458,4 @@ December 2026
 - YouTube's free film library added: studio films with ads, no subscription.
 - Channelbox card now just says free channels on 271 and 561, no count.
 - iPlayer, ITVX, Channel 4 and 5 cards now say a free account is needed.
+- CBS on Pluto TV now links to the UK Pluto page, not the American one.
