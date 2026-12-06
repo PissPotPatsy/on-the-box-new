@@ -459,3 +459,4 @@ December 2026
 - Channelbox card now just says free channels on 271 and 561, no count.
 - iPlayer, ITVX, Channel 4 and 5 cards now say a free account is needed.
 - CBS on Pluto TV now links to the UK Pluto page, not the American one.
+- Channelbox text lengthened so its Open link lines up with its row.
