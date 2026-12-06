@@ -470,6 +470,13 @@
   .chan .acts a:hover{background:var(--panel-2);color:#fff}
   .chan .noapp{font-size:11.5px;color:#6f7a8e;margin-top:auto;padding-top:9px}
 
+  /* A long channel name wraps to two lines and used to push its location line
+     below its neighbours'. On a wide screen the name keeps room for two lines,
+     so every location line in a row starts at the same height. */
+  @media (min-width:641px){
+    .chan .name{line-height:1.45;min-height:calc(1.45em * 2)}
+  }
+
   .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px;margin-top:6px}
   /* tablet: the third guide card has no partner, so let it use the whole row
      instead of leaving an empty slot beside it */

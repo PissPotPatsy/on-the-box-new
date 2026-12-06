@@ -486,3 +486,4 @@ Diciembre de 2026
 - Tarjetas gratis: las descripciones ya empiezan a la misma altura.
 - Descripciones más largas para BBC iPlayer, Plex, Samsung TV Plus y Rakuten TV.
 - Tarjetas de pago alineadas: descripción, etiquetas y enlace a la misma altura.
+- Los nombres de canal tienen dos líneas fijas: las ubicaciones alinean.
