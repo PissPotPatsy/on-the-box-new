@@ -459,3 +459,6 @@ Diciembre de 2026
   canal oficial publica episodios completos.
 - Bluey, Teletubbies, Octonauts y Bob the Builder incluyen ahora
   YouTube: sus canales oficiales publican episodios completos.
+- Siete series infantiles más incluyen ahora YouTube: Fireman Sam,
+  Postman Pat, Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher
+  y Go Jetters.

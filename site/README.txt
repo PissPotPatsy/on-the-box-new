@@ -446,3 +446,6 @@ December 2026
   official channel posts full episodes.
 - Bluey, Teletubbies, Octonauts and Bob the Builder now list YouTube:
   their official channels post full episodes.
+- Seven more kids shows now list YouTube: Fireman Sam, Postman Pat,
+  Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher and
+  Go Jetters.
