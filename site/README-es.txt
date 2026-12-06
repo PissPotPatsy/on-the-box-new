@@ -481,3 +481,4 @@ Diciembre de 2026
 - La intro de la lista gratis ahora nombra 90sTV para clips de los 90.
 - Añadido Turnstr+: películas y series gratis de cineastas independientes.
 - Descripción de Turnstr+ acortada para igualar la tarjeta a las demás.
+- La tarjeta de Plex ya tiene el mismo alto que las de al lado.

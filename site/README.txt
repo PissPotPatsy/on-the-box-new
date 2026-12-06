@@ -468,3 +468,4 @@ December 2026
 - Free-list intro now names 90sTV for 1990s clips.
 - Turnstr+ added: free films and series from independent filmmakers.
 - Turnstr+ description shortened so its card matches the others.
+- Plex description lengthened so its card matches the others.
