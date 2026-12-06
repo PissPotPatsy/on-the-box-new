@@ -491,3 +491,4 @@ Diciembre de 2026
 - Las filas gratis comparten altura: los enlaces "Abrir" alinean.
 - Las filas de la guía de TV comparten altura: la segunda ya no es más alta.
 - Nueva sección «En la tele»: pasos en Samsung y LG, y compartir pantalla.
+- Modo tele desde 1400px: texto mayor y cabecera compacta.

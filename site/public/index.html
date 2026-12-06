@@ -130,7 +130,9 @@
   .install-steps b{color:var(--text)}
   .tv-steps{margin:18px auto 0;max-width:470px;font-size:12px;line-height:1.55;
     color:var(--muted);text-align:left}
-  .tv-steps h2{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--text)}
+  .tv-steps summary{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.02em;
+    color:var(--text);cursor:pointer;list-style-position:inside}
+  .tv-steps[open] summary{margin-bottom:6px}
   .tv-steps p{margin:0 0 5px}
   .tv-steps p:last-child{margin:0}
   .tv-steps b{color:var(--text)}
@@ -651,6 +653,64 @@
     .meta h3{font-size:13.5px;line-height:1.25}
     .chip{font-size:10.5px;padding:2px 6px}
   }
+
+  /* ── TV mode ─────────────────────────────────────────────────────────────────
+     A television reports 1920 or 1280 CSS pixels across a screen well over a
+     metre wide, so the 12–13px text a laptop finds comfortable came out about
+     6mm tall — half of what reads from a sofa three metres away. From 1400px
+     every piece of text steps up, and the header sheds the phone, install and
+     zip furniture (the TV steps fold into one line) so the first row of films
+     is on screen without scrolling. */
+  @media (min-width:1400px){
+    .wrap{max-width:1460px;padding:0 32px 80px}
+    body{font-size:18px}
+    h1{font-size:42px}
+    .strapline{font-size:13px;margin-top:7px}
+    .tag{font-size:17px;max-width:900px;margin-top:10px}
+    .region,.lang button{font-size:16px;padding:7px 14px}
+    .install,.install-hint,.install-steps,.install-zip,.install-zip-hint{display:none!important}
+    .tv-steps{max-width:900px;margin-top:10px;font-size:15px}
+    .tv-steps summary{font-size:15px}
+    .tv-steps p{font-size:15px;line-height:1.55}
+    header{padding:22px 0 18px}
+
+    .card .desc{font-size:17.5px;line-height:1.5;-webkit-line-clamp:5;min-height:0}
+    .card .sub{font-size:15.5px}
+    .meta h3{font-size:20px}
+    .meta{padding:16px 16px 18px;gap:11px}
+    .chip{font-size:14px;padding:4px 11px}
+    .chips,.bundle .chs{gap:7px}
+
+    .bundle{padding:20px;gap:10px}
+    .bundle h4{font-size:19px}
+    .bundle p{font-size:17.5px;line-height:1.5}
+    .bundle .watch{font-size:15.5px}
+    .chan .noapp{font-size:14.5px}
+    .price{font-size:15.5px}
+    .bundle .chip{font-size:14px}
+    #bundles .bundle .top{min-height:76px}
+    #bundles .bundle .chs{min-height:74px}
+
+    .section-title{font-size:26px;margin:42px 0 6px}
+    .section-sub{font-size:17px;max-width:900px}
+    .chan-note{font-size:15px}
+
+    .tabs button{font-size:17px;padding:11px 21px}
+    .gchip{font-size:15px;padding:9px 15px}
+    .gchip .n{font-size:13px}
+    .search input{font-size:18px}
+    .search{padding:0 14px}
+    .more-free{font-size:16px}
+
+    .chan .name{font-size:17px;line-height:1.45;min-height:calc(1.45em * 2)}
+    .chan .where{font-size:15px}
+    .chan .acts a{font-size:15px;padding:7px 13px}
+    .grow .gname{font-size:17px}
+    .grow .gsub{font-size:15px}
+    .grow .gl a{font-size:15px;padding:7px 13px}
+    footer{font-size:15px}
+    .note{font-size:16px}
+  }
 </style>
 </head>
 <body>
@@ -677,13 +737,13 @@
       <p data-i18n="installStepsChrome"><b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.</p>
       <p data-i18n="installStepsSamsung"><b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.</p>
     </div>
-    <div class="tv-steps">
-      <h2 data-i18n="tvTitle">On your TV</h2>
+    <details class="tv-steps" id="tvSteps">
+      <summary data-i18n="tvTitle">On your TV</summary>
       <p data-i18n="tvSub">Samsung and LG sets cannot install a website as an app, but their own browser opens <code>kitty-tickle-transport-78g9fv.freebuff.site</code> and keeps it as a bookmark, one click from the home bar.</p>
       <p data-i18n="tvSamsung"><b>Samsung</b> — open the Internet app (free from Apps if it is not there), type that address, then press ≡ and choose “Add to bookmarks” (newer sets: “Add to Home”).</p>
       <p data-i18n="tvLG"><b>LG</b> — open Web Browser from the home bar (or the LG Content Store), type the same address, then press … and choose “Add to Home”.</p>
       <p data-i18n="tvMirror"><b>No browser, or it will not load?</b> Mirror from your phone instead: Smart View on a Samsung, Screen Share on an LG.</p>
-    </div>
+    </details>
     <p class="install-zip"><a id="zipBtn" href="on-the-box-site.zip" download data-i18n="installZip">⤓ Download the whole page as a zip</a></p>
     <p class="install-zip-hint" data-i18n="installZipHint">Unzip it, then open on-the-box.html — the whole guide works without a connection, on a phone, tablet or TV browser.</p>
   </header>
@@ -2759,6 +2819,14 @@ addEventListener('resize', () => {
 });
 
 applyLang();
+// the TV steps are worth reading on a phone; on the TV itself they fold to one
+// line so the films start on the first screen
+(function(){
+  const tv=document.getElementById('tvSteps');
+  const sync=()=>{ if(tv) tv.open = innerWidth < 1400; };
+  sync();
+  addEventListener('resize', sync);
+})();
 renderGenres();
 renderCatalog();
 renderLive();
