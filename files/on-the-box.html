@@ -1146,7 +1146,7 @@ const TITLES = [
   {t:"Hey Duggee", y:2014, k:"tv", g:"Kids", s:["BBC iPlayer","Netflix"], d:{en:"A big dog and his squirrel club earn badges.", es:"Un perro grande y su club de ardillas ganan insignias."}},
   {t:"Octonauts", y:2010, k:"tv", g:"Kids", s:["Netflix","YouTube"], d:{en:"Underwater animals explore, rescue and protect the sea.", es:"Unos animales marinos exploran, rescatan y protegen el océano."}},
   {t:"Bing", y:2014, k:"tv", g:"Kids", s:["BBC iPlayer","Netflix","Prime Video","Disney+","YouTube"], d:{en:"A small rabbit learns ordinary things about being little.", es:"Un conejo pequeño aprende cosas normales de ser pequeño."}},
-  {t:"Go Jetters", y:2015, k:"tv", g:"Kids", s:["BBC iPlayer","Netflix"], d:{en:"Four heroes save landmarks from a mischief-making villain.", es:"Cuatro héroes salvan monumentos de un villano travieso."}},
+  {t:"Go Jetters", y:2015, k:"tv", g:"Kids", s:["BBC iPlayer","CBeebies","Netflix"], d:{en:"Four heroes save landmarks from a mischief-making villain.", es:"Cuatro héroes salvan monumentos de un villano travieso."}},
   {t:"Sarah & Duck", y:2013, k:"tv", g:"Kids", s:["BBC iPlayer","Netflix"], d:{en:"A girl and her duck have small, gentle adventures.", es:"Una niña y su pato viven pequeñas aventuras tranquilas."}},
   {t:"Numberblocks", y:2017, k:"tv", g:"Kids", s:["BBC iPlayer","Netflix"], d:{en:"Number characters teach counting and sums.", es:"Unos personajes numéricos enseñan a contar y a sumar."}},
   {t:"Something Special", y:2004, k:"tv", g:"Kids", s:[], buy:1, n:{en:"On Apple TV, the Mr Tumble volumes are £7.99 each.",es:"En Apple TV, los volúmenes de Mr Tumble cuestan 7,99 £ cada uno."}, d:{en:"Mr Tumble introduces children to language, with signs.", es:"Mr Tumble acerca el lenguaje a los niños con signos."}},
@@ -1916,7 +1916,7 @@ const KIDS_CHANNELS = new Set(['CBBC', 'CBeebies', 'Sky Kids', 'Cartoon Network'
   'RTÉjr / Cúla4']);
 
 const FREE_SERVICES = new Set(['BBC iPlayer', 'ITVX', 'Channel 4', '5', 'U', 'Freeview',
-  'Pluto TV', 'Tubi', 'Plex', 'YouTube', 'Prime Video Free']);
+  'Pluto TV', 'Tubi', 'Plex', 'YouTube', 'CBeebies', 'Prime Video Free']);
 const isFree = it => it.s.some(s => FREE_SERVICES.has(s));
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

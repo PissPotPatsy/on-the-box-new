@@ -463,3 +463,4 @@ Diciembre de 2026
   Postman Pat, Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher
   y Go Jetters.
 - Go Jetters ya no incluye YouTube: solo hay recopilaciones, no episodios completos.
+- Go Jetters incluye ahora CBeebies en lugar de YouTube: los episodios completos están en la tele.
