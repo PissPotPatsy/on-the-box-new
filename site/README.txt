@@ -485,3 +485,4 @@ December 2026
 - TV mode: tighter search, tabs and genre chips; 1280x720 shows the films.
 - TV mode: genre chips and search tighter; more of the first film row shows.
 - TV mode: header 286 to 183px; language moves to the corner, films higher.
+- Wide TVs: page widens above 2000px so the films fill the screen.

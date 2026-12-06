@@ -744,6 +744,14 @@
     .hmeta{display:flex;align-items:center;gap:10px;position:absolute;top:20px;right:0;margin:0}
     .hmeta .region,.hmeta .lang{margin-top:0}
   }
+
+  /* a 4K television reports 1920 or 2560 pixels across, and on those sets the
+     1460px column left a wide empty margin either side of the films. From
+     2000px the page takes nine tenths of the screen, capped at 2300px so the
+     cards keep roughly their old width and simply fit more onto a row. */
+  @media (min-width:2000px){
+    .wrap{max-width:min(2300px,92vw)}
+  }
 </style>
 </head>
 <body>
