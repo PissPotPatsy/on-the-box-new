@@ -475,3 +475,4 @@ Diciembre de 2026
 - Alargado el texto de Channelbox para que su enlace quede alineado.
 - La entradilla de la lista gratis nombra ya YouTube y Channelbox.
 - Añadida El tercer hombre: de 1949, en blanco y negro, gratis en Plex.
+- Añadido Christmas Plus: películas y canales navideños gratis.
