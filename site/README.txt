@@ -481,3 +481,4 @@ December 2026
 - TV mode from 1400px: larger text and a compact header.
 - TV steps: type the address from the SmartThings or ThinQ app.
 - TV mode now starts at 1200px, so 1280-wide TVs get the bigger text.
+- TV mode: service and tag chips are 16px, not 14px.
