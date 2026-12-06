@@ -473,3 +473,4 @@ Diciembre de 2026
 - Las fichas de iPlayer, ITVX, Channel 4 y 5 avisan de que hace falta cuenta gratis.
 - CBS en Pluto TV enlaza ya con la página británica de Pluto, no la estadounidense.
 - Alargado el texto de Channelbox para que su enlace quede alineado.
+- La entradilla de la lista gratis nombra ya YouTube y Channelbox.
