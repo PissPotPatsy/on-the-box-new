@@ -128,6 +128,13 @@
   .install-steps p{margin:0 0 5px}
   .install-steps p:last-child{margin:0}
   .install-steps b{color:var(--text)}
+  .tv-steps{margin:18px auto 0;max-width:470px;font-size:12px;line-height:1.55;
+    color:var(--muted);text-align:left}
+  .tv-steps h2{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--text)}
+  .tv-steps p{margin:0 0 5px}
+  .tv-steps p:last-child{margin:0}
+  .tv-steps b{color:var(--text)}
+  .tv-steps code{font-size:11.5px;color:var(--text);overflow-wrap:anywhere}
   .install-zip[hidden]{display:none}
   .install-zip{margin:16px 0 0;font-size:13px}
   .install-zip a{
@@ -669,6 +676,13 @@
       <p data-i18n="installStepsIOS"><b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.</p>
       <p data-i18n="installStepsChrome"><b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.</p>
       <p data-i18n="installStepsSamsung"><b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.</p>
+    </div>
+    <div class="tv-steps">
+      <h2 data-i18n="tvTitle">On your TV</h2>
+      <p data-i18n="tvSub">Samsung and LG sets cannot install a website as an app, but their own browser opens <code>kitty-tickle-transport-78g9fv.freebuff.site</code> and keeps it as a bookmark, one click from the home bar.</p>
+      <p data-i18n="tvSamsung"><b>Samsung</b> — open the Internet app (free from Apps if it is not there), type that address, then press ≡ and choose “Add to bookmarks” (newer sets: “Add to Home”).</p>
+      <p data-i18n="tvLG"><b>LG</b> — open Web Browser from the home bar (or the LG Content Store), type the same address, then press … and choose “Add to Home”.</p>
+      <p data-i18n="tvMirror"><b>No browser, or it will not load?</b> Mirror from your phone instead: Smart View on a Samsung, Screen Share on an LG.</p>
     </div>
     <p class="install-zip"><a id="zipBtn" href="on-the-box-site.zip" download data-i18n="installZip">⤓ Download the whole page as a zip</a></p>
     <p class="install-zip-hint" data-i18n="installZipHint">Unzip it, then open on-the-box.html — the whole guide works without a connection, on a phone, tablet or TV browser.</p>
@@ -2028,6 +2042,11 @@ const LANG = {
     installStepsIOS: '<b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.',
     installStepsChrome: '<b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.',
     installStepsSamsung: '<b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.',
+    tvTitle: 'On your TV',
+    tvSub: 'Samsung and LG sets cannot install a website as an app, but their own browser opens <code>kitty-tickle-transport-78g9fv.freebuff.site</code> and keeps it as a bookmark, one click from the home bar.',
+    tvSamsung: '<b>Samsung</b> — open the Internet app (free from Apps if it is not there), type that address, then press ≡ and choose “Add to bookmarks” (newer sets: “Add to Home”).',
+    tvLG: '<b>LG</b> — open Web Browser from the home bar (or the LG Content Store), type the same address, then press … and choose “Add to Home”.',
+    tvMirror: '<b>No browser, or it will not load?</b> Mirror from your phone instead: Smart View on a Samsung, Screen Share on an LG.',
     noUkStore: 'US only — no UK app',
     noAppTv: 'On your TV only — no app',
     noAppNotUk: 'Not carried in the UK — no app',
@@ -2106,6 +2125,11 @@ const LANG = {
     installStepsIOS: '<b>iPhone o iPad</b> — abre esta página en Safari, toca Compartir (el cuadrado con la flecha), luego «Añadir a pantalla de inicio» y «Añadir».',
     installStepsChrome: '<b>Android, en Chrome</b> — toca los tres puntos (⋮), luego «Instalar app» y «Instalar».',
     installStepsSamsung: '<b>Android, en Samsung Internet</b> — toca las tres rayas (≡), luego «Añadir página a» y «Pantalla de inicio». Se abre dentro del navegador; para tener la app a pantalla completa, usa Chrome.',
+    tvTitle: 'En la tele',
+    tvSub: 'Las teles Samsung y LG no instalan una web como app, pero su navegador abre <code>kitty-tickle-transport-78g9fv.freebuff.site</code> y la guarda como marcador, a un clic de la barra de inicio.',
+    tvSamsung: '<b>Samsung</b> — abre la app Internet (gratis en Apps si no está), escribe la dirección y pulsa ≡ para elegir «Añadir a marcadores» (en teles nuevas, «Añadir a inicio»).',
+    tvLG: '<b>LG</b> — abre Navegador web desde la barra de inicio (o en LG Content Store), escribe la misma dirección y pulsa … para elegir «Añadir a inicio».',
+    tvMirror: '<b>¿Sin navegador o no carga?</b> Comparte la pantalla del móvil: Smart View en Samsung o Screen Share en LG.',
     noUkStore: 'Solo en EE. UU. — sin app británica',
     noAppTv: 'Solo en la tele — sin app',
     noAppNotUk: 'No se emite en el Reino Unido — sin app',

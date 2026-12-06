@@ -477,3 +477,4 @@ December 2026
 - Download rows share one height; every "How it works" link lines up.
 - Free-list rows share one height; every "Open" link lines up.
 - TV-guide link rows share one height, so the second row matches.
+- New "On your TV" section: Samsung and LG browser steps, plus mirroring.

@@ -490,3 +490,4 @@ Diciembre de 2026
 - Las descargas comparten altura de fila: los enlaces "Cómo funciona" alinean.
 - Las filas gratis comparten altura: los enlaces "Abrir" alinean.
 - Las filas de la guía de TV comparten altura: la segunda ya no es más alta.
+- Nueva sección «En la tele»: pasos en Samsung y LG, y compartir pantalla.
