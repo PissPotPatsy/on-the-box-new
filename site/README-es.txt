@@ -483,3 +483,4 @@ Diciembre de 2026
 - Descripción de Turnstr+ acortada para igualar la tarjeta a las demás.
 - La tarjeta de Plex ya tiene el mismo alto que las de al lado.
 - Las tarjetas gratis tienen altura mínima: las cortas ya no encogen.
+- Tarjetas gratis: las descripciones ya empiezan a la misma altura.

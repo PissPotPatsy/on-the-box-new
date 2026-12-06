@@ -470,3 +470,4 @@ December 2026
 - Turnstr+ description shortened so its card matches the others.
 - Plex description lengthened so its card matches the others.
 - Free cards now keep a minimum height, so short entries no longer shrink.
+- Free cards: descriptions sit level under the name, even when short.

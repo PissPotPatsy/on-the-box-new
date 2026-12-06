@@ -425,10 +425,12 @@
     .price{font-size:12.5px}
   }
 
-  /* A one-line description used to shrink its free card below the two-line ones
-     beside it, so every card in the free list keeps the height of a two-line
-     description and its "Open" link sits level with its neighbours. */
-  #freebies .bundle{min-height:159px;justify-content:space-between}
+  /* A short description used to hang low in its free card, because the leftover
+     height was shared out around the text. The text now takes the spare room
+     itself, so every description starts just under its name and every "Open"
+     link still sits level with its neighbours. */
+  #freebies .bundle{min-height:159px}
+  #freebies .bundle p{flex:1 1 auto}
   @media (max-width:380px){
     #freebies .bundle{min-height:176px}
   }
