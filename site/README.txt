@@ -451,3 +451,4 @@ December 2026
   Go Jetters.
 - Go Jetters no longer lists YouTube: only compilations, not full episodes.
 - Go Jetters now lists CBeebies instead of YouTube: whole episodes are on TV.
+- Spelunkr joins the free TV list: 39 retro channels made from archive tapes.

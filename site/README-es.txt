@@ -464,3 +464,4 @@ Diciembre de 2026
   y Go Jetters.
 - Go Jetters ya no incluye YouTube: solo hay recopilaciones, no episodios completos.
 - Go Jetters incluye ahora CBeebies en lugar de YouTube: los episodios completos están en la tele.
+- Spelunkr se suma a la lista de tele gratis: 39 canales retro hechos con cintas del archivo.
