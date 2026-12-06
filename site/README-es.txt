@@ -484,3 +484,4 @@ Diciembre de 2026
 - La tarjeta de Plex ya tiene el mismo alto que las de al lado.
 - Las tarjetas gratis tienen altura mínima: las cortas ya no encogen.
 - Tarjetas gratis: las descripciones ya empiezan a la misma altura.
+- Descripciones más largas para BBC iPlayer, Plex, Samsung TV Plus y Rakuten TV.
