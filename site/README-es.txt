@@ -470,3 +470,4 @@ Diciembre de 2026
 - Channelbox entra en la lista gratis: más de 90 canales en Freeview 271 y Freely 561.
 - Añadida la videoteca gratis de YouTube: películas de estudio con anuncios, sin suscripción.
 - La ficha de Channelbox ya no da cifra: canales gratis en 271 y 561.
+- Las fichas de iPlayer, ITVX, Channel 4 y 5 avisan de que hace falta cuenta gratis.
