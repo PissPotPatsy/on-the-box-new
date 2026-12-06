@@ -474,3 +474,4 @@ Diciembre de 2026
 - CBS en Pluto TV enlaza ya con la página británica de Pluto, no la estadounidense.
 - Alargado el texto de Channelbox para que su enlace quede alineado.
 - La entradilla de la lista gratis nombra ya YouTube y Channelbox.
+- Añadida El tercer hombre: de 1949, en blanco y negro, gratis en Plex.
