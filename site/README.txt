@@ -479,3 +479,4 @@ December 2026
 - TV-guide link rows share one height, so the second row matches.
 - New "On your TV" section: Samsung and LG browser steps, plus mirroring.
 - TV mode from 1400px: larger text and a compact header.
+- TV steps: type the address from the SmartThings or ThinQ app.

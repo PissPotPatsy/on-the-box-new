@@ -492,3 +492,4 @@ Diciembre de 2026
 - Las filas de la guía de TV comparten altura: la segunda ya no es más alta.
 - Nueva sección «En la tele»: pasos en Samsung y LG, y compartir pantalla.
 - Modo tele desde 1400px: texto mayor y cabecera compacta.
+- Pasos de tele: escribe la dirección desde SmartThings o ThinQ.
