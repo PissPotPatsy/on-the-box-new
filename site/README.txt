@@ -484,3 +484,4 @@ December 2026
 - TV mode: service and tag chips are 16px, not 14px.
 - TV mode: tighter search, tabs and genre chips; 1280x720 shows the films.
 - TV mode: genre chips and search tighter; more of the first film row shows.
+- TV mode: header 286 to 183px; language moves to the corner, films higher.

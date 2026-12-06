@@ -667,13 +667,19 @@
     body{font-size:18px}
     h1{font-size:42px}
     .strapline{font-size:13px;margin-top:7px}
-    .tag{font-size:17px;max-width:900px;margin-top:10px}
+    .tag{font-size:17px;max-width:900px;margin-top:6px}
     .region,.lang button{font-size:16px;padding:7px 14px}
     .install,.install-hint,.install-steps,.install-zip,.install-zip-hint{display:none!important}
-    .tv-steps{max-width:900px;margin-top:10px;font-size:15px}
+    .tv-steps{max-width:900px;margin-top:4px;font-size:15px}
     .tv-steps summary{font-size:15px}
     .tv-steps p{font-size:15px;line-height:1.55}
-    header{padding:22px 0 18px}
+    /* the title block had 286px of header above the films on a 720px-tall set:
+       two lines of tagline, a whole row for the region and language switch, and
+       a 1.5 line spacing on the title. The switch moves to the top corner (see
+       the 1280 block below), the title tightens and the gaps close up. */
+    header{padding:12px 0 10px;position:relative}
+    h1{line-height:1.15}
+    .strapline{margin-top:2px}
 
     .card .desc{font-size:17.5px;line-height:1.5;-webkit-line-clamp:5;min-height:0}
     .card .sub{font-size:15.5px}
@@ -728,6 +734,15 @@
      1200-wide set needs a touch less padding to keep the chips on two rows */
   @media (min-width:1200px) and (max-width:1279px){
     .gchip{font-size:13.5px;padding:4px 6px}
+  }
+
+  /* on a wide set the region and the language switch sit in the top corner next
+     to the title instead of on a row of their own, which lifts the whole page
+     by the height of that row; at 1200–1279 the corner slot would touch the
+     centred title, so there the row stays */
+  @media (min-width:1280px){
+    .hmeta{display:flex;align-items:center;gap:10px;position:absolute;top:20px;right:0;margin:0}
+    .hmeta .region,.hmeta .lang{margin-top:0}
   }
 </style>
 </head>
