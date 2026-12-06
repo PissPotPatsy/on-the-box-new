@@ -466,3 +466,4 @@ Diciembre de 2026
 - Go Jetters incluye ahora CBeebies en lugar de YouTube: los episodios completos están en la tele.
 - Spelunkr se suma a la lista de tele gratis: 39 canales retro hechos con cintas del archivo.
 - Texto de la ficha de Spelunkr recortado a dos líneas para que el enlace quede alineado.
+- Pluto TV UK enlaza ya directamente a pluto.tv/gb/, no al viejo redireccionamiento /uk/.
