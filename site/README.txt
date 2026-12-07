@@ -508,3 +508,4 @@ December 2026
 - Fight Club, Fatal Attraction and Unfaithful are 15 in the UK, not 18.
 - Toonami row now links to HBO Max and names the UK homes of its shows.
 - New line under the late-night cards: no UK channel has a regular anime slot.
+- Adult Swim row now names HBO Max and Disney+ and its button says HBO Max.

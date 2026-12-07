@@ -521,3 +521,4 @@ Diciembre de 2026
 - Fight Club, Fatal Attraction y Unfaithful son 15 en el Reino Unido, no 18.
 - La fila de Toonami ahora enlaza con HBO Max y nombra dónde se ven sus series.
 - Nueva línea bajo las fichas nocturnas: ningún canal británico tiene hueco fijo de anime.
+- La fila de Adult Swim ahora nombra HBO Max y Disney+ y su botón dice HBO Max.
