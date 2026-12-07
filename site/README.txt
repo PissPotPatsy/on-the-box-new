@@ -498,3 +498,4 @@ December 2026
 - YouTube films: free TV shows are US and Australia, not US only.
 - 5 app: list 5SELECT; dropped the unsupported Paramount channels line.
 - Shudder: the Prime Video channel is £5.99, not the £4.99 we showed.
+- Channel 4 downloads need a free account, not Channel 4+.
