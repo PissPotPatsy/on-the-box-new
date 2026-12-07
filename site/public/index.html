@@ -1732,6 +1732,8 @@ const WATCH = {
   adultch: ['https://adultchannel.co.uk/',      'Adult Channel'],
   tvx:     ['https://televisionx.com/',          'Television X'],
   xpanded: ['https://xpanded.com/',              'Xpanded TV'],
+  // the Aylo channels with no site of their own are sold through this pack page
+  aylopack:['https://buyadultpack.com/',          null, 'ayloPack'],
   sky:     ['https://www.sky.com/watch',       'Sky Go'],
   now:     ['https://www.nowtv.com/watch',     'NOW'],
   hbo:     ['https://www.hbomax.com/gb/en',     'HBO Max'],
@@ -1986,10 +1988,10 @@ const CHANNELS = [
   ["Television X", "Sky 900 — free by day (5:30am–10:10pm), then paid until 5:30am · 18+", 'tvx'],
   ["Adult Channel", "Sky 901 — free by day (5:30am–10:10pm), then paid until 5:30am · 18+", 'adultch'],
   ["Xpanded TV", "Sky 902 · Freeview 671 & Freely 742 (midnight–7am) — free · 18+", 'xpanded'],
-  ["Babes & Brazzers", "Sky 903 — free by day, paid 10pm–5:30am · 18+", null],
+  ["Babes & Brazzers", "Sky 903 — free by day, paid 10pm–5:30am · 18+", 'aylopack'],
   ["Babestation (Babenation on Sky)", "Freeview 674 & Freely 744 (midnight–5am) · Sky 904 — free, behind the adult PIN · 18+", 'babe'],
-  ["TVX 40+", "Sky 907 — paid adult pack · 18+", null],
-  ["XXX Girl Girl", "Sky 908 — paid adult pack · 18+", null],
+  ["TVX 40+", "Sky 907 — paid adult pack · 18+", 'aylopack'],
+  ["XXX Girl Girl", "Sky 908 — paid adult pack · 18+", 'aylopack'],
   ["SmileTV3", "Freeview 673 & Freely 743 (10pm–5am) — free, aerial or Freely only · 18+", null],
 ];
 
@@ -2337,6 +2339,7 @@ const LANG = {
     guideSub: 'Tonight\'s listings, straight from the broadcasters — the schedule online is the same one on your telly, so these links stay honest. "Watch live" opens the stream, "Listings" opens the full day.',
     chanTitle: 'Channels and where to find them',
     chanSub: 'For when you know the channel but not the app or the box it comes on.',
+    ayloPack: 'Aylo pack',
     adultWarn: '18+ from here down: the adult channels. They sit behind a PIN on Freeview and Freely, and Sky hides them under its parental settings.',
     chanNote: 'Sky no longer publishes a channel list for Sky Q, so the satellite numbers here come from published listings — if one looks wrong, trust the TV guide on your box.',
     dlTitle: 'Downloads: films and telly to take with you',
@@ -2436,6 +2439,7 @@ const LANG = {
     guideSub: 'La programación de esta noche, directamente de las cadenas — la guía online es la misma que la de tu tele, así que estos enlaces se mantienen honestos. «Ver en directo» abre la emisión y «Programación» abre el día completo.',
     chanTitle: 'Canales y dónde encontrarlos',
     chanSub: 'Para cuando sabes el canal pero no la app o el aparato en el que está.',
+    ayloPack: 'Pack de Aylo',
     adultWarn: 'De aquí para abajo, solo para mayores de 18: los canales para adultos. En Freeview y Freely van tras un PIN, y Sky los esconde en el control parental.',
     chanNote: 'Sky ya no publica una lista de canales para Sky Q, así que los números de satélite vienen de listados publicados: si alguno no cuadra, manda la guía del propio descodificador.',
     dlTitle: 'Descargas: películas y series para llevar',
@@ -2760,9 +2764,11 @@ function chanRow([n, w, key, note, label], i, esWheres, esNames){
   const where = (lang === 'es' && esWheres && esWheres[i]) ? esWheres[i] : w;
   const app = key ? WATCH[key] : null;
   const appName = app ? (app[1] || APP_NAMES[key]) : null;
+  // a WATCH entry can carry its own translated button wording in third place
+  const ownLabel = app && app[2] ? t(app[2]) : label;
   const acts = app
     ? `<span class="acts">` +
-      `<a class="live" href="${app[0]}" target="_blank" rel="noopener">${esc(label ? label + ' ↗' : (key && LIVE_KEYS.has(key)) ? t('watchLive') : appName ? appName + ' ↗' : t('watchLive'))}</a>` +
+      `<a class="live" href="${app[0]}" target="_blank" rel="noopener">${esc(ownLabel ? ownLabel + ' ↗' : (key && LIVE_KEYS.has(key)) ? t('watchLive') : appName ? appName + ' ↗' : t('watchLive'))}</a>` +
       (app[1]
         ? `<a href="https://play.google.com/store/search?q=${encodeURIComponent(app[1])}&c=apps&amp;hl=en_GB&amp;gl=GB" target="_blank" rel="noopener">${esc(t('androidApp'))}</a>`
         : '') +
