@@ -576,6 +576,9 @@
   .empty{color:var(--muted);text-align:center;padding:48px 0;font-size:14.5px;line-height:1.7}
   .empty .gchip{margin-top:16px}
 
+  /* off-screen text that still reads out to a screen reader */
+  .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
   @media (max-width:640px){
     .wrap{padding:0 16px 56px}
     .controls{padding:calc(8px + env(safe-area-inset-top)) env(safe-area-inset-right) 6px env(safe-area-inset-left);margin-top:4px}
@@ -856,6 +859,7 @@
 
   <main>
     <section id="catalog">
+      <h2 class="vh" data-i18n="catTitle">Films and series to watch in the UK</h2>
       <p class="steamy-note" id="steamyNote" hidden data-i18n="steamyNote">18-rated: adult films with sex and nudity — not for family viewing.</p>
       <div class="count" id="count"></div>
       <div class="chan-hits" id="chanHits" hidden>
@@ -1436,7 +1440,7 @@ const TITLES = [
 ];
 
 const BUNDLES = [
-  {n:"HBO Max", p:"£4.99–£14.99/mo · TNT Sports £30.99", d:"HBO series, Warner Bros films and DC in one app, live here since March 2026. Four plans — 4.99 basic with adverts, 5.99 standard with adverts, 9.99 standard, 14.99 for 4K — and TNT Sports on top at 30.99, or 25.99 on a 12-month saver. Included with NOW's Entertainment & HBO Max membership (£9.99) and with Sky Ultimate TV.", c:["HBO","Warner Bros","DC","TNT Sports"], u:"https://www.hbomax.com/gb/en"},
+  {n:"HBO Max", p:"£4.99–£14.99/mo · TNT Sports £30.99", d:"HBO series, Warner Bros films and DC in one app, live here since March 2026. Four plans — 4.99 basic with adverts, 5.99 standard with adverts, 9.99 standard, 14.99 for 4K — and TNT Sports as a separate plan at 30.99, or 25.99 on a 12-month saver. Included with NOW's Entertainment & HBO Max membership (£9.99) and with Sky Ultimate TV.", c:["HBO","Warner Bros","DC","TNT Sports"], u:"https://www.hbomax.com/gb/en"},
   {n:"Paramount+", p:"£5.99–£12.99/mo", d:"Star Trek, Yellowstone and South Park, plus Showtime drama and Paramount films. Included with Sky Cinema (the ad-supported plan), and sold as a Prime Video channel too.", c:["Star Trek","Yellowstone","Showtime","Paramount films"], u:"https://www.paramountplus.com/uk/"},
   {n:"Shudder", p:"£5.99/mo · £59.99 a year · £4.99/mo as a Prime Video channel", d:"The horror service: cult classics, thrillers and the supernatural, plus films and series made only for Shudder. One plan with a seven-day trial, and it is also sold as a Prime Video channel.", c:["Horror","Thrillers","Shudder Originals","Prime Video channel"], u:"https://www.shudder.com/"},
   {n:"Apple TV", p:"£9.99/mo", d:"Apple Originals only — Slow Horses, Severance, Ted Lasso — with no adverts and a seven-day trial. The same app is also the shop for renting and buying films.", c:["Slow Horses","Severance","Films to rent"], u:"https://tv.apple.com/gb"},
@@ -2213,6 +2217,7 @@ const LANG = {
     moreNoLogin: 'More no-sign-up sites',
     moreFree: 'More free services', lessFree: 'Show fewer',
     morePay: 'More subscriptions',
+    catTitle: 'Films and series to watch in the UK',
     liveTitle: 'Live telly, sorted',
     liveSub: 'Live telly over here comes two ways: the free apps, and the pay-TV platforms. Prices are typical starting points — the offers move, so each link gets you the current one.',
     freeTitle: 'Watch free: films, box sets and live telly',
@@ -2302,6 +2307,7 @@ const LANG = {
     moreNoLogin: 'Más sitios sin registrarse',
     moreFree: 'Más servicios gratis', lessFree: 'Mostrar menos',
     morePay: 'Más suscripciones',
+    catTitle: 'Películas y series para ver en el Reino Unido',
     liveTitle: 'La tele en directo, ordenada',
     liveSub: 'La tele en directo llega de dos formas: apps gratis y plataformas de pago. Los precios son puntos de partida habituales; cambian, así que cada enlace te lleva al actual.',
     freeTitle: 'Gratis: películas, series y tele en directo',

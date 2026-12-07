@@ -490,3 +490,5 @@ December 2026
 - New “No sign-up” section for free sites that need no account.
 - YouTube films now opens YouTube's Free with ads view.
 - Turnstr+: say to pick Continue as Guest on its login screen.
+- HBO Max: TNT Sports is its own plan, not a bolt-on to the TV plans.
+- Hidden heading on the film grid so screen readers do not skip a level.

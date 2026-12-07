@@ -503,3 +503,5 @@ Diciembre de 2026
 - Nueva sección «Sin registrarse»: webs gratis que no piden cuenta.
 - «YouTube films» abre ahora la vista «Gratis con anuncios».
 - Turnstr+: indica elegir «Continue as Guest» en su acceso.
+- HBO Max: TNT Sports es un plan aparte, no un extra de los planes.
+- Título oculto en la parrilla: los lectores de pantalla no saltan niveles.
