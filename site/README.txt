@@ -520,3 +520,4 @@ December 2026
 - The three Aylo channels now link to Aylo's adult pack page.
 - Search results for adult channels now carry the 18+ warning as well.
 - Added XVideos to the adult rows, marked as a site and not a channel.
+- Added Pornhub to the adult rows, marked as a site and not a channel.
