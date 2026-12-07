@@ -521,3 +521,4 @@ December 2026
 - Search results for adult channels now carry the 18+ warning as well.
 - Added XVideos to the adult rows, marked as a site and not a channel.
 - Added Pornhub to the adult rows, marked as a site and not a channel.
+- Added XNXX and YouPorn to the adult rows, with their UK access notes.

@@ -534,3 +534,4 @@ Diciembre de 2026
 - Los resultados de búsqueda de canales para adultos llevan ya el aviso 18+.
 - Añadido XVideos a las filas para adultos, como web y no como canal.
 - Añadido Pornhub a las filas para adultos, como web y no como canal.
+- Añadidos XNXX y YouPorn a las filas para adultos, con sus notas de acceso en el Reino Unido.
