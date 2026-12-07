@@ -519,3 +519,4 @@ Diciembre de 2026
 - Botón 18+ en los filtros para saltar a la sección de adultos.
 - Las series 18 pasan también a la sección de adultos.
 - Fight Club, Fatal Attraction y Unfaithful son 15 en el Reino Unido, no 18.
+- La fila de Toonami ahora enlaza con HBO Max y nombra dónde se ven sus series.

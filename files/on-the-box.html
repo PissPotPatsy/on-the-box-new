@@ -1899,7 +1899,7 @@ const CHANNELS = [
   ["Sky Kids", "Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (Kids Pack) — pay TV, £8 as a Sky add-on", 'now'],
   ["Cartoon Network", "Sky 601–602 · Sky Glass/Stream 209 · Virgin 704–705 · NOW Entertainment — pay TV", 'now'],
   ["Adult Swim", "not a UK channel — the E4 late-night block ended in October 2025; Rick and Morty and the rest now stream on HBO Max", 'hbo'],
-  ["Toonami", "not a UK channel — the UK Toonami channel closed in 2007; it is now Adult Swim's Saturday-night anime block in the US, and its shows stream on HBO Max", 'hbo'],
+  ["Toonami", "not a UK channel — the UK Toonami channel closed in 2007 and the block now runs on Adult Swim in the US; its shows stream in the UK on HBO Max (My Adventures with Superman, Ninja Kamui, Get Jiro) and Crunchyroll (One Piece, Blue Exorcist, Wind Breaker)", 'hbo', null, 'HBO Max'],
   ["Cartoonito", "Sky 610 · Sky Glass/Stream 211 · Virgin 706 · NOW Entertainment — pay TV", 'now'],
   ["Boomerang", "Sky 603 · Sky Glass/Stream 210 · Virgin 730 · NOW Entertainment — pay TV", 'now'],
   ["Nickelodeon", "Sky 604 · Sky Glass/Stream 205 · Virgin 712 · NOW Entertainment — pay TV", 'now'],
@@ -2101,7 +2101,7 @@ const CH_ES = [
     "Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (paquete infantil) — de pago, 8 £ como extra de Sky",
   "Sky 601–602 · Sky Glass/Stream 209 · Virgin 704–705 · NOW Entertainment — de pago",
   "no es un canal británico: el bloque nocturno de E4 terminó en octubre de 2025; Rick and Morty y el resto se ven ahora en HBO Max",
-  "no es un canal británico: el canal Toonami del Reino Unido cerró en 2007; ahora es el bloque de anime de los sábados de Adult Swim en EE. UU. y sus series se ven en HBO Max",
+  "no es un canal británico: el canal Toonami del Reino Unido cerró en 2007 y el bloque se emite ahora en Adult Swim, en EE. UU.; sus series se ven en el Reino Unido en HBO Max (My Adventures with Superman, Ninja Kamui, Get Jiro) y Crunchyroll (One Piece, Blue Exorcist, Wind Breaker)",
   "Sky 610 · Sky Glass/Stream 211 · Virgin 706 · NOW Entertainment — de pago",
   "Sky 603 · Sky Glass/Stream 210 · Virgin 730 · NOW Entertainment — de pago",
   "Sky 604 · Sky Glass/Stream 205 · Virgin 712 · NOW Entertainment — de pago",
@@ -2703,13 +2703,13 @@ function renderCatalog(){
 }
 
 // one row per channel: name, where to find it, then the watch and Android links when there is one
-function chanRow([n, w, key, note], i, esWheres, esNames){
+function chanRow([n, w, key, note, label], i, esWheres, esNames){
   const name = (lang === 'es' && esNames && esNames[i]) ? esNames[i] : n;
   const where = (lang === 'es' && esWheres && esWheres[i]) ? esWheres[i] : w;
   const app = key ? WATCH[key] : null;
   const acts = app
     ? `<span class="acts">` +
-      `<a class="live" href="${app[0]}" target="_blank" rel="noopener">${esc(t('watchLive'))}</a>` +
+      `<a class="live" href="${app[0]}" target="_blank" rel="noopener">${esc(label ? label + ' ↗' : t('watchLive'))}</a>` +
       (app[1]
         ? `<a href="https://play.google.com/store/search?q=${encodeURIComponent(app[1])}&c=apps&amp;hl=en_GB&amp;gl=GB" target="_blank" rel="noopener">${esc(t('androidApp'))}</a>`
         : '') +
