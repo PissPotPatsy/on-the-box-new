@@ -505,3 +505,4 @@ December 2026
 - New late-night section: what the free channels show after 10pm.
 - 18+ button in the filter row jumps straight to the grown-up shelf.
 - 18-rated series now sit on the grown-up shelf too, not in the main grid.
+- Fight Club, Fatal Attraction and Unfaithful are 15 in the UK, not 18.

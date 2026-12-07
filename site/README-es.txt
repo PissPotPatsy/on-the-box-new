@@ -518,3 +518,4 @@ Diciembre de 2026
 - Nueva sección de madrugada: qué emiten los canales gratis desde las 10.
 - Botón 18+ en los filtros para saltar a la sección de adultos.
 - Las series 18 pasan también a la sección de adultos.
+- Fight Club, Fatal Attraction y Unfaithful son 15 en el Reino Unido, no 18.
