@@ -515,3 +515,4 @@ December 2026
 - ITV1 now opens its live player directly, without the redirect.
 - Added the UK adult channels to the live list, with 18+ notes.
 - Added an 18+ warning line above the adult channels.
+- Television X now links to its official site.

@@ -528,3 +528,4 @@ Diciembre de 2026
 - ITV1 abre ya su reproductor en directo sin pasar por la redirección.
 - Añadidos los canales para adultos del Reino Unido a la lista en directo, con notas 18+.
 - Añadida una línea de aviso 18+ sobre los canales para adultos.
+- Television X enlaza ya con su sitio oficial.
