@@ -523,3 +523,4 @@ Diciembre de 2026
 - Nueva línea bajo las fichas nocturnas: ningún canal británico tiene hueco fijo de anime.
 - La fila de Adult Swim ahora nombra HBO Max y Disney+ y su botón dice HBO Max.
 - Los botones nombran el servicio al que abren cuando no es una emisión en directo.
+- ITV1 a ITV4 y los canales de 5 abren ya sus reproductores en directo.

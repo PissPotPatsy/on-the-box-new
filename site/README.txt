@@ -510,3 +510,4 @@ December 2026
 - New line under the late-night cards: no UK channel has a regular anime slot.
 - Adult Swim row now names HBO Max and Disney+ and its button says HBO Max.
 - Buttons now name the service they open when it is not a live stream.
+- ITV1 to ITV4 and the 5 channels now open their live players.
