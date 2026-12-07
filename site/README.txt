@@ -501,3 +501,4 @@ December 2026
 - Channel 4 downloads need a free account, not Channel 4+.
 - Catalogue: BBC iPlayer dropped from Teletubbies and Regular Show.
 - Catalogue: Teen Titans Go! is not on BBC iPlayer; Nosferatu has left NOW.
+- New grown-up shelf: 36 films, 18-rated, checked against their UK services.

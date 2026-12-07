@@ -347,6 +347,9 @@
     font-size:12.5px;line-height:1.5;color:#e8b3c8;
   }
   .steamy-note[hidden]{display:none}
+  .shelf{margin-top:46px;padding-top:10px;border-top:1px solid rgba(255,255,255,.09)}
+  .shelf[hidden]{display:none}
+  .shelf-count{margin:0 2px 14px;font-size:12.5px;color:#98a0aa}
   .kind{
     position:absolute;top:10px;left:10px;z-index:2;
     font-size:10.5px;font-weight:700;letter-spacing:.10em;text-transform:uppercase;
@@ -871,6 +874,13 @@
         <div id="emptyMsg">Nothing doing. Try a shorter search — or have a proper look on JustWatch UK.</div>
         <button class="gchip" id="clearBtn" type="button" data-i18n="clearFilters">Clear all filters</button>
       </div>
+
+      <section class="shelf" id="grownShelf" hidden>
+        <h2 class="section-title" data-i18n="grownTitle">Grown-up: 18-rated films</h2>
+        <p class="steamy-note" data-i18n="grownWarn">Adult content. Every film here carries an 18 certificate in the UK.</p>
+        <p class="shelf-count" id="grownCount"></p>
+        <div class="grid" id="grownGrid"></div>
+      </section>
     </section>
 
     <section id="live" hidden>
@@ -1036,7 +1046,7 @@ const TITLES = [
   {t:"Everything Everywhere All at Once", y:2022, k:"movie", g:"Sci-Fi", w:1, s:[], rent:1, d:{en:"A laundromat owner learns she can step into the lives she never lived.", es:"Una dueña de lavandería descubre que puede entrar en las vidas que nunca vivió."}},
   {t:"Parasite", y:2019, k:"movie", g:"Thriller", s:["ITVX","MUBI"], d:{en:"A poor family talks its way into the household of a rich one.", es:"Una familia pobre se cuela en la casa de una familia rica."}},
   {t:"The Godfather", y:1972, k:"movie", g:"Crime", s:["Paramount+","Prime Video"], d:{en:"A crime dynasty's youngest son is pulled into the family business.", es:"El hijo pequeño de una dinastía mafiosa acaba dentro del negocio familiar."}},
-  {t:"Pulp Fiction", y:1994, k:"movie", g:"Crime", s:["Paramount+","Prime Video"], d:{en:"Hitmen, a boxer and a gangster's wife collide over one day in Los Angeles.", es:"Sicarios, un boxeador y la mujer de un gánster se cruzan en un día en Los Ángeles."}},
+  {t:"Pulp Fiction", y:1994, k:"movie", g:"Crime", r:18, s:["Paramount+","Prime Video"], d:{en:"Hitmen, a boxer and a gangster's wife collide over one day in Los Angeles.", es:"Sicarios, un boxeador y la mujer de un gánster se cruzan en un día en Los Ángeles."}},
   {t:"Inception", y:2010, k:"movie", g:"Sci-Fi", s:["Netflix","HBO Max","Prime Video","NOW (Sky Cinema)"], d:{en:"Thieves plant an idea in a target's mind by entering his dreams.", es:"Unos ladrones implantan una idea en la mente de un objetivo entrando en sus sueños."}},
   {t:"Interstellar", y:2014, k:"movie", g:"Sci-Fi", s:["Netflix","HBO Max","Prime Video","NOW (Sky Cinema)"], d:{en:"A pilot crosses a wormhole to find humanity a new home.", es:"Un piloto cruza un agujero de gusano para buscar un nuevo hogar para la humanidad."}},
   {t:"The Dark Knight", y:2008, k:"movie", g:"Action", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"Batman faces a criminal who wants to watch the city tear itself apart.", es:"Batman se enfrenta a un criminal que quiere ver arder la ciudad."}},
@@ -1064,7 +1074,7 @@ const TITLES = [
   {t:"The Martian", y:2015, k:"movie", g:"Sci-Fi", s:["Prime Video","Disney+"], d:{en:"An astronaut left behind on Mars has to grow food and wait to be rescued.", es:"Un astronauta abandonado en Marte tiene que cultivar comida y esperar el rescate."}},
   {t:"Tenet", y:2020, k:"movie", g:"Sci-Fi", s:["Netflix","HBO Max","NOW"], d:{en:"A man learns to move backwards through time to stop a war.", es:"Un hombre aprende a moverse hacia atrás en el tiempo para frenar una guerra."}},
   {t:"Wicked", y:2024, k:"movie", g:"Musical", w:1, s:["Netflix","ITVX"], d:{en:"The untold story of the two witches of Oz, one green and one popular.", es:"La historia no contada de las dos brujas de Oz, una verde y una popular."}},
-  {t:"Poor Things", y:2023, k:"movie", g:"Comedy", w:1, s:["Disney+","Channel 4"], d:{en:"A woman brought back to life sets out to see the world on her own terms.", es:"Una mujer devuelta a la vida se lanza a ver el mundo a su manera."}},
+  {t:"Poor Things", y:2023, k:"movie", g:"Comedy", r:18, w:1, s:["Disney+","Channel 4"], d:{en:"A woman brought back to life sets out to see the world on her own terms.", es:"Una mujer devuelta a la vida se lanza a ver el mundo a su manera."}},
   {t:"The Notebook", y:2004, k:"movie", g:"Romance", s:["Prime Video","HBO Max"], d:{en:"A man reads an old notebook to a woman in a care home, and one long summer comes back.", es:"Un hombre lee un cuaderno viejo a una mujer en una residencia y vuelve un verano entero."}},
   {t:"Before Sunrise", y:1995, k:"movie", g:"Romance", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"Two strangers meet on a train and walk Vienna until sunrise, talking about everything.", es:"Dos desconocidos se conocen en un tren y recorren Viena hasta el amanecer, hablando de todo."}},
   {t:"10 Things I Hate About You", y:1999, k:"movie", g:"Romance", w:1, s:["Disney+"], d:{en:"A boy is paid to date the sharpest girl in school so that her sister can go to the prom.", es:"Un chico recibe dinero por salir con la chica más afilada del instituto para que su hermana pueda ir al baile."}},
@@ -1099,12 +1109,12 @@ const TITLES = [
 
   // ---------- films with the lights down, all 18-rated ----------
   {t:"Eyes Wide Shut", y:1999, k:"movie", g:"Steamy", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"A doctor's jealousy leads him into a masked society where nothing is quite what it seems.", es:"Los celos de un médico le llevan a una sociedad de máscaras donde nada es lo que parece."}},
-  {t:"Showgirls", y:1995, k:"movie", g:"Steamy", w:1, s:[], rent:1, d:{en:"A drifter arrives in Las Vegas and dances her way to the top of a topless revue.", es:"Una joven sin rumbo llega a Las Vegas y baila hasta lo más alto de un espectáculo de cabaré."}},
+  {t:"Showgirls", y:1995, k:"movie", g:"Steamy", w:1, s:["ITVX"], rent:1, d:{en:"A drifter arrives in Las Vegas and dances her way to the top of a topless revue.", es:"Una joven sin rumbo llega a Las Vegas y baila hasta lo más alto de un espectáculo de cabaré."}},
   {t:"The Handmaiden", y:2016, k:"movie", g:"Steamy", w:1, s:["MUBI","BFI Player"], d:{en:"A pickpocket is hired as a maid in a Japanese household, and the con turns into something else.", es:"Una carterista entra como doncella en una casa japonesa, y la estafa acaba siendo otra cosa."}},
   {t:"Fatal Attraction", y:1987, k:"movie", g:"Steamy", s:["Paramount+"], d:{en:"A one-night stand turns into an obsession that will not let a married man go.", es:"Una aventura de una noche se convierte en una obsesión que no deja marchar al hombre casado."}},
   {t:"Unfaithful", y:2002, k:"movie", g:"Steamy", w:1, s:["HBO Max"], d:{en:"A suburban wife starts an affair and the lies begin to pile up.", es:"Una mujer casada empieza una aventura y las mentiras se van acumulando."}},
-  {t:"Blue Is the Warmest Colour", y:2013, k:"movie", g:"Steamy", w:1, s:["ITVX"], d:{en:"A schoolgirl falls for a blue-haired art student, and we follow the years that come after.", es:"Una estudiante se enamora de una universitaria de pelo azul, y seguimos los años que vienen después."}},
-  {t:"Cruel Intentions", y:1999, k:"movie", g:"Steamy", s:["Netflix"], d:{en:"Two rich step-siblings bet on whether a girl can be seduced before term ends.", es:"Dos hermanastros ricos apuestan por si se puede seducir a una chica antes de fin de curso."}},
+  {t:"Blue Is the Warmest Colour", y:2013, k:"movie", g:"Romance", w:1, s:["ITVX"], d:{en:"A schoolgirl falls for a blue-haired art student, and we follow the years that come after.", es:"Una estudiante se enamora de una universitaria de pelo azul, y seguimos los años que vienen después."}},
+  {t:"Cruel Intentions", y:1999, k:"movie", g:"Romance", s:["Netflix"], d:{en:"Two rich step-siblings bet on whether a girl can be seduced before term ends.", es:"Dos hermanastros ricos apuestan por si se puede seducir a una chica antes de fin de curso."}},
   {t:"The Dreamers", y:2003, k:"movie", g:"Steamy", s:["Prime Video","BFI Player"], d:{en:"Three film-mad students shut themselves in a Paris flat in 1968 while the world waits outside.", es:"Tres estudiantes locos por el cine se encierran en un piso de París en 1968 mientras el mundo espera fuera."}},
   {t:"The Piano Teacher", y:2001, k:"movie", g:"Steamy", w:1, s:["BFI Player"], d:{en:"A strict piano teacher takes a student under her wing and the lessons turn dangerous.", es:"Una profesora de piano estricta se fija en un alumno y las clases se vuelven peligrosas."}},
   {t:"Crash", y:1996, k:"movie", g:"Steamy", s:["MUBI"], d:{en:"A film crew and a married couple find they can only connect through car crashes.", es:"Un equipo de cine y una pareja descubren que solo conectan a través de los accidentes de coche."}},
@@ -1114,9 +1124,17 @@ const TITLES = [
   {t:"Nymphomaniac: Vol. II", y:2013, k:"movie", g:"Steamy", w:1, s:["BFI Player"], d:{en:"Her story turns harder as she tries to build a life on everything she has learned.", es:"Su historia se vuelve más dura mientras intenta construir una vida con todo lo aprendido."}},
   {t:"Benedetta", y:2021, k:"movie", g:"Steamy", w:1, s:["MUBI"], d:{en:"A nun in the 1600s has visions and falls for another sister, and the Church comes calling.", es:"Una monja del siglo XVII tiene visiones y se enamora de otra hermana, y la Iglesia llama a la puerta."}},
   {t:"Titane", y:2021, k:"movie", g:"Steamy", w:1, s:["MUBI"], d:{en:"A dancer with a metal plate in her head goes on the run and is taken for a man's lost son.", es:"Una bailarina con una placa de metal en la cabeza huye y la toman por el hijo perdido de un hombre."}},
-  {t:"Blue Velvet", y:1986, k:"movie", g:"Steamy", s:[], rent:1, d:{en:"A student finds a severed ear and follows it into the dark side of a small town.", es:"Un estudiante encuentra una oreja cortada y sigue el rastro hasta el lado oscuro de un pueblo."}},
-  {t:"Mulholland Drive", y:2001, k:"movie", g:"Steamy", w:1, s:["NOW (Sky Cinema)"], d:{en:"An amnesiac woman and an actress try to work out who she is, and the dream starts to slip.", es:"Una mujer amnésica y una actriz intentan averiguar quién es, y el sueño empieza a resbalar."}},
+  {t:"Blue Velvet", y:1986, k:"movie", g:"Steamy", s:["BBC iPlayer"], rent:1, d:{en:"A student finds a severed ear and follows it into the dark side of a small town.", es:"Un estudiante encuentra una oreja cortada y sigue el rastro hasta el lado oscuro de un pueblo."}},
+  {t:"Mulholland Drive", y:2001, k:"movie", g:"Mystery", w:1, s:["NOW (Sky Cinema)"], d:{en:"An amnesiac woman and an actress try to work out who she is, and the dream starts to slip.", es:"Una mujer amnésica y una actriz intentan averiguar quién es, y el sueño empieza a resbalar."}},
   {t:"Damage", y:1992, k:"movie", g:"Steamy", s:["Prime Video","MUBI","BFI Player"], d:{en:"A politician starts an affair with his son's girlfriend and cannot stop.", es:"Un político empieza una aventura con la novia de su hijo y no puede parar."}},
+  {t:"The Wolf of Wall Street", y:2013, k:"movie", g:"Comedy", r:18, s:["Prime Video"], d:{en:"A stockbroker sells junk shares to anyone who will buy, and the money goes to his head.", es:"Un corredor de bolsa vende acciones basura a quien se deje, y el dinero se le sube a la cabeza."}},
+  {t:"Fight Club", y:1999, k:"movie", g:"Drama", r:18, s:["Netflix","Prime Video","HBO Max","ITVX"], d:{en:"An office worker and a soap salesman start a club with very strict rules.", es:"Un oficinista y un vendedor de jab\u00f3n montan un club con reglas muy estrictas."}},
+  {t:"Possessor", y:2020, k:"movie", g:"Horror", r:18, s:["Shudder"], d:{en:"An assassin who works inside other people's bodies starts to lose her own.", es:"Una asesina que trabaja dentro del cuerpo de otros empieza a perder el suyo."}},
+  {t:"Requiem for a Dream", y:2000, k:"movie", g:"Drama", r:18, s:["HBO Max"], d:{en:"Four people chase a dream and each one pays for it.", es:"Cuatro personas persiguen un sue\u00f1o y cada una lo paga."}},
+  {t:"Oldboy", y:2003, k:"movie", g:"Thriller", r:18, s:["MUBI","BFI Player","Shudder"], d:{en:"A man shut away for fifteen years is let out with no explanation and five days to find one.", es:"Un hombre encerrado quince a\u00f1os sale sin explicaci\u00f3n y con cinco d\u00edas para encontrarla."}},
+  {t:"Climax", y:2018, k:"movie", g:"Horror", r:18, s:["BFI Player"], d:{en:"A dance troupe's party turns into a long, bad night after someone spikes the punch.", es:"La fiesta de una compa\u00f1\u00eda de baile se vuelve una noche larga y mala cuando alguien droga la bebida."}},
+  {t:"Saw", y:2004, k:"movie", g:"Horror", r:18, s:["HBO Max"], d:{en:"Two men wake chained in a room and are given a game to survive.", es:"Dos hombres despiertan encadenados en una habitaci\u00f3n con un juego para sobrevivir."}},
+  {t:"Martyrs", y:2008, k:"movie", g:"Horror", r:18, s:["BFI Player"], d:{en:"A girl who escaped a violent past comes back to settle it.", es:"Una chica que escap\u00f3 de un pasado violento vuelve para ajustar cuentas."}},
 
   // ---------- movies: Warner Bros & HBO, on HBO Max ----------
   {t:"Superman", y:2025, k:"movie", g:"Action", s:["HBO Max","NOW (Sky Cinema)"], d:{en:"A young Superman tries to be both a hero and a decent man.", es:"Un joven Superman intenta ser héroe y buena persona a la vez."}},
@@ -1277,7 +1295,7 @@ const TITLES = [
   {t:"The King's Speech", y:2010, k:"movie", g:"Drama", s:["ITVX"], d:{en:"A stuttering king works with an unconventional speech therapist.", es:"Un rey tartamudo trabaja con un logopeda poco convencional."}},
   {t:"Slumdog Millionaire", y:2008, k:"movie", g:"Drama", s:[], rent:1, d:{en:"A slum kid from Mumbai wins a quiz show and is accused of cheating.", es:"Un chico de los suburbios de Mumbai gana un concurso y le acusan de hacer trampas."}},
   {t:"This Is England", y:2006, k:"movie", g:"Drama", s:["Apple TV Store"], d:{en:"A boy finds a gang of skinheads in 1983, and their harder edge.", es:"Un niño encuentra una pandilla de skinheads en 1983 y su lado más duro."}},
-  {t:"Trainspotting", y:1996, k:"movie", g:"Drama", s:["Channel 4"], d:{en:"Heroin addicts in Edinburgh try, badly, to choose life.", es:"Unos heroinómanos de Edimburgo intentan, mal, elegir la vida."}},
+  {t:"Trainspotting", y:1996, k:"movie", g:"Drama", r:18, s:["Channel 4"], d:{en:"Heroin addicts in Edinburgh try, badly, to choose life.", es:"Unos heroinómanos de Edimburgo intentan, mal, elegir la vida."}},
   {t:"Gogglebox", y:2013, k:"tv", g:"Reality", s:["Channel 4","Netflix"], d:{en:"Families are filmed reacting to the week's television.", es:"Se graba a familias reaccionando a la televisión de la semana."}},
   {t:"The Great British Sewing Bee", y:2013, k:"tv", g:"Reality", s:[], buy:1, d:{en:"Sewers race the clock to make clothes to a brief.", es:"Costureros y costureras corren contra el reloj para hacer prendas según un encargo."}},
   {t:"Pointless", y:2009, k:"tv", g:"Reality", s:["BBC iPlayer","Prime Video","Tubi","Pluto TV","Prime Video Free"], d:{en:"Contestants try to give the most obscure correct answers.", es:"Los concursantes buscan las respuestas correctas más desconocidas."}},
@@ -2186,6 +2204,9 @@ const LANG = {
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     rentOnly: 'To rent only', buyOnly: 'To buy only', buyOrRent: 'To buy or rent',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
+    grownTitle: 'Grown-up: 18-rated films',
+    grownWarn: 'Adult content. Every film here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
+    ,grownCount: n => n + (n === 1 ? ' film' : ' films'),
     kindFilm: 'Film', kindSeries: 'Series', kindService: 'Service',
     watchLive: 'Watch live ↗', listings: 'Listings ↗', openSky: 'Open Sky ↗',
     androidApp: 'Android app ↗',
@@ -2276,6 +2297,9 @@ const LANG = {
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     rentOnly: 'Solo para alquilar', buyOnly: 'Solo para comprar', buyOrRent: 'Para comprar o alquilar',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
+    grownTitle: 'Para adultos: cine 18',
+    grownWarn: 'Contenido adulto. Todas estas películas tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelas en un perfil de adultos.'
+    ,grownCount: n => n + (n === 1 ? ' película' : ' películas'),
     kindFilm: 'Película', kindSeries: 'Serie', kindService: 'Servicio',
     watchLive: 'Ver en directo ↗', listings: 'Programación ↗', openSky: 'Abrir Sky ↗',
     androidApp: 'App Android ↗',
@@ -2520,6 +2544,36 @@ function posterArt(it, idx, c1, c2){
   </svg>`;
 }
 
+const isGrown = it => it.k === 'movie' && (it.g === 'Steamy' || it.r === 18);
+
+function cardHTML(it, i){
+  const [c1,c2] = PALETTE[hash(it.t) % PALETTE.length];
+  const chips = it.s.map(s =>
+    `<span class="chip${FREE_SERVICES.has(s) ? ' free' : ''}">${esc(s)}</span>`).join('')
+    + (it.rent || it.buy || it.both ? `<span class="chip rent">${esc(t(it.both ? 'buyOrRent' : it.buy ? 'buyOnly' : 'rentOnly'))}</span>` : '');
+  const jw = 'https://www.justwatch.com/uk/search?q=' + encodeURIComponent(it.t);
+  const yt = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(it.t + ' ' + it.y + ' trailer');
+  return `<article class="card">
+    <div class="poster" style="--c1:${c1};--c2:${c2}">
+      ${posterArt(it, i, c1, c2)}
+      <span class="kind">${esc(it.k === 'movie' ? t('kindFilm') : it.k === 'svc' ? t('kindService') : t('kindSeries'))}</span>
+      ${(it.g === 'Steamy' || it.r === 18) ? '<span class="rate" title="18-rated">18</span>' : ''}
+      <span class="mono">${esc(monogram(it.t))}</span>
+    </div>
+    <div class="meta">
+      <h3>${esc(it.t)}</h3>
+      <p class="sub">${it.y} · ${esc(gname(it.g))}</p>
+      <p class="desc">${esc(it.d ? (lang === 'es' ? it.d.es : it.d.en) : '')}</p>
+      ${it.n ? `<p class="desc cue">${esc(lang === 'es' ? it.n.es : it.n.en)}</p>` : ''}
+      <div class="chips">${chips}</div>
+      <div class="acts">
+        <a class="watch" href="${jw}" target="_blank" rel="noopener">${esc(t('whereToWatch'))}</a>
+        <a class="watch trailer" href="${yt}" target="_blank" rel="noopener">${esc(t('trailer'))}</a>
+      </div>
+    </div>
+  </article>`
+}
+
 function renderCatalog(){
   const q = qEl.value.trim().toLowerCase();
   // a service notice keeps its place in Telly whatever genre is picked
@@ -2528,6 +2582,7 @@ function renderCatalog(){
     if (filter === 'movie' && it.k !== 'movie') return false;
     if (filter === 'tv' && it.k !== 'tv' && !notice(it)) return false;
     if (filter === 'kids' && it.g !== 'Kids') return false;
+    if (isGrown(it) && !q && genre !== 'Steamy') return false;
     if (womenOnly && !it.w) return false;
     if (genre === 'classics' && it.y >= 1990) return false;
     if (genre !== 'all' && genre !== 'classics' && it.g !== genre && !notice(it)) return false;
@@ -2560,33 +2615,18 @@ function renderCatalog(){
   dlBtn.hidden = items.length === 0;
   if (wasHidden !== dlBtn.hidden) setPlaceholders();
 
-  grid.innerHTML = items.map((it, i) => {
-    const [c1,c2] = PALETTE[hash(it.t) % PALETTE.length];
-    const chips = it.s.map(s =>
-      `<span class="chip${FREE_SERVICES.has(s) ? ' free' : ''}">${esc(s)}</span>`).join('')
-      + (it.rent || it.buy || it.both ? `<span class="chip rent">${esc(t(it.both ? 'buyOrRent' : it.buy ? 'buyOnly' : 'rentOnly'))}</span>` : '');
-    const jw = 'https://www.justwatch.com/uk/search?q=' + encodeURIComponent(it.t);
-    const yt = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(it.t + ' ' + it.y + ' trailer');
-    return `<article class="card">
-      <div class="poster" style="--c1:${c1};--c2:${c2}">
-        ${posterArt(it, i, c1, c2)}
-        <span class="kind">${esc(it.k === 'movie' ? t('kindFilm') : it.k === 'svc' ? t('kindService') : t('kindSeries'))}</span>
-        ${(it.g === 'Steamy' || it.r === 18) ? '<span class="rate" title="18-rated">18</span>' : ''}
-        <span class="mono">${esc(monogram(it.t))}</span>
-      </div>
-      <div class="meta">
-        <h3>${esc(it.t)}</h3>
-        <p class="sub">${it.y} · ${esc(gname(it.g))}</p>
-        <p class="desc">${esc(it.d ? (lang === 'es' ? it.d.es : it.d.en) : '')}</p>
-        ${it.n ? `<p class="desc cue">${esc(lang === 'es' ? it.n.es : it.n.en)}</p>` : ''}
-        <div class="chips">${chips}</div>
-        <div class="acts">
-          <a class="watch" href="${jw}" target="_blank" rel="noopener">${esc(t('whereToWatch'))}</a>
-          <a class="watch trailer" href="${yt}" target="_blank" rel="noopener">${esc(t('trailer'))}</a>
-        </div>
-      </div>
-    </article>`;
-  }).join('');
+  grid.innerHTML = items.map(cardHTML).join('');
+
+  const shelfEl = document.getElementById('grownShelf');
+  if (shelfEl){
+    const showShelf = !q && genre === 'all' && !freeOnly && !womenOnly && (filter === 'all' || filter === 'movie');
+    shelfEl.hidden = !showShelf;
+    if (showShelf){
+      const grownItems = TITLES.filter(isGrown);
+      document.getElementById('grownGrid').innerHTML = grownItems.map(cardHTML).join('');
+      document.getElementById('grownCount').textContent = t('grownCount')(grownItems.length);
+    }
+  }
 
   const noteEl = document.getElementById('steamyNote');
   if (noteEl) noteEl.hidden = genre !== 'Steamy';
