@@ -880,7 +880,7 @@
       </div>
 
       <section class="shelf" id="grownShelf" hidden>
-        <h2 class="section-title" data-i18n="grownTitle">Grown-up: 18-rated films</h2>
+        <h2 class="section-title" data-i18n="grownTitle">Grown-up: 18-rated films and series</h2>
         <p class="steamy-note" data-i18n="grownWarn">Adult content. Every film here carries an 18 certificate in the UK.</p>
         <p class="shelf-count" id="grownCount"></p>
         <div class="grid" id="grownGrid"></div>
@@ -2235,9 +2235,9 @@ const LANG = {
     lateTitle: 'After 10pm: grown-up telly on the free channels',
     lateSub: 'The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel\u2019s own listings: what you find there is tonight\u2019s real schedule, not a guess. Live telly needs a TV licence.',
     lateTonight: 'Tonight',
-    grownTitle: 'Grown-up: 18-rated films',
-    grownWarn: 'Adult content. Every film here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
-    ,grownCount: n => n + (n === 1 ? ' film' : ' films'),
+    grownTitle: 'Grown-up: 18-rated films and series',
+    grownWarn: 'Adult content. Every title here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
+    ,grownCount: n => n + (n === 1 ? ' title' : ' titles'),
     kindFilm: 'Film', kindSeries: 'Series', kindService: 'Service',
     watchLive: 'Watch live ↗', listings: 'Listings ↗', openSky: 'Open Sky ↗',
     androidApp: 'Android app ↗',
@@ -2332,9 +2332,9 @@ const LANG = {
     lateTitle: 'Después de las 10: televisión de adultos en los canales gratis',
     lateSub: 'Los canales gratuitos reservan las calificaciones 15 y 18 para después del horario protegido. La programación cambia cada noche, así que cada ficha enlaza con la parrilla del propio canal: lo que encuentres ahí es la de esta noche, no una suposición. La tele en directo necesita licencia de TV.',
     lateTonight: 'Esta noche',
-    grownTitle: 'Para adultos: cine 18',
-    grownWarn: 'Contenido adulto. Todas estas películas tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelas en un perfil de adultos.'
-    ,grownCount: n => n + (n === 1 ? ' película' : ' películas'),
+    grownTitle: 'Para adultos: cine y series 18',
+    grownWarn: 'Contenido adulto. Todos estos títulos tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelos en un perfil de adultos.'
+    ,grownCount: n => n + (n === 1 ? ' título' : ' títulos'),
     kindFilm: 'Película', kindSeries: 'Serie', kindService: 'Servicio',
     watchLive: 'Ver en directo ↗', listings: 'Programación ↗', openSky: 'Abrir Sky ↗',
     androidApp: 'App Android ↗',
@@ -2579,7 +2579,7 @@ function posterArt(it, idx, c1, c2){
   </svg>`;
 }
 
-const isGrown = it => it.k === 'movie' && (it.g === 'Steamy' || it.r === 18);
+const isGrown = it => (it.k === 'movie' || it.k === 'tv') && (it.g === 'Steamy' || it.r === 18);
 
 function cardHTML(it, i){
   const [c1,c2] = PALETTE[hash(it.t) % PALETTE.length];
@@ -2654,7 +2654,7 @@ function renderCatalog(){
 
   const shelfEl = document.getElementById('grownShelf');
   if (shelfEl){
-    const showShelf = !q && genre === 'all' && !freeOnly && !womenOnly && (filter === 'all' || filter === 'movie');
+    const showShelf = !q && genre === 'all' && !freeOnly && !womenOnly && (filter === 'all' || filter === 'movie' || filter === 'tv');
     shelfEl.hidden = !showShelf;
     if (showShelf){
       const grownItems = TITLES.filter(isGrown);
