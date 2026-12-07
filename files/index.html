@@ -348,6 +348,7 @@
   }
   .steamy-note[hidden]{display:none}
   .shelf{margin-top:46px;padding-top:10px;border-top:1px solid rgba(255,255,255,.09)}
+  #grownShelf{scroll-margin-top:140px}
   .shelf[hidden]{display:none}
   .shelf-count{margin:0 2px 14px;font-size:12.5px;color:#98a0aa}
   .kind{
@@ -859,6 +860,7 @@
       <button class="gchip free-toggle" id="freeBtn" aria-pressed="false" data-i18n="freeOnly">✦ Free to watch only</button>
       <button class="gchip women-toggle" id="womenBtn" aria-pressed="false" data-i18n="womenOnly">♀ Led by women</button>
       <button class="gchip both-toggle" id="bothBtn" aria-pressed="false" data-i18n="freeWomen">✦♀ Free and led by women</button>
+      <button class="gchip grown-jump" id="grownJump" type="button" data-i18n="grownJump">18+ Grown-up shelf</button>
     </div>
   </div>
 
@@ -2229,6 +2231,7 @@ const LANG = {
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     rentOnly: 'To rent only', buyOnly: 'To buy only', buyOrRent: 'To buy or rent',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
+    grownJump: '18+ Grown-up shelf',
     lateTitle: 'After 10pm: grown-up telly on the free channels',
     lateSub: 'The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel\u2019s own listings: what you find there is tonight\u2019s real schedule, not a guess. Live telly needs a TV licence.',
     lateTonight: 'Tonight',
@@ -2325,6 +2328,7 @@ const LANG = {
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     rentOnly: 'Solo para alquilar', buyOnly: 'Solo para comprar', buyOrRent: 'Para comprar o alquilar',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
+    grownJump: '18+ Para adultos',
     lateTitle: 'Después de las 10: televisión de adultos en los canales gratis',
     lateSub: 'Los canales gratuitos reservan las calificaciones 15 y 18 para después del horario protegido. La programación cambia cada noche, así que cada ficha enlaza con la parrilla del propio canal: lo que encuentres ahí es la de esta noche, no una suposición. La tele en directo necesita licencia de TV.',
     lateTonight: 'Esta noche',
@@ -2864,6 +2868,15 @@ function renderGenres(){
       `<button class="gchip${genre === g ? ' on' : ''}" data-genre="${esc(g)}">${esc(gname(g))}<span class="n">${n}</span></button>`
     ).join('');
 }
+
+document.getElementById('grownJump').addEventListener('click', () => {
+  // the shelf only exists on the whole-catalogue view, so go there first
+  filter = 'all';
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.filter === 'all'));
+  renderCatalog();
+  const shelf = document.getElementById('grownShelf');
+  if (shelf && !shelf.hidden) shelf.scrollIntoView({behavior:'smooth', block:'start'});
+});
 
 document.getElementById('tabs').addEventListener('click', e => {
   const btn = e.target.closest('button[data-filter]');

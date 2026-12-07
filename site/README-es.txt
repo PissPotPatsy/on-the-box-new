@@ -516,3 +516,4 @@ Diciembre de 2026
 - Catálogo: Teen Titans Go! no está en BBC iPlayer; Nosferatu ya no está en NOW.
 - Nueva sección para adultos: 36 películas con calificación 18, revisadas.
 - Nueva sección de madrugada: qué emiten los canales gratis desde las 10.
+- Botón 18+ en los filtros para saltar a la sección de adultos.
