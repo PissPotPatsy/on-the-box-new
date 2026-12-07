@@ -531,6 +531,8 @@
   .grow .gl a{font-size:11.5px;font-weight:650;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 10px;white-space:nowrap}
   .grow .gl a:hover{background:var(--panel-2)}
   .grow .gl a.live{color:#8ce3a8;border-color:rgba(140,227,168,.35)}
+  #lateNight .gl{flex-wrap:wrap}
+  #lateNight .gl a{white-space:normal}
 
   /* twelve rows of prose with a full-width button each ran to two screens on a
      phone, so the download list drops the pill chrome and keeps the link quiet */
@@ -901,6 +903,10 @@
       <p class="section-sub" data-i18n="paySub">Only if you want more than the free stuff: the pay-TV platforms and the streaming subscriptions, with typical starting prices.</p>
       <div class="live-grid" id="bundles"></div>
       <button class="more-free" id="payMore" type="button" data-i18n="morePay" aria-expanded="false"></button>
+
+      <h2 class="section-title" data-i18n="lateTitle">After 10pm: grown-up telly on the free channels</h2>
+      <p class="section-sub" data-i18n="lateSub">The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel's own listings — what you find there is tonight's real schedule, not a guess. Live telly needs a TV licence.</p>
+      <div class="guide" id="lateNight"></div>
 
       <h2 class="section-title" data-i18n="guideTitle">TV guide</h2>
       <p class="section-sub" data-i18n="guideSub">Tonight's listings, straight from the broadcasters — the schedule online is the same one on your telly, so these links stay honest. "Watch live" opens the stream, "Listings" opens the full day.</p>
@@ -1655,6 +1661,25 @@ const DOWNLOADS = [
       es:'Solo con Plex Pass, y solo tu propio contenido de un servidor Plex: las pel\u00edculas y canales gratis de Plex no se pueden descargar.'}},
 ];
 
+
+// late-night: what the free channels put on after the watershed
+const LATE = [
+  {n:"Film4", ch:"Freeview 14 · Channel 4 app", d:{en:"Films from about 9pm, and the 15 and 18 certificates usually start after 10 — horror, thrillers and cult titles.", es:"Pel\u00edculas desde las 9, y las calificaciones 15 y 18 suelen empezar despu\u00e9s de las 10: terror, suspense y cine de culto."},
+   w:"https://www.channel4.com/now", g:"https://www.channel4.com/tv-guide"},
+  {n:"Channel 4", ch:"Freeview 4 · Channel 4 app", d:{en:"Late films and American drama; an 18 turns up after 11 often enough to be worth a look at the listings.", es:"Cine y series americanas de madrugada; hay alg\u00fan 18 despu\u00e9s de las 11 a menudo, as\u00ed que merece mirar la parrilla."},
+   w:"https://www.channel4.com/now", g:"https://www.channel4.com/tv-guide"},
+  {n:"E4", ch:"Freeview 13 · Channel 4 app", d:{en:"American comedy and adult animation, with the rudest episodes kept for after 10.", es:"Comedia americana y animaci\u00f3n para adultos, con los episodios m\u00e1s subidos despu\u00e9s de las 10."},
+   w:"https://www.channel4.com/now", g:"https://www.channel4.com/tv-guide"},
+  {n:"ITV4", ch:"Freeview 26 · ITVX", d:{en:"Action, crime and war films, many of them 18, plus late-night sport and repeats.", es:"Cine de acci\u00f3n, crimen y guerra, mucho de \u00e9l 18, adem\u00e1s de deporte y repeticiones de madrugada."},
+   w:"https://www.itv.com/watch", g:"https://www.itv.com/watch/tv-guide"},
+  {n:"5STAR", ch:"Freeview 32 · 5 app", d:{en:"American crime and thriller series, mostly 15 and 18, running past midnight.", es:"Series americanas de crimen y suspense, casi todas 15 y 18, que pasan de la medianoche."},
+   w:"https://www.channel5.com/", g:"https://www.channel5.com/tvguide/5star"},
+  {n:"Legend", ch:"Freeview 41 · Freely 38", d:{en:"Horror and science fiction all evening; the 18-rated films tend to land after 10.", es:"Terror y ciencia ficci\u00f3n toda la tarde; las pel\u00edculas 18 suelen caer despu\u00e9s de las 10."},
+   w:"https://www.legend-tv.co.uk/", g:"https://www.freeview.co.uk/tv-guide"},
+  {n:"BBC One and BBC Two", ch:"Freeview 1 and 2 · iPlayer", d:{en:"Occasional 15-rated films and drama; on BBC Two, Newsnight is followed by films and arts.", es:"Pel\u00edculas y series 15 de vez en cuando; en BBC Two, tras Newsnight, llegan cine y cultura."},
+   w:"https://www.bbc.co.uk/iplayer/live/bbcone", g:"https://www.bbc.co.uk/iplayer/guide"},
+];
+
 const GUIDE = [
   {n:"BBC One, Two, Three, Four, News", s:"Free · iPlayer, Freeview 1, 2, 9, 23 and 231", w:"https://www.bbc.co.uk/iplayer/live/bbcone", g:"https://www.bbc.co.uk/iplayer/guide"},
   {n:"ITV1, ITV2, ITV3, ITV4, ITV Quiz, ITVX", s:"Free · ITVX, Freeview 3, 6, 10, 26 and 28", w:"https://www.itv.com/watch", g:"https://www.itv.com/watch/tv-guide"},
@@ -2204,6 +2229,9 @@ const LANG = {
     whereToWatch: 'Where to watch ↗', trailer: 'Trailer ↗',
     rentOnly: 'To rent only', buyOnly: 'To buy only', buyOrRent: 'To buy or rent',
     steamyNote: '18-rated: adult films with sex and nudity — not for family viewing.',
+    lateTitle: 'After 10pm: grown-up telly on the free channels',
+    lateSub: 'The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel\u2019s own listings: what you find there is tonight\u2019s real schedule, not a guess. Live telly needs a TV licence.',
+    lateTonight: 'Tonight',
     grownTitle: 'Grown-up: 18-rated films',
     grownWarn: 'Adult content. Every film here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
     ,grownCount: n => n + (n === 1 ? ' film' : ' films'),
@@ -2297,6 +2325,9 @@ const LANG = {
     whereToWatch: 'Dónde verlo ↗', trailer: 'Tráiler ↗',
     rentOnly: 'Solo para alquilar', buyOnly: 'Solo para comprar', buyOrRent: 'Para comprar o alquilar',
     steamyNote: 'Mayores de 18: cine adulto con sexo y desnudos, no apto para toda la familia.',
+    lateTitle: 'Después de las 10: televisión de adultos en los canales gratis',
+    lateSub: 'Los canales gratuitos reservan las calificaciones 15 y 18 para después del horario protegido. La programación cambia cada noche, así que cada ficha enlaza con la parrilla del propio canal: lo que encuentres ahí es la de esta noche, no una suposición. La tele en directo necesita licencia de TV.',
+    lateTonight: 'Esta noche',
     grownTitle: 'Para adultos: cine 18',
     grownWarn: 'Contenido adulto. Todas estas películas tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelas en un perfil de adultos.'
     ,grownCount: n => n + (n === 1 ? ' película' : ' películas'),
@@ -2744,6 +2775,14 @@ function renderLive(){
   syncFreeMore();
   syncNoLoginMore();
   syncPayMore();
+
+  document.getElementById('lateNight').innerHTML = LATE.map(r => `
+    <div class="grow">
+      <span class="gname">${esc(r.n)}</span>
+      <span class="gsub">${esc(r.ch)}</span>
+      <span class="gsub">${esc(r.d[lang] || r.d.en)}</span>
+      <span class="gl"><a class="live" href="${r.w}" target="_blank" rel="noopener">${esc(t('watchLive'))}</a><a href="${r.g}" target="_blank" rel="noopener">${esc(t('lateTonight'))}</a></span>
+    </div>`).join('');
 
   document.getElementById('channels').innerHTML = CHANNELS.map((r, i) => chanRow(r, i, CH_ES, CH_NAME_ES)).join('');
   document.getElementById('music').innerHTML = MUSIC.map((r, i) => chanRow(r, i, MUSIC_ES, MUSIC_NAME_ES)).join('');

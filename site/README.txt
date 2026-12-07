@@ -502,3 +502,4 @@ December 2026
 - Catalogue: BBC iPlayer dropped from Teletubbies and Regular Show.
 - Catalogue: Teen Titans Go! is not on BBC iPlayer; Nosferatu has left NOW.
 - New grown-up shelf: 36 films, 18-rated, checked against their UK services.
+- New late-night section: what the free channels show after 10pm.
