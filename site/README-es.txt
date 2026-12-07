@@ -525,3 +525,4 @@ Diciembre de 2026
 - Los botones nombran el servicio al que abren cuando no es una emisión en directo.
 - ITV1 a ITV4 y los canales de 5 abren ya sus reproductores en directo.
 - 5STAR abre ya su propia página en directo y no la general de 5.
+- ITV1 abre ya su reproductor en directo sin pasar por la redirección.
