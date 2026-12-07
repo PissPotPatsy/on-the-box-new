@@ -493,3 +493,4 @@ December 2026
 - HBO Max: TNT Sports is its own plan, not a bolt-on to the TV plans.
 - Hidden heading on the film grid so screen readers do not skip a level.
 - CBS on Pluto TV opens Pluto's round-the-clock CSI channel, not its home page.
+- CBS card: dropped Matlock, which is not on Pluto TV in the UK.

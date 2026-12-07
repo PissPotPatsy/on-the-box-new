@@ -506,3 +506,4 @@ Diciembre de 2026
 - HBO Max: TNT Sports es un plan aparte, no un extra de los planes.
 - Título oculto en la parrilla: los lectores de pantalla no saltan niveles.
 - «CBS en Pluto TV» abre el canal CSI 24 horas de Pluto, no su portada.
+- Tarjeta CBS: fuera Matlock, que no est\u00e1 en Pluto TV en UK.
