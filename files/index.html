@@ -2340,6 +2340,7 @@ const LANG = {
     chanTitle: 'Channels and where to find them',
     chanSub: 'For when you know the channel but not the app or the box it comes on.',
     ayloPack: 'Aylo pack',
+    adultWarnSearch: '18+ results: these include adult channels. They sit behind a PIN on Freeview and Freely, and Sky hides them under its parental settings.',
     adultWarn: '18+ from here down: the adult channels. They sit behind a PIN on Freeview and Freely, and Sky hides them under its parental settings.',
     chanNote: 'Sky no longer publishes a channel list for Sky Q, so the satellite numbers here come from published listings — if one looks wrong, trust the TV guide on your box.',
     dlTitle: 'Downloads: films and telly to take with you',
@@ -2440,6 +2441,7 @@ const LANG = {
     chanTitle: 'Canales y dónde encontrarlos',
     chanSub: 'Para cuando sabes el canal pero no la app o el aparato en el que está.',
     ayloPack: 'Pack de Aylo',
+    adultWarnSearch: 'Resultados para mayores de 18: entre ellos hay canales para adultos. En Freeview y Freely van tras un PIN, y Sky los esconde en el control parental.',
     adultWarn: 'De aquí para abajo, solo para mayores de 18: los canales para adultos. En Freeview y Freely van tras un PIN, y Sky los esconde en el control parental.',
     chanNote: 'Sky ya no publica una lista de canales para Sky Q, así que los números de satélite vienen de listados publicados: si alguno no cuadra, manda la guía del propio descodificador.',
     dlTitle: 'Descargas: películas y series para llevar',
@@ -2743,7 +2745,10 @@ function renderCatalog(){
     if (chanHits.length) {
       document.getElementById('chanHitsTitle').textContent =
         t('chanHits') + ' (' + chanHits.length + ')';
+      // a search that turns up an adult channel gets the same 18+ warning as the list
+      const adultHit = chanHits.some(([r, i]) => i >= CHANNELS.length - ADULT_COUNT);
       document.getElementById('chanHitsList').innerHTML =
+        (adultHit ? `<p class="adult-warn">${esc(t('adultWarnSearch'))}</p>` : '') +
         chanHits.map(([r, i]) => chanRow(r, i, CH_ES, CH_NAME_ES)).join('');
     }
   }

@@ -531,3 +531,4 @@ Diciembre de 2026
 - Television X enlaza ya con su sitio oficial.
 - Xpanded TV enlaza ya con su sitio oficial.
 - Los tres canales de Aylo enlazan ya con la página del pack de adultos de Aylo.
+- Los resultados de búsqueda de canales para adultos llevan ya el aviso 18+.

@@ -518,3 +518,4 @@ December 2026
 - Television X now links to its official site.
 - Xpanded TV now links to its official site.
 - The three Aylo channels now link to Aylo's adult pack page.
+- Search results for adult channels now carry the 18+ warning as well.
