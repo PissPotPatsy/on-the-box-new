@@ -508,3 +508,5 @@ Diciembre de 2026
 - «CBS en Pluto TV» abre el canal CSI 24 horas de Pluto, no su portada.
 - Tarjeta CBS: fuera Matlock, que no est\u00e1 en Pluto TV en UK.
 - Tarjeta CBS: a\u00f1adido JAG, con canal propio gratis en Pluto TV UK.
+- YouTube: las series gratis est\u00e1n en EE. UU. y Australia, no solo en EE. UU.
+- App 5: a\u00f1adido 5SELECT; fuera la l\u00ednea de los canales de Paramount.

@@ -495,3 +495,5 @@ December 2026
 - CBS on Pluto TV opens Pluto's round-the-clock CSI channel, not its home page.
 - CBS card: dropped Matlock, which is not on Pluto TV in the UK.
 - CBS card: JAG added, with its own free channel on Pluto TV UK.
+- YouTube films: free TV shows are US and Australia, not US only.
+- 5 app: list 5SELECT; dropped the unsupported Paramount channels line.
