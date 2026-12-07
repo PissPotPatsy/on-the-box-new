@@ -514,3 +514,4 @@ December 2026
 - 5STAR now opens its own live page instead of 5's live TV hub.
 - ITV1 now opens its live player directly, without the redirect.
 - Added the UK adult channels to the live list, with 18+ notes.
+- Added an 18+ warning line above the adult channels.
