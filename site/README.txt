@@ -516,3 +516,4 @@ December 2026
 - Added the UK adult channels to the live list, with 18+ notes.
 - Added an 18+ warning line above the adult channels.
 - Television X now links to its official site.
+- Xpanded TV now links to its official site.
