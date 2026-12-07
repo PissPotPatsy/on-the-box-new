@@ -438,17 +438,26 @@
      height was shared out around the text. The text now takes the spare room
      itself, so every description starts just under its name and every "Open"
      link still sits level with its neighbours. */
-  #freebies .bundle{min-height:159px}
-  #freebies .bundle p{flex:1 1 auto}
+  #freebies .bundle, #noLogin .bundle{min-height:159px}
+  #freebies .bundle p, #noLogin .bundle p{flex:1 1 auto}
   /* Each free row used to size to its own tallest card (198, then 178, then
      159), so the block stepped up and down. Equal rows give every card the same
      height and put all the "Open" links on one line. */
   @media (min-width:641px){
-    #freebies{grid-auto-rows:1fr}
+    #freebies, #noLogin{grid-auto-rows:1fr}
   }
   @media (max-width:380px){
-    #freebies .bundle{min-height:176px}
+    #freebies .bundle, #noLogin .bundle{min-height:176px}
   }
+  /* The no-login shelf sits above the free list and is meant to read as the
+     easiest way in, so its cards carry a green edge as well as the badge. */
+  #noLogin .bundle{border-color:rgba(140,227,168,.26)}
+  #noLogin .bundle:hover{border-color:rgba(140,227,168,.5)}
+  /* "Samsung TV Plus" is long enough to push the badge onto a second line, so
+     the badge keeps its width and the name wraps instead. */
+  #noLogin .bundle .top{gap:1px 8px}
+  #noLogin .bundle h4{font-size:15px}
+  #noLogin .bundle .price{flex:0 0 auto;white-space:nowrap;font-size:11px}
 
   /* On a wide screen the price wraps to one, two or three lines and the chips
      to one or two rows, which used to leave every card's description, chips
@@ -863,6 +872,11 @@
     <section id="live" hidden>
       <h2 class="section-title" data-i18n="liveTitle">Live telly, sorted</h2>
       <p class="section-sub" data-i18n="liveSub">Live telly over here comes two ways: the free apps, and the pay-TV platforms. Prices are typical starting points — the offers move, so each link gets you the current one.</p>
+
+      <h2 class="section-title" data-i18n="nlTitle">No sign-up: just press play</h2>
+      <p class="section-sub" data-i18n="nlSub">The ones that genuinely want nothing from you — open the link and the film or channel starts, no account and no card. All are legal, licensed services: some run adverts, some are public-domain archives, and none of them are mirror sites or pirate streams.</p>
+      <div class="live-grid" id="noLogin"></div>
+      <button class="more-free" id="noLoginMore" type="button" data-i18n="moreNoLogin" aria-expanded="false"></button>
 
       <h2 class="section-title" data-i18n="freeTitle">Watch free: films, box sets and live telly</h2>
       <p class="section-sub" data-i18n="freeSub">The broadcasters' own apps, Freeview, Freely and Channelbox for the live channels, and Tubi, YouTube, Pluto TV and Plex for films and box sets, plus 90sTV for 1990s clips — no subscription, no card. You pay in adverts, plus a TV licence for live channels and anything on iPlayer.</p>
@@ -1478,42 +1492,21 @@ const FREEBIES = [
   {n:"Freely", u:"https://www.freely.co.uk",
    s:{en:"Live telly over Wi-Fi, no aerial — built into new TVs, or in a plug-in puck, with the on-demand apps alongside.",
       es:"Tele en directo por wifi, sin antena: viene en teles nuevas, o en un aparato que se enchufa, con las apps a la carta al lado."}},
-  {n:"Channelbox", u:"https://www.channelbox.tv/",
-   s:{en:"Free channels on Freeview 271 and Freely 561 \u2014 sport, films, music, news and international TV, streamed over broadband. No account needed.",
-      es:"Canales gratis en Freeview 271 y Freely 561: deporte, cine, m\u00fasica, noticias y televisi\u00f3n internacional, todo por internet. Sin cuenta."}},
   {n:"Tubi UK", u:"https://tubitv.com/en-gb",
    s:{en:"Free films and series, ad-supported.",
       es:"Películas y series gratis, con anuncios."}},
-  {n:"YouTube", u:"https://www.youtube.com/movies",
-   s:{en:"Studio films free with adverts \u2014 no subscription. TV shows here are US-only.",
-      es:"Pel\u00edculas de estudio gratis con anuncios, sin suscripci\u00f3n. Las series solo est\u00e1n en EE.\u00a0UU."}},
   {n:"Christmas Plus", u:"https://christmasplus.tv/",
    s:{en:"Free Christmas films, specials and live holiday channels, ad-supported \u2014 no subscription.",
       es:"Pel\u00edculas y especiales de Navidad gratis, y canales navide\u00f1os en directo, con anuncios: sin suscripci\u00f3n."}},
-  {n:"Pluto TV UK", u:"https://pluto.tv/gb/",
-   s:{en:"Free live channels that behave like cable, no account needed.",
-      es:"Canales en directo gratis que funcionan como el cable, sin necesidad de cuenta."}},
-  {n:"Spelunkr", u:"https://spelunkr.tv/",
-   s:{en:"Retro channels from Internet Archive tapes \u2014 free, no ads.",
-      es:"Canales retro de Internet Archive, gratis y sin anuncios."}},
-  {n:"Late Fee TV", u:"https://latefeetv.com/",
-   s:{en:"Retro cable channels of public-domain films, cartoons and shorts \u2014 free, no account.",
-      es:"Canales de cable retro con pel\u00edculas, dibujos y cortos de dominio p\u00fablico, gratis y sin cuenta."}},
   {n:"90sTV", u:"https://90stv.io/",
    s:{en:"Retro telly of 1990s music videos, cartoons and ads, played from YouTube.",
       es:"Tele retro con v\u00eddeos musicales, dibujos y anuncios de los 90, desde YouTube."}},
   {n:"Turnstr+", u:"https://turnstrplus.com/",
    s:{en:"Free, ad-supported films and series from independent filmmakers, plus originals.",
       es:"Pel\u00edculas y series gratis con anuncios, de cineastas independientes."}},
-  {n:"Plex", u:"https://watch.plex.tv",
-   s:{en:"Free films and series with ads, hundreds of live channels and your own library of films, recordings and photos — all in one app, on smart TVs, phones and streaming sticks, with no subscription.",
-      es:"Películas y series gratis con anuncios, cientos de canales en directo y tu propia biblioteca de películas, grabaciones y fotos, todo en la misma app, en teles, móviles y aparatos de streaming, sin suscripción."}},
   {n:"CBS on Pluto TV", u:"https://pluto.tv/gb/",
    s:{en:"The American CBS network has no home here — no British platform carries it. Its studios' shows run free on Pluto TV — CSI, Matlock, Hawaii Five-O — while newer CBS series such as Boston Blue turn up on Paramount+.",
       es:"La cadena estadounidense CBS no emite aquí: ninguna plataforma británica la lleva. Las series de sus estudios van gratis en Pluto TV —CSI, Matlock, Hawaii Five-O—, mientras que las series más nuevas, como Boston Blue, llegan a Paramount+."}},
-  {n:"Samsung TV Plus", u:"https://www.samsungtvplus.com/",
-   s:{en:"Free live channels on Samsung TVs and phones — hundreds of them, from news and sport to films and music. No account, no box and no subscription, and it comes built in on newer Samsung sets.",
-      es:"Canales en directo gratis en teles y móviles Samsung: cientos de ellos, de noticias y deporte a cine y música. Sin cuenta, sin decodificador y sin suscripción, y viene de serie en las teles Samsung más nuevas."}},
   {n:"Rakuten TV", u:"https://www.rakuten.tv/uk",
    s:{en:"A free, ad-supported film selection and live channels, alongside its rental store for new releases — free and paid titles sit side by side in the same app, with no subscription.",
       es:"Una selección de películas gratis con anuncios y canales en directo, junto a su tienda de alquiler de novedades: los títulos gratis y los de pago están en la misma app, sin suscripción."}},
@@ -1526,6 +1519,35 @@ const FREEBIES = [
   {n:"BFI Player", u:"https://player.bfi.org.uk/",
    s:{en:"Independent and classic film: £6.99 a month or £65 a year for 500+ films, about 1,500 to rent, and a free archive section.",
       es:"Cine independiente y clásico: 6,99 £ al mes o 65 £ al año por más de 500 películas, unas 1.500 en alquiler y una sección de archivo gratis."}}
+];
+
+// Services that play without any account at all. Every one is a licensed
+// service — no mirror sites, no streams that the rights holders never sold.
+const NO_LOGIN = [
+  {n:"Pluto TV UK", u:"https://pluto.tv/gb/",
+   s:{en:"Hundreds of themed live channels and a film shelf — open the page and it plays, no account, no card.",
+      es:"Cientos de canales temáticos en directo y una estantería de cine: abres la página y ya se ve, sin cuenta y sin tarjeta."}},
+  {n:"Plex", u:"https://watch.plex.tv",
+   s:{en:"Free films, series and live channels with adverts. Plex says the basic free viewing needs no account — one is only for watchlists and progress across devices.",
+      es:"Películas, series y canales en directo gratis con anuncios. Plex dice que lo básico no necesita cuenta: solo hace falta para listas y seguir lo que llevas visto en varios aparatos."}},
+  {n:"Samsung TV Plus", u:"https://www.samsungtvplus.com/",
+   s:{en:"Free live channels in the browser, from news and sport to films and music — no login, no subscription, built into newer Samsung sets.",
+      es:"Canales en directo gratis en el navegador, de noticias y deporte a cine y música: sin cuenta, sin suscripción y de serie en las teles Samsung más nuevas."}},
+  {n:"Channelbox", u:"https://www.channelbox.tv/",
+   s:{en:"Free channels over broadband — sport, films, music, news and international TV. Also on Freeview 271 and Freely 561. No account needed.",
+      es:"Canales gratis por internet: deporte, cine, música, noticias y televisión internacional. También en Freeview 271 y Freely 561. Sin cuenta."}},
+  {n:"Internet Archive", u:"https://archive.org/details/movies",
+   s:{en:"Thousands of public-domain and openly licensed films, cartoons, shorts and old TV, free to stream and download with no account.",
+      es:"Miles de películas, dibujos, cortos y tele antigua de dominio público o con licencia abierta, gratis para ver y descargar sin cuenta."}},
+  {n:"YouTube films", u:"https://www.youtube.com/movies",
+   s:{en:"Studio films free with adverts, no subscription and no sign-in needed to watch. The free TV shows there are US-only.",
+      es:"Películas de estudio gratis con anuncios, sin suscripción y sin iniciar sesión para ver. Las series gratis solo están en EE. UU."}},
+  {n:"Spelunkr", u:"https://spelunkr.tv/",
+   s:{en:"Retro channels cut from Internet Archive tapes — free, no account and no adverts.",
+      es:"Canales retro hechos con cintas de Internet Archive: gratis, sin cuenta y sin anuncios."}},
+  {n:"Late Fee TV", u:"https://latefeetv.com/",
+   s:{en:"Retro cable-style channels of public-domain films, cartoons and shorts — free, no account.",
+      es:"Canales de cable retro con películas, dibujos y cortos de dominio público: gratis y sin cuenta."}}
 ];
 
 const MUSIC = [
@@ -2185,12 +2207,16 @@ const LANG = {
     noAppNotUk: 'Not carried in the UK — no app',
     noAppCable: 'Satellite and cable only — no app',
     seePrice: 'See current price ↗', watchFree: 'Watch free ↗', open: 'Open ↗', free: 'Free',
+    noLoginTag: 'No login',
+    nlTitle: 'No sign-up: just press play',
+    nlSub: 'The ones that genuinely want nothing from you — open the link and the film or channel starts, no account and no card. All are legal, licensed services: some run adverts, some are public-domain archives, and none of them are mirror sites or pirate streams.',
+    moreNoLogin: 'More no-sign-up sites',
     moreFree: 'More free services', lessFree: 'Show fewer',
     morePay: 'More subscriptions',
     liveTitle: 'Live telly, sorted',
     liveSub: 'Live telly over here comes two ways: the free apps, and the pay-TV platforms. Prices are typical starting points — the offers move, so each link gets you the current one.',
     freeTitle: 'Watch free: films, box sets and live telly',
-    freeSub: "The broadcasters' own apps, Freeview, Freely and Channelbox for the live channels, and Tubi, YouTube, Pluto TV and Plex for films and box sets, plus 90sTV for 1990s clips — no subscription, no card. You pay in adverts, plus a TV licence for live channels and anything on iPlayer.",
+        freeSub: "Everything free that wants at most a free sign-up: the broadcasters' own apps, Freeview and Freely for the live channels, plus Tubi, Rakuten and 90sTV for films, box sets and clips — no subscription, no card. You pay in adverts, plus a TV licence for live channels and anything on iPlayer.",
     payTitle: 'Pay TV and subscriptions',
     paySub: 'Only if you want more than the free stuff: the pay-TV platforms and the streaming subscriptions, with typical starting prices.',
     guideTitle: 'TV guide',
@@ -2270,12 +2296,16 @@ const LANG = {
     noAppNotUk: 'No se emite en el Reino Unido — sin app',
     noAppCable: 'Solo en satélite y cable — sin app',
     seePrice: 'Ver precio actual ↗', watchFree: 'Ver gratis ↗', open: 'Abrir ↗', free: 'Gratis',
+    noLoginTag: 'Sin cuenta',
+    nlTitle: 'Sin registrarse: darle al play',
+    nlSub: 'Los que de verdad no piden nada: abres el enlace y empieza la película o el canal, sin cuenta y sin tarjeta. Todos son servicios legales y con licencia: unos llevan anuncios, otros son archivos de dominio público, y ninguno es una web espejo ni una emisión pirata.',
+    moreNoLogin: 'Más sitios sin registrarse',
     moreFree: 'Más servicios gratis', lessFree: 'Mostrar menos',
     morePay: 'Más suscripciones',
     liveTitle: 'La tele en directo, ordenada',
     liveSub: 'La tele en directo llega de dos formas: apps gratis y plataformas de pago. Los precios son puntos de partida habituales; cambian, así que cada enlace te lleva al actual.',
     freeTitle: 'Gratis: películas, series y tele en directo',
-    freeSub: 'Las apps de las propias cadenas, Freeview, Freely y Channelbox para los canales en directo, y Tubi, YouTube, Pluto TV y Plex para películas y series, y 90sTV para clips de los 90: sin suscripción y sin tarjeta. Pagas con anuncios, más la licencia de televisión para los canales en directo y para iPlayer.',
+        freeSub: 'Lo gratis que pide como mucho una cuenta gratuita: las apps de las propias cadenas, Freeview y Freely para los canales en directo, y Tubi, Rakuten y 90sTV para películas, series y clips, sin suscripción y sin tarjeta. Pagas con anuncios, más la licencia de televisión para los canales en directo y para iPlayer.',
     payTitle: 'De pago y suscripciones',
     paySub: 'Solo si quieres más que lo gratis: las plataformas de pago y las suscripciones, con precios de partida habituales.',
     guideTitle: 'Guía de programación',
@@ -2611,6 +2641,7 @@ function chanRow([n, w, key, note], i, esWheres, esNames){
 /* Phones keep both lists to the entries most people want; the rest wait behind
    a button. Wider screens always show the lot. */
 const FREE_SHORT = 7;
+const NOLOGIN_SHORT = 4;
 const PAY_EXTRA = ['Channel 4+', 'ITVX Premium', 'NOW', 'discovery+', 'Virgin TV', 'EE TV'];
 
 function moreToggle(btnId, gridId, extraCount, storeKey){
@@ -2637,6 +2668,7 @@ function moreToggle(btnId, gridId, extraCount, storeKey){
 }
 
 const syncFreeMore = moreToggle('freeMore', 'freebies', FREEBIES.length - FREE_SHORT, 'otb-more-free');
+const syncNoLoginMore = moreToggle('noLoginMore', 'noLogin', NO_LOGIN.length - NOLOGIN_SHORT, 'otb-more-nologin');
 const syncPayMore = moreToggle('payMore', 'bundles', PAY_EXTRA.length, 'otb-more-pay');
 
 function renderLive(){
@@ -2655,14 +2687,16 @@ function renderLive(){
     </div>`;
   }).join('');
 
-  const freeCard = (f, extra) => `
+  const freeCard = (f, extra, badge) => `
     <div class="bundle${extra ? ' xtra' : ''}">
-      <div class="top"><h4>${esc(f.n)}</h4><span class="price" style="color:#8ce3a8">${esc(t('free'))}</span></div>
+      <div class="top"><h4>${esc(f.n)}</h4><span class="price" style="color:#8ce3a8">${esc(badge)}</span></div>
       <p>${esc(f.s ? (f.s[lang] || f.s.en) : f.d)}</p>
       <a class="watch" href="${f.u}" target="_blank" rel="noopener">${esc(t('open'))}</a>
     </div>`;
-  document.getElementById('freebies').innerHTML = FREEBIES.map((f, i) => freeCard(f, i >= FREE_SHORT)).join('');
+  document.getElementById('freebies').innerHTML = FREEBIES.map((f, i) => freeCard(f, i >= FREE_SHORT, t('free'))).join('');
+  document.getElementById('noLogin').innerHTML = NO_LOGIN.map((f, i) => freeCard(f, i >= NOLOGIN_SHORT, t('noLoginTag'))).join('');
   syncFreeMore();
+  syncNoLoginMore();
   syncPayMore();
 
   document.getElementById('channels').innerHTML = CHANNELS.map((r, i) => chanRow(r, i, CH_ES, CH_NAME_ES)).join('');
