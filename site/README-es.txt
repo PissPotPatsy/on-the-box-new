@@ -535,3 +535,4 @@ Diciembre de 2026
 - Añadido XVideos a las filas para adultos, como web y no como canal.
 - Añadido Pornhub a las filas para adultos, como web y no como canal.
 - Añadidos XNXX y YouPorn a las filas para adultos, con sus notas de acceso en el Reino Unido.
+- Las filas para adultos indican ya que no están en Sky Glass ni Sky Stream.

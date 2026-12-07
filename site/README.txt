@@ -522,3 +522,4 @@ December 2026
 - Added XVideos to the adult rows, marked as a site and not a channel.
 - Added Pornhub to the adult rows, marked as a site and not a channel.
 - Added XNXX and YouPorn to the adult rows, with their UK access notes.
+- Adult rows now say they are not carried on Sky Glass or Sky Stream.
