@@ -526,3 +526,4 @@ Diciembre de 2026
 - ITV1 a ITV4 y los canales de 5 abren ya sus reproductores en directo.
 - 5STAR abre ya su propia página en directo y no la general de 5.
 - ITV1 abre ya su reproductor en directo sin pasar por la redirección.
+- Añadidos los canales para adultos del Reino Unido a la lista en directo, con notas 18+.

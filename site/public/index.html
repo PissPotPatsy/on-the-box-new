@@ -1722,6 +1722,8 @@ const WATCH = {
   c5action:['https://www.channel5.com/channels/5action', 'Channel 5'],
   c5drama: ['https://www.channel5.com/channels/5drama',  'Channel 5'],
   c5usa:   ['https://www.channel5.com/channels/5usa',    'Channel 5'],
+  babe:    ['https://www.babestation.tv/',      'Babestation'],
+  adultch: ['https://adultchannel.co.uk/',      'Adult Channel'],
   sky:     ['https://www.sky.com/watch',       'Sky Go'],
   now:     ['https://www.nowtv.com/watch',     'NOW'],
   hbo:     ['https://www.hbomax.com/gb/en',     'HBO Max'],
@@ -1971,7 +1973,16 @@ const CHANNELS = [
   ["Gemporia", "Freeview 45 · Sky 665 · Virgin 755 · Freesat 805 — free shopping", 'qvc'],
   ["HobbyMaker", "Freeview 73 · Sky 670 · Virgin 754 · Freesat 806 — free shopping", 'qvc'],
   ["Must Have Ideas", "Freeview 96 · Sky 661 · Freesat 814 — free shopping", 'qvc'],
-  ["Ideal World", "Freeview 51 (7am–midnight only) · Sky 668 · Freesat 810 — free shopping", 'qvc'],
+    ["Ideal World", "Freeview 51 (7am–midnight only) · Sky 668 · Freesat 810 — free shopping", 'qvc'],
+  // adult channels: Sky keeps the numbers in its own section, Freeview puts them behind a PIN
+  ["Television X", "Sky 900 — free by day (5:30am–10:10pm), then paid until 5:30am · 18+", null],
+  ["Adult Channel", "Sky 901 — free by day (5:30am–10:10pm), then paid until 5:30am · 18+", 'adultch'],
+  ["Xpanded TV", "Sky 902 · Freeview 671 & Freely 742 (midnight–7am) — free · 18+", null],
+  ["Babes & Brazzers", "Sky 903 — free by day, paid 10pm–5:30am · 18+", null],
+  ["Babestation (Babenation on Sky)", "Freeview 674 & Freely 744 (midnight–5am) · Sky 904 — free, behind the adult PIN · 18+", 'babe'],
+  ["TVX 40+", "Sky 907 — paid adult pack · 18+", null],
+  ["XXX Girl Girl", "Sky 908 — paid adult pack · 18+", null],
+  ["SmileTV3", "Freeview 673 & Freely 743 (10pm–5am) — free, aerial or Freely only · 18+", null],
 ];
 
 // Spanish detail lines for the channel rows, same order as CHANNELS
@@ -2173,7 +2184,15 @@ const CH_ES = [
   "Freeview 45 · Sky 665 · Virgin 755 · Freesat 805 — compras gratis",
   "Freeview 73 · Sky 670 · Virgin 754 · Freesat 806 — compras gratis",
   "Freeview 96 · Sky 661 · Freesat 814 — compras gratis",
-  "Freeview 51 (solo de 7:00 a medianoche) · Sky 668 · Freesat 810 — compras gratis",
+    "Freeview 51 (solo de 7:00 a medianoche) · Sky 668 · Freesat 810 — compras gratis",
+  "Sky 900 — gratis de día (5:30–22:10), luego de pago hasta las 5:30 · 18+",
+  "Sky 901 — gratis de día (5:30–22:10), luego de pago hasta las 5:30 · 18+",
+  "Sky 902 · Freeview 671 y Freely 742 (medianoche–7:00) — gratis · 18+",
+  "Sky 903 — gratis de día, de pago de 22:00 a 5:30 · 18+",
+  "Freeview 674 y Freely 744 (medianoche–5:00) · Sky 904 — gratis, tras el PIN de adultos · 18+",
+  "Sky 907 — pack de pago para adultos · 18+",
+  "Sky 908 — pack de pago para adultos · 18+",
+  "Freeview 673 y Freely 743 (22:00–5:00) — gratis, solo por antena o Freely · 18+",
 ];
 
 // channel names that carry English words, by position in CHANNELS
