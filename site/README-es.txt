@@ -524,3 +524,4 @@ Diciembre de 2026
 - La fila de Adult Swim ahora nombra HBO Max y Disney+ y su botón dice HBO Max.
 - Los botones nombran el servicio al que abren cuando no es una emisión en directo.
 - ITV1 a ITV4 y los canales de 5 abren ya sus reproductores en directo.
+- 5STAR abre ya su propia página en directo y no la general de 5.

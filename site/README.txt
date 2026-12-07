@@ -511,3 +511,4 @@ December 2026
 - Adult Swim row now names HBO Max and Disney+ and its button says HBO Max.
 - Buttons now name the service they open when it is not a live stream.
 - ITV1 to ITV4 and the 5 channels now open their live players.
+- 5STAR now opens its own live page instead of 5's live TV hub.
