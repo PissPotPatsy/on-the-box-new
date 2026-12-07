@@ -507,3 +507,4 @@ December 2026
 - 18-rated series now sit on the grown-up shelf too, not in the main grid.
 - Fight Club, Fatal Attraction and Unfaithful are 15 in the UK, not 18.
 - Toonami row now links to HBO Max and names the UK homes of its shows.
+- New line under the late-night cards: no UK channel has a regular anime slot.

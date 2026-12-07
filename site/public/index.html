@@ -534,6 +534,7 @@
   .grow .gl a.live{color:#8ce3a8;border-color:rgba(140,227,168,.35)}
   #lateNight .gl{flex-wrap:wrap}
   #lateNight .gl a{white-space:normal}
+  #lateAnime{margin:14px 0 0;font-size:13px}
 
   /* twelve rows of prose with a full-width button each ran to two screens on a
      phone, so the download list drops the pill chrome and keeps the link quiet */
@@ -909,6 +910,7 @@
       <h2 class="section-title" data-i18n="lateTitle">After 10pm: grown-up telly on the free channels</h2>
       <p class="section-sub" data-i18n="lateSub">The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel's own listings — what you find there is tonight's real schedule, not a guess. Live telly needs a TV licence.</p>
       <div class="guide" id="lateNight"></div>
+      <p class="section-sub" id="lateAnime" data-i18n="lateAnime">Anime after 10pm: there is no regular late-night anime slot on UK telly right now — it went with E4’s Adult Swim block in October 2025. Free anime is on demand: One Piece and Pokémon Horizons on BBC iPlayer.</p>
 
       <h2 class="section-title" data-i18n="guideTitle">TV guide</h2>
       <p class="section-sub" data-i18n="guideSub">Tonight's listings, straight from the broadcasters — the schedule online is the same one on your telly, so these links stay honest. "Watch live" opens the stream, "Listings" opens the full day.</p>
@@ -2235,6 +2237,7 @@ const LANG = {
     lateTitle: 'After 10pm: grown-up telly on the free channels',
     lateSub: 'The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel\u2019s own listings: what you find there is tonight\u2019s real schedule, not a guess. Live telly needs a TV licence.',
     lateTonight: 'Tonight',
+    lateAnime: 'Anime after 10pm: there is no regular late-night anime slot on UK telly right now \u2014 it went with E4\u2019s Adult Swim block in October 2025. Free anime is on demand: One Piece and Pok\u00e9mon Horizons on BBC iPlayer.',
     grownTitle: 'Grown-up: 18-rated films and series',
     grownWarn: 'Adult content. Every title here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
     ,grownCount: n => n + (n === 1 ? ' title' : ' titles'),
@@ -2332,6 +2335,7 @@ const LANG = {
     lateTitle: 'Después de las 10: televisión de adultos en los canales gratis',
     lateSub: 'Los canales gratuitos reservan las calificaciones 15 y 18 para después del horario protegido. La programación cambia cada noche, así que cada ficha enlaza con la parrilla del propio canal: lo que encuentres ahí es la de esta noche, no una suposición. La tele en directo necesita licencia de TV.',
     lateTonight: 'Esta noche',
+    lateAnime: 'Anime después de las 10: ahora mismo ningún canal británico tiene un hueco fijo de anime de madrugada; se fue con el bloque Adult Swim de E4 en octubre de 2025. El anime gratis está bajo demanda: One Piece y Pok\u00e9mon Horizons en BBC iPlayer.',
     grownTitle: 'Para adultos: cine y series 18',
     grownWarn: 'Contenido adulto. Todos estos títulos tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelos en un perfil de adultos.'
     ,grownCount: n => n + (n === 1 ? ' título' : ' títulos'),
