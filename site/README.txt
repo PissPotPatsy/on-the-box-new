@@ -488,3 +488,4 @@ December 2026
 - Wide TVs: page widens above 2000px so the films fill the screen.
 - TV mode: a Back to top button appears once you scroll down.
 - New “No sign-up” section for free sites that need no account.
+- YouTube films now opens YouTube's Free with ads view.

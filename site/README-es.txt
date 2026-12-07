@@ -501,3 +501,4 @@ Diciembre de 2026
 - Teles grandes: la página se ensancha desde 2000px y llena la pantalla.
 - Modo tele: botón «Volver arriba» al bajar por la página.
 - Nueva sección «Sin registrarse»: webs gratis que no piden cuenta.
+- «YouTube films» abre ahora la vista «Gratis con anuncios».
