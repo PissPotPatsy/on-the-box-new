@@ -522,3 +522,4 @@ Diciembre de 2026
 - La fila de Toonami ahora enlaza con HBO Max y nombra dónde se ven sus series.
 - Nueva línea bajo las fichas nocturnas: ningún canal británico tiene hueco fijo de anime.
 - La fila de Adult Swim ahora nombra HBO Max y Disney+ y su botón dice HBO Max.
+- Los botones nombran el servicio al que abren cuando no es una emisión en directo.

@@ -509,3 +509,4 @@ December 2026
 - Toonami row now links to HBO Max and names the UK homes of its shows.
 - New line under the late-night cards: no UK channel has a regular anime slot.
 - Adult Swim row now names HBO Max and Disney+ and its button says HBO Max.
+- Buttons now name the service they open when it is not a live stream.
