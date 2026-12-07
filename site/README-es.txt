@@ -512,3 +512,5 @@ Diciembre de 2026
 - App 5: a\u00f1adido 5SELECT; fuera la l\u00ednea de los canales de Paramount.
 - Shudder: el canal de Prime Video cuesta 5,99 £, no 4,99 £.
 - Descargas de Channel 4: basta una cuenta gratis, no hace falta Channel 4+.
+- Cat\u00e1logo: fuera BBC iPlayer de Teletubbies y Regular Show.
+- Cat\u00e1logo: Teen Titans Go! no est\u00e1 en BBC iPlayer; Nosferatu ya no est\u00e1 en NOW.
