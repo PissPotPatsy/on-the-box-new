@@ -553,3 +553,4 @@ Diciembre de 2026
 - Acortados los textos de CBS en Pluto TV y Xumo Play para igualar las filas.
 - En la lista gratis cada fila mide lo de su ficha más alta, no el bloque.
 - En móviles estrechos las fichas gratis y sin registro se ajustan al texto.
+- En móviles las fichas de pago se ajustan más al enlace del precio.
