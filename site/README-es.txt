@@ -543,3 +543,4 @@ Diciembre de 2026
 - Sky 902 emite todo el día y los canales de Freely necesitan antena.
 - Añadido Xumo Play a los servicios gratis; en el Reino Unido solo está en Sky Glass y Stream.
 - La fila de XXX Girl Girl menciona ya la ventana gratis de 20:00 a 22:10 de los listados.
+- Añadido Boared Games TV, un sintonizador gratis de canales retro, a la lista sin cuenta.

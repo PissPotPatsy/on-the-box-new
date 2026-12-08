@@ -530,3 +530,4 @@ December 2026
 - Sky 902 runs all hours; Freely's adult numbers need an aerial.
 - Added Xumo Play to the free live services (UK: Sky Glass/Stream only).
 - XXX Girl Girl row now mentions the free 8-10:10pm window listings report.
+- Added Boared Games TV, a free retro channel tuner, to the no-login list.
