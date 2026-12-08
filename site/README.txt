@@ -544,3 +544,4 @@ December 2026
 - Free and no-sign-up cards on phones close up around their links too.
 - Phone cards hug their text above 380px too, not just the smallest screens.
 - Card styles now use one selector each; nothing looks different.
+- Tablet card links now have the same 40px tap box as on a phone.

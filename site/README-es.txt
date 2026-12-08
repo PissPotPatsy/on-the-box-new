@@ -557,3 +557,5 @@ Diciembre de 2026
 - En móviles las fichas gratis y sin registro también se ajustan al enlace.
 - En móviles las fichas se ajustan al texto también por encima de 380 px.
 - Los estilos de las fichas usan un solo selector; nada cambia de aspecto.
+- En tablet los enlaces de las fichas tienen el mismo área táctil de 40 px
+  que en el móvil.

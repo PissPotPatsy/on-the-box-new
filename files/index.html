@@ -670,6 +670,14 @@
     }
   }
 
+  /* Tablet links kept the desktop link, a 25px line that is smaller than a
+     fingertip. The 641–1024px range now gets the same 40px tap box and 12px
+     card foot as a phone, so a card link is as easy to tap on a tablet. */
+  @media (min-width:641px) and (max-width:1024px){
+    .bundle a.watch{min-height:40px;padding:6px 0 0}
+    .bundle{padding-bottom:12px}
+  }
+
   /* Phones: one compact card per row, small poster on the left, so the title name
      sits at the top of each card instead of 400px down behind a full-width poster. */
   @media (max-width:520px){
