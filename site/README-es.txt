@@ -536,3 +536,5 @@ Diciembre de 2026
 - Añadido Pornhub a las filas para adultos, como web y no como canal.
 - Añadidos XNXX y YouPorn a las filas para adultos, con sus notas de acceso en el Reino Unido.
 - Las filas para adultos indican ya que no están en Sky Glass ni Sky Stream.
+- La nota de control parental cubre ya los canales para adultos de Freeview y Freely.
+- Los avisos 18+ ya no dicen que Freeview y Freely usen un PIN propio.
