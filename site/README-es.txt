@@ -554,3 +554,4 @@ Diciembre de 2026
 - En la lista gratis cada fila mide lo de su ficha más alta, no el bloque.
 - En móviles estrechos las fichas gratis y sin registro se ajustan al texto.
 - En móviles las fichas de pago se ajustan más al enlace del precio.
+- En móviles las fichas gratis y sin registro también se ajustan al enlace.

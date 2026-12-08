@@ -541,3 +541,4 @@ December 2026
 - Free list rows now size to their own tallest card, not the whole block.
 - Narrow phones: free and no-sign-up cards now hug their text, no height floor.
 - Paid cards on phones close up around their price link, 10px shorter.
+- Free and no-sign-up cards on phones close up around their links too.

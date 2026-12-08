@@ -657,11 +657,15 @@
        instead of hanging as a small pill with dead space beside it */
     .dlrow .gchip{display:flex;width:100%;justify-content:center}
     a.watch{min-height:44px;align-items:center;font-size:13.5px;padding:10px 0 2px;white-space:nowrap}
-    /* On the paid cards the link's tap box and the card's own padding stacked up
-       to about 30px of air under "See current price", so the box is a little
-       shorter and the card's bottom edge comes in closer to the words. */
-    #bundles .bundle a.watch{min-height:40px;padding:6px 0 0}
-    #bundles .bundle{padding-bottom:12px}
+    /* On the free, no-sign-up and paid cards the link's tap box and the card's
+       own padding stacked up to about 30px of air under the words, so the box is
+       a little shorter and the card's bottom edge comes in closer to the text. */
+    #bundles .bundle a.watch,
+    #freebies .bundle a.watch,
+    #noLogin .bundle a.watch{min-height:40px;padding:6px 0 0}
+    #bundles .bundle,
+    #freebies .bundle,
+    #noLogin .bundle{padding-bottom:12px}
     .grow .gl a{
       flex:1 1 0;justify-content:center;align-items:center;
       display:inline-flex;min-height:44px;padding:8px 6px;font-size:12px;
