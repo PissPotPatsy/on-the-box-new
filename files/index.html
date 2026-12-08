@@ -458,9 +458,11 @@
   @media (min-width:641px){
     #noLogin{grid-auto-rows:1fr}
   }
-  /* The 176px floor on the narrowest phones only added blank space under the
-     text of a short card, so there the cards now hug whatever they hold. */
-  @media (max-width:380px){
+  /* A floor on a phone card only added blank space under the text of a short
+     card: the shortest one measures 147px against a 159px floor. So every phone
+     width now lets the cards hug what they hold; the grid still stretches each
+     card to the tallest in its row, so the links stay level. */
+  @media (max-width:640px){
     #freebies .bundle, #noLogin .bundle{min-height:0}
   }
   /* The no-login shelf sits above the free list and is meant to read as the
@@ -657,9 +659,9 @@
        instead of hanging as a small pill with dead space beside it */
     .dlrow .gchip{display:flex;width:100%;justify-content:center}
     a.watch{min-height:44px;align-items:center;font-size:13.5px;padding:10px 0 2px;white-space:nowrap}
-    /* On the free, no-sign-up and paid cards the link's tap box and the card's
-       own padding stacked up to about 30px of air under the words, so the box is
-       a little shorter and the card's bottom edge comes in closer to the text. */
+    /* The 44px tap box plus 18px of card padding left about 30px of air under
+       "Open" and "See current price". The box is now 40px and the padding 12px,
+       so every card ends about 20px below its link. */
     #bundles .bundle a.watch,
     #freebies .bundle a.watch,
     #noLogin .bundle a.watch{min-height:40px;padding:6px 0 0}

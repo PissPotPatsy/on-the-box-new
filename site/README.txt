@@ -542,3 +542,4 @@ December 2026
 - Narrow phones: free and no-sign-up cards now hug their text, no height floor.
 - Paid cards on phones close up around their price link, 10px shorter.
 - Free and no-sign-up cards on phones close up around their links too.
+- Phone cards hug their text above 380px too, not just the smallest screens.
