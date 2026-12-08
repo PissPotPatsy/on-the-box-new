@@ -450,11 +450,13 @@
      link still sits level with its neighbours. */
   #freebies .bundle, #noLogin .bundle{min-height:159px}
   #freebies .bundle p, #noLogin .bundle p{flex:1 1 auto}
-  /* Each free row used to size to its own tallest card (198, then 178, then
-     159), so the block stepped up and down. Equal rows give every card the same
-     height and put all the "Open" links on one line. */
+  /* The no-login shelf has ten cards of similar length, so it keeps one height
+     for every row and its "Open" links sit on one line. The free list does not:
+     a one-line card and a five-line card would be dragged to the same height,
+     leaving a third of the short card empty. There each row sizes to its own
+     tallest card instead, so links still line up along the row. */
   @media (min-width:641px){
-    #freebies, #noLogin{grid-auto-rows:1fr}
+    #noLogin{grid-auto-rows:1fr}
   }
   @media (max-width:380px){
     #freebies .bundle, #noLogin .bundle{min-height:176px}

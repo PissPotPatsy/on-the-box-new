@@ -551,3 +551,4 @@ Diciembre de 2026
 - Boared Games TV no tiene app para iPhone; en Internet Archive los derechos varían.
 - Aclarados los límites sin anuncios de ITVX y Channel 4, y textos de Samsung y YouTube.
 - Acortados los textos de CBS en Pluto TV y Xumo Play para igualar las filas.
+- En la lista gratis cada fila mide lo de su ficha más alta, no el bloque.
