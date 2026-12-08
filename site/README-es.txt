@@ -538,3 +538,4 @@ Diciembre de 2026
 - Las filas para adultos indican ya que no están en Sky Glass ni Sky Stream.
 - La nota de control parental cubre ya los canales para adultos de Freeview y Freely.
 - Los avisos 18+ ya no dicen que Freeview y Freely usen un PIN propio.
+- La fila de Babestation en Sky ya no habla de un PIN: Sky esconde los canales.

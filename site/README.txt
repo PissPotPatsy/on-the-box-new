@@ -525,3 +525,4 @@ December 2026
 - Adult rows now say they are not carried on Sky Glass or Sky Stream.
 - Parental-controls note now covers the adult channels on Freeview and Freely.
 - 18+ warnings no longer say Freeview and Freely use a PIN of their own.
+- The Babestation Sky row no longer claims a PIN: Sky hides adult channels.
