@@ -533,3 +533,4 @@ December 2026
 - Added Boared Games TV, a free retro channel tuner, to the no-login list.
 - Added BackWhen TV, another free retro channel player, to the no-login list.
 - Boared Games TV and BackWhen TV now show in the first four no-login cards.
+- Shortened the Boared Games and BackWhen blurbs to keep card rows compact.

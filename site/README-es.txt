@@ -546,3 +546,4 @@ Diciembre de 2026
 - Añadido Boared Games TV, un sintonizador gratis de canales retro, a la lista sin cuenta.
 - Añadido BackWhen TV, otro reproductor gratis de canales retro, a la lista sin cuenta.
 - Boared Games TV y BackWhen TV aparecen ya entre las cuatro primeras fichas sin cuenta.
+- Acortados los textos de Boared Games y BackWhen para que las filas no se estiren.
