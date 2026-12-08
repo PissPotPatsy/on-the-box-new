@@ -531,3 +531,4 @@ December 2026
 - Added Xumo Play to the free live services (UK: Sky Glass/Stream only).
 - XXX Girl Girl row now mentions the free 8-10:10pm window listings report.
 - Added Boared Games TV, a free retro channel tuner, to the no-login list.
+- Added BackWhen TV, another free retro channel player, to the no-login list.
