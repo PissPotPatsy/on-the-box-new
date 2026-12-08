@@ -547,3 +547,6 @@ Diciembre de 2026
 - Añadido BackWhen TV, otro reproductor gratis de canales retro, a la lista sin cuenta.
 - Boared Games TV y BackWhen TV aparecen ya entre las cuatro primeras fichas sin cuenta.
 - Acortados los textos de Boared Games y BackWhen para que las filas no se estiren.
+- Servicios gratis: 5SELECT ahora es 5DRAMA y Xumo Play también está en Sky Q.
+- Boared Games TV no tiene app para iPhone; en Internet Archive los derechos varían.
+- Aclarados los límites sin anuncios de ITVX y Channel 4, y textos de Samsung y YouTube.

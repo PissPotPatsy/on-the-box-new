@@ -534,3 +534,6 @@ December 2026
 - Added BackWhen TV, another free retro channel player, to the no-login list.
 - Boared Games TV and BackWhen TV now show in the first four no-login cards.
 - Shortened the Boared Games and BackWhen blurbs to keep card rows compact.
+- Free services: 5SELECT is now 5DRAMA, and Xumo Play is also on Sky Q.
+- Boared Games TV has no iPhone app; Internet Archive rights vary per upload.
+- Clarified ITVX/Channel 4 ad-free limits plus Samsung and YouTube wording.
