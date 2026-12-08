@@ -543,3 +543,4 @@ December 2026
 - Paid cards on phones close up around their price link, 10px shorter.
 - Free and no-sign-up cards on phones close up around their links too.
 - Phone cards hug their text above 380px too, not just the smallest screens.
+- Card styles now use one selector each; nothing looks different.

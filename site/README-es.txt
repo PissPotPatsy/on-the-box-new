@@ -556,3 +556,4 @@ Diciembre de 2026
 - En móviles las fichas de pago se ajustan más al enlace del precio.
 - En móviles las fichas gratis y sin registro también se ajustan al enlace.
 - En móviles las fichas se ajustan al texto también por encima de 380 px.
+- Los estilos de las fichas usan un solo selector; nada cambia de aspecto.
