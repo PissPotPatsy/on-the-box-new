@@ -545,3 +545,4 @@ Diciembre de 2026
 - La fila de XXX Girl Girl menciona ya la ventana gratis de 20:00 a 22:10 de los listados.
 - Añadido Boared Games TV, un sintonizador gratis de canales retro, a la lista sin cuenta.
 - Añadido BackWhen TV, otro reproductor gratis de canales retro, a la lista sin cuenta.
+- Boared Games TV y BackWhen TV aparecen ya entre las cuatro primeras fichas sin cuenta.

@@ -532,3 +532,4 @@ December 2026
 - XXX Girl Girl row now mentions the free 8-10:10pm window listings report.
 - Added Boared Games TV, a free retro channel tuner, to the no-login list.
 - Added BackWhen TV, another free retro channel player, to the no-login list.
+- Boared Games TV and BackWhen TV now show in the first four no-login cards.
