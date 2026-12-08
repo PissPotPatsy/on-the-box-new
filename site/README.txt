@@ -528,3 +528,4 @@ December 2026
 - The Babestation Sky row no longer claims a PIN: Sky hides adult channels.
 - Adult Channel now links to Aylo's pack; its old domain is for sale.
 - Sky 902 runs all hours; Freely's adult numbers need an aerial.
+- Added Xumo Play to the free live services (UK: Sky Glass/Stream only).
