@@ -550,3 +550,4 @@ Diciembre de 2026
 - Servicios gratis: 5SELECT ahora es 5DRAMA y Xumo Play también está en Sky Q.
 - Boared Games TV no tiene app para iPhone; en Internet Archive los derechos varían.
 - Aclarados los límites sin anuncios de ITVX y Channel 4, y textos de Samsung y YouTube.
+- Acortados los textos de CBS en Pluto TV y Xumo Play para igualar las filas.
