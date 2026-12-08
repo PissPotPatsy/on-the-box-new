@@ -526,3 +526,5 @@ December 2026
 - Parental-controls note now covers the adult channels on Freeview and Freely.
 - 18+ warnings no longer say Freeview and Freely use a PIN of their own.
 - The Babestation Sky row no longer claims a PIN: Sky hides adult channels.
+- Adult Channel now links to Aylo's pack; its old domain is for sale.
+- Sky 902 runs all hours; Freely's adult numbers need an aerial.
