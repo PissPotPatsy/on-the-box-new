@@ -552,3 +552,4 @@ Diciembre de 2026
 - Aclarados los límites sin anuncios de ITVX y Channel 4, y textos de Samsung y YouTube.
 - Acortados los textos de CBS en Pluto TV y Xumo Play para igualar las filas.
 - En la lista gratis cada fila mide lo de su ficha más alta, no el bloque.
+- En móviles estrechos las fichas gratis y sin registro se ajustan al texto.

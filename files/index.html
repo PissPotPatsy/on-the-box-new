@@ -458,8 +458,10 @@
   @media (min-width:641px){
     #noLogin{grid-auto-rows:1fr}
   }
+  /* The 176px floor on the narrowest phones only added blank space under the
+     text of a short card, so there the cards now hug whatever they hold. */
   @media (max-width:380px){
-    #freebies .bundle, #noLogin .bundle{min-height:176px}
+    #freebies .bundle, #noLogin .bundle{min-height:0}
   }
   /* The no-login shelf sits above the free list and is meant to read as the
      easiest way in, so its cards carry a green edge as well as the badge. */
