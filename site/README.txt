@@ -540,8 +540,6 @@ December 2026
 - Shortened the CBS on Pluto TV and Xumo Play blurbs to keep card rows even.
 - Free list rows now size to their own tallest card, not the whole block.
 - Narrow phones: free and no-sign-up cards now hug their text, no height floor.
-- Paid cards on phones close up around their price link, 10px shorter.
-- Free and no-sign-up cards on phones close up around their links too.
 - Phone cards hug their text above 380px too, not just the smallest screens.
 - Card styles now use one selector each; nothing looks different.
-- Tablet card links now have the same 40px tap box as on a phone.
+- Card links now have a 40px tap box on phones and tablets.
