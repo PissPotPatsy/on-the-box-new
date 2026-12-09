@@ -559,3 +559,5 @@ December 2026
   is a paid app, not a channel with a number.
 - The printed and phone guides now list Warhammer TV too, in both languages,
   and say they were checked on 9 December 2026.
+- The Warhammer TV button now opens warhammertv.com, the site itself, instead
+  of the Warhammer+ sales page.

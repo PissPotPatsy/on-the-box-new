@@ -578,3 +578,5 @@ Diciembre de 2026
   nota de que es una app de pago, no un canal con número.
 - Las guías para imprimir y para el móvil ya incluyen Warhammer TV en los
   dos idiomas, y dicen que se comprobaron el 9 de diciembre de 2026.
+- El botón de Warhammer TV abre ahora warhammertv.com, la web del servicio, en
+  vez de la página de venta de Warhammer+.
