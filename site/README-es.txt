@@ -566,3 +566,5 @@ Diciembre de 2026
 - La guía de pantalla ancha empieza ahora a 1300 px en vez de 1400 px.
 - Las fichas de la guía en español tienen ahora un ancho mínimo de 380 px.
 - Así el paso a tres fichas por fila empieza a 1230 px, no a 1300 px.
+- Desde 1780 px la página es más ancha y en español caben cuatro fichas de
+  guía, con los botones en una línea.

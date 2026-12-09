@@ -549,3 +549,4 @@ December 2026
 - The wide-screen guide layout now starts at 1300px instead of 1400px.
 - Spanish guide cards now keep a 380px minimum width on wide screens.
 - So the move to three across now starts at 1230px, not 1300px.
+- From 1780px the page is wider, so Spanish fits four wide guide cards.
