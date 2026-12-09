@@ -590,3 +590,5 @@ December 2026
 - In Spanish, 12 channel labels sat one row too high (Sky History said
   "MysteryX", Shudder said "Warhammer TV" and so on). Each one now sits on its
   own channel, and the guides follow.
+- The Channel 4, ITV, QVC and Paramount+ links did not change: they were
+  checked from servers in other countries, where all four load.

@@ -611,3 +611,5 @@ Diciembre de 2026
 - En español, 12 etiquetas de canal estaban una fila más arriba de lo debido
   (Sky History decía «MysteryX», Shudder decía «Warhammer TV», etc.). Ahora
   cada una está en su canal, y las guías también.
+- Los enlaces de Channel 4, ITV, QVC y Paramount+ no cambian: se comprobaron
+  desde servidores de otros países, donde los cuatro cargan.
