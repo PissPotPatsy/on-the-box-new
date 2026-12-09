@@ -662,3 +662,6 @@ Diciembre de 2026
 - En una tele o en cualquier pantalla de 1200px o más, el aviso «esta copia
   no se puede instalar» se oculta con el resto de la zona de instalación, así
   que la fila de películas se queda donde estaba.
+- Una línea corta bajo la zona de instalación explica ahora cómo verlo en la
+  tele: abrir la dirección en el navegador de la tele o enviar la página desde
+  Chrome en el móvil.

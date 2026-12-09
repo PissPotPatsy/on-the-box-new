@@ -638,3 +638,5 @@ December 2026
 - On a TV or any screen 1200px wide or more, the "this copy cannot be
   installed" note now hides with the rest of the install area, so the row of
   films stays where it was.
+- A short line under the install area now says how to watch on a TV: open the
+  address in the TV's browser, or cast the page from Chrome on a phone.
