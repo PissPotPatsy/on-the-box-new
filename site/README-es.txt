@@ -620,3 +620,5 @@ Diciembre de 2026
   confirmar desde fuera del Reino Unido.
 - NDTV y ZEE5 se comprobaron desde servidores de otros países, donde los dos
   cargan, así que ambos botones se quedan.
+- Todos los enlaces de apps, servicios y descargas fuera de la lista de TV en
+  directo se comprobaron; todos cargan.

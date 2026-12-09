@@ -598,3 +598,5 @@ December 2026
   automated browser I tried, so it could not be confirmed from outside the UK.
 - NDTV and ZEE5 were checked from servers in other countries, where both
   load, so both buttons stay.
+- All the app, service and download links outside the live TV list were
+  checked; all of them load.
