@@ -522,9 +522,16 @@
      the second one dropped onto its own line. Four cards give each one room
      for both buttons side by side. The Spanish labels are longer, so Spanish
      keeps to three cards, which leaves room for both buttons on one line. */
+  /* The Spanish labels are longer, so Spanish cards need about 380px before
+     both buttons fit on one line. From the width where three of those cards
+     first fit, Spanish sizes its cards by that minimum and lets the count
+     follow the screen, so the switch no longer waits for 1300px. */
   @media (min-width:1300px){
     #guide{grid-template-columns:repeat(4,1fr)}
-    html[lang="es"] #guide{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (min-width:1230px){
+    html[lang="es"] #guide{grid-template-columns:
+      repeat(auto-fit,minmax(380px,1fr))}
   }
 
   /* The guide links wrapped onto a second row that was taller than the first,

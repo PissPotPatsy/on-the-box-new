@@ -547,3 +547,5 @@ December 2026
 - Wide screens: the channel guide shows four cards across, not five.
 - In Spanish, wide screens show three guide cards across, so both buttons fit.
 - The wide-screen guide layout now starts at 1300px instead of 1400px.
+- Spanish guide cards now keep a 380px minimum width on wide screens.
+- So the move to three across now starts at 1230px, not 1300px.
