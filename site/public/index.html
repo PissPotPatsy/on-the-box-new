@@ -675,8 +675,10 @@
     .genres .gchip{flex:0 0 auto}
     /* the two switches are only a pair, so let them wrap rather than hide the tally */
     #freeRow{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-bottom:0}
-    /* the longest switch, in Spanish, needs a touch less room to sit on one line */
-    .gchip.both-toggle{font-size:12px}
+    /* the longest switch, in Spanish, is wider than a small phone screen, so it
+       takes a smaller size and may wrap its words instead of pushing the page
+       sideways */
+    .gchip.both-toggle{font-size:12px;max-width:100%;white-space:normal;text-align:left}
     .gchip{font-size:13px;padding:0 14px;min-height:44px;gap:7px}
     /* the Classics download is alone on its line, so let it fill the width
        instead of hanging as a small pill with dead space beside it */

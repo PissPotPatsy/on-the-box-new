@@ -572,3 +572,5 @@ Diciembre de 2026
   que ninguna queda sola en una fila.
 - La página ahora muestra la dirección web completa de cada descarga, así
   que cualquiera puede bajar el zip y las guías sin cuenta.
+- La página ahora tiene el ancho exacto de la pantalla del móvil, así que el
+  interruptor más largo ya no la desplaza de lado en español a 320 px.

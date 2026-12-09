@@ -553,3 +553,5 @@ December 2026
 - On very wide screens Spanish stops at four guide cards, so no card sits alone.
 - The page now lists the full web address of every download, so anyone can
   get the zip and the guides without an account.
+- The page now stays exactly as wide as a small phone screen, so the longest
+  switch no longer makes it slide sideways at 320 pixels in Spanish.
