@@ -635,3 +635,6 @@ December 2026
 - The install section of both READMEs now ends with a short checklist for
   trying the install on a real phone: button, install sheet, app drawer,
   Settings, offline copy, language and the download.
+- On a TV or any screen 1200px wide or more, the "this copy cannot be
+  installed" note now hides with the rest of the install area, so the row of
+  films stays where it was.

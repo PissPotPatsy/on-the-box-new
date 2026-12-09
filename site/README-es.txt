@@ -659,3 +659,6 @@ Diciembre de 2026
   corta para probar la instalación en un móvil real: botón, ventana de
   instalación, cajón de aplicaciones, Ajustes, copia sin conexión, idioma y
   la descarga.
+- En una tele o en cualquier pantalla de 1200px o más, el aviso «esta copia
+  no se puede instalar» se oculta con el resto de la zona de instalación, así
+  que la fila de películas se queda donde estaba.
