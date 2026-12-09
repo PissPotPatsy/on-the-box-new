@@ -642,3 +642,5 @@ December 2026
   address in the TV's browser, or cast the page from Chrome on a phone.
 - The watch-on-your-TV line now says the three dots (⋮) instead of a lone
   symbol, splits into three sentences, and is left-aligned on a phone.
+- The watch-on-your-TV line ends on a full line at 320px now: "must use the
+  same wifi" instead of "must be on the same wifi", so no word sits alone.

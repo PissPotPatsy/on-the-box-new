@@ -667,3 +667,5 @@ Diciembre de 2026
   Chrome en el móvil.
 - La línea de ver en la tele dice ahora «los tres puntos (⋮)» en vez de un
   símbolo suelto, va en tres frases y se alinea a la izquierda en el móvil.
+- La línea de ver en la tele ya no deja una palabra suelta al final en 320px:
+  ahora dice «Los dos deben usar la misma wifi.».
