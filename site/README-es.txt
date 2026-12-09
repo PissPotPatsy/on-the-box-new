@@ -563,3 +563,4 @@ Diciembre de 2026
   cinco.
 - En español y en pantallas anchas la guía de canales muestra tres fichas por
   fila, así caben los dos botones.
+- La guía de pantalla ancha empieza ahora a 1300 px en vez de 1400 px.
