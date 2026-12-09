@@ -568,3 +568,5 @@ Diciembre de 2026
 - Así el paso a tres fichas por fila empieza a 1230 px, no a 1300 px.
 - Desde 1780 px la página es más ancha y en español caben cuatro fichas de
   guía, con los botones en una línea.
+- En pantallas muy anchas la guía en español se queda en cuatro fichas, así
+  que ninguna queda sola en una fila.

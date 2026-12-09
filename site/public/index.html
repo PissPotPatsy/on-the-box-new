@@ -533,6 +533,11 @@
     html[lang="es"] #guide{grid-template-columns:
       repeat(auto-fit,minmax(380px,1fr))}
   }
+  /* There are six channel cards, so a fifth column leaves the last card alone
+     on a row of its own. Spanish stops at four, giving a four-and-two row. */
+  @media (min-width:2170px){
+    html[lang="es"] #guide{grid-template-columns:repeat(4,1fr)}
+  }
 
   /* The guide links wrapped onto a second row that was taller than the first,
      because only that row held the longest text. Equal rows keep the block even. */
