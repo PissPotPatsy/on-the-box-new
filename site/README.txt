@@ -644,3 +644,6 @@ December 2026
   symbol, splits into three sentences, and is left-aligned on a phone.
 - The watch-on-your-TV line ends on a full line at 320px now: "must use the
   same wifi" instead of "must be on the same wifi", so no word sits alone.
+- The watch-on-your-TV line balances its lines, so the last line never holds
+  one word like "wifi." alone at phone widths. It already filled the text
+  column, so nothing was made wider.
