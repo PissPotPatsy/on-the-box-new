@@ -8,7 +8,7 @@ import html
 import json
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "4 December 2026", "es": "4 de diciembre de 2026"}
+PRINTED = {"en": "9 December 2026", "es": "9 de diciembre de 2026"}
 
 TEXT = {
     "en": dict(
@@ -73,15 +73,18 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 """
 
 
-def render(lang, channels, music, ch_es, music_es):
+def render(lang, channels, music, ch_es, music_es, names_es=None):
     t = TEXT[lang]
     es = lang == "es"
+    names_es = names_es or {}
 
     def rows(items):
         out = []
         for i, item in enumerate(items):
             name, where = item[0], item[1]
             w = ch_es[i] if es else where
+            if es and names_es.get(str(i)):
+                name = names_es[str(i)]
             out.append(
                 '<li><span class="name">%s</span>'
                 '<span class="where">%s</span></li>'
@@ -119,5 +122,5 @@ def render(lang, channels, music, ch_es, music_es):
 data = json.load(open("/tmp/ch-guide.json"))
 for lang, path in (("en", "files/live-tv-guide.html"), ("es", "files/live-tv-guide-es.html")):
     open(path, "w", encoding="utf-8").write(
-        render(lang, data["ch"], data["music"], data["chEs"], data["musicEs"]))
+        render(lang, data["ch"], data["music"], data["chEs"], data["musicEs"], data.get("namesEs")))
     print(path, "written")

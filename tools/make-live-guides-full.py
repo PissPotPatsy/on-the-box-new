@@ -12,7 +12,7 @@ import os
 import pymupdf
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "4 December 2026", "es": "4 de diciembre de 2026"}
+PRINTED = {"en": "9 December 2026", "es": "9 de diciembre de 2026"}
 
 PAGE_W, PAGE_H = 595.28, 841.89          # A4 portrait
 MARGIN_L, MARGIN_R = 34.0, 34.0
@@ -40,7 +40,8 @@ def find_fonts():
                                   "mpl-data", "fonts", "ttf"))
     except Exception:
         pass
-    roots += ["/usr/share/fonts/truetype/dejavu", "/usr/share/fonts", "/usr/local/share/fonts"]
+    roots += ["/usr/share/fonts/truetype/dejavu", "/usr/share/fonts", "/usr/local/share/fonts",
+              "/tmp/sysroot/usr/share/fonts/truetype/dejavu"]
     for root in roots:
         body = os.path.join(root, "DejaVuSans.ttf")
         bold = os.path.join(root, "DejaVuSans-Bold.ttf")
@@ -78,7 +79,8 @@ def fit(text, size, avail, bold=False):
     return (cut.rstrip() + "…"), s
 
 
-def build(lang, channels, music, channels_es, music_es, out_pdf, out_png):
+def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_es=None):
+    names_es = names_es or {}
     en = lang == "en"
     title = "On the Box — Live TV" if en else "On the Box — TV en directo"
     subtitle = ("United Kingdom — every channel on the live TV list, checked "
@@ -180,7 +182,8 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png):
     new_page(first=True)
     heading(chan_head)
     for i, c in enumerate(channels):
-        row(c[0], c[1] if en else channels_es[i])
+        name = c[0] if en or not names_es.get(str(i)) else names_es[str(i)]
+        row(name, c[1] if en else channels_es[i])
 
     heading(music_head)
     for i, m in enumerate(music):
@@ -203,6 +206,6 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png):
 
 data = json.load(open("/tmp/ch-guide.json"))
 build("en", data["ch"], data["music"], data["chEs"], data["musicEs"],
-      "files/live-tv-guide.pdf", "files/live-tv-guide-preview.png")
+      "files/live-tv-guide.pdf", "files/live-tv-guide-preview.png", data.get("namesEs"))
 build("es", data["ch"], data["music"], data["chEs"], data["musicEs"],
-      "files/live-tv-guide-es.pdf", "files/live-tv-guide-es-preview.png")
+      "files/live-tv-guide-es.pdf", "files/live-tv-guide-es-preview.png", data.get("namesEs"))

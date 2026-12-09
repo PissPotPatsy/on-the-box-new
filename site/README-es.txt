@@ -576,3 +576,5 @@ Diciembre de 2026
   interruptor más largo ya no la desplaza de lado en español a 320 px.
 - Warhammer TV ya está en la lista de tele en directo, con su precio y la
   nota de que es una app de pago, no un canal con número.
+- Las guías para imprimir y para el móvil ya incluyen Warhammer TV en los
+  dos idiomas, y dicen que se comprobaron el 9 de diciembre de 2026.

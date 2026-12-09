@@ -557,3 +557,5 @@ December 2026
   switch no longer makes it slide sideways at 320 pixels in Spanish.
 - Warhammer TV is now in the live TV list, with its price and a note that it
   is a paid app, not a channel with a number.
+- The printed and phone guides now list Warhammer TV too, in both languages,
+  and say they were checked on 9 December 2026.
