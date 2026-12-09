@@ -545,3 +545,4 @@ December 2026
 - Card links now have a 40px tap box on phones and tablets.
 - Long card buttons now wrap onto a second line instead of widening the page.
 - Wide screens: the channel guide shows four cards across, not five.
+- In Spanish, wide screens show three guide cards across, so both buttons fit.

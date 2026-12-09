@@ -561,3 +561,5 @@ Diciembre de 2026
   ensanchar la página.
 - En pantallas anchas la guía de canales muestra cuatro fichas por fila, no
   cinco.
+- En español y en pantallas anchas la guía de canales muestra tres fichas por
+  fila, así caben los dos botones.

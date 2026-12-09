@@ -520,9 +520,11 @@
   .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px;margin-top:6px}
   /* On a wide set five channel cards left about 237px for the two buttons, so
      the second one dropped onto its own line. Four cards give each one room
-     for both buttons side by side. */
+     for both buttons side by side. The Spanish labels are longer, so Spanish
+     keeps to three cards, which leaves room for both buttons on one line. */
   @media (min-width:1400px){
     #guide{grid-template-columns:repeat(4,1fr)}
+    html[lang="es"] #guide{grid-template-columns:repeat(3,1fr)}
   }
 
   /* The guide links wrapped onto a second row that was taller than the first,
