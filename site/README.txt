@@ -640,3 +640,5 @@ December 2026
   films stays where it was.
 - A short line under the install area now says how to watch on a TV: open the
   address in the TV's browser, or cast the page from Chrome on a phone.
+- The watch-on-your-TV line now says the three dots (⋮) instead of a lone
+  symbol, splits into three sentences, and is left-aligned on a phone.

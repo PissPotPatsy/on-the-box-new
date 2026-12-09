@@ -665,3 +665,5 @@ Diciembre de 2026
 - Una línea corta bajo la zona de instalación explica ahora cómo verlo en la
   tele: abrir la dirección en el navegador de la tele o enviar la página desde
   Chrome en el móvil.
+- La línea de ver en la tele dice ahora «los tres puntos (⋮)» en vez de un
+  símbolo suelto, va en tres frases y se alinea a la izquierda en el móvil.
