@@ -44,10 +44,10 @@ HTTPS. You can also open on-the-box/index.html straight from the folder.
 
 Installing it as an app
 -----------------------
-Installing only works from the live web address, not from a saved file: a
-browser cannot install a page that lives on the phone, and it only offers
-installing over HTTPS. A saved on-the-box.html now says this on the page,
-instead of showing a button that cannot work there.
+Installing only works from the live web address, not from a saved file or a
+copy shared over plain http: a browser can only install a page it reaches
+over HTTPS. A copy opened either way now says this on the page, instead of
+showing a button that cannot work there.
 
 Open https://kitty-tickle-transport-78g9fv.freebuff.site and either press
 the "Install app" button on the page or follow the steps for your device.
@@ -607,3 +607,6 @@ December 2026
   that cannot work there: the page says to open the live address to install.
 - The install section of both READMEs now says at the top that a saved file
   cannot be installed and that the live web address is needed.
+- The install area now checks whether the address can install at all, so a
+  copy opened over plain http or as a content: link says where to install
+  instead of showing a button that cannot work.
