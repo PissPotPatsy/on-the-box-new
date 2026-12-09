@@ -544,3 +544,4 @@ December 2026
 - Card styles now use one selector each; nothing looks different.
 - Card links now have a 40px tap box on phones and tablets.
 - Long card buttons now wrap onto a second line instead of widening the page.
+- Wide screens: the channel guide shows four cards across, not five.

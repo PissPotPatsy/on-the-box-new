@@ -518,6 +518,12 @@
   }
 
   .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px;margin-top:6px}
+  /* On a wide set five channel cards left about 237px for the two buttons, so
+     the second one dropped onto its own line. Four cards give each one room
+     for both buttons side by side. */
+  @media (min-width:1400px){
+    #guide{grid-template-columns:repeat(4,1fr)}
+  }
 
   /* The guide links wrapped onto a second row that was taller than the first,
      because only that row held the longest text. Equal rows keep the block even. */

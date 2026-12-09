@@ -559,3 +559,5 @@ Diciembre de 2026
   en tablet.
 - Los botones largos de las fichas pasan a una segunda línea en vez de
   ensanchar la página.
+- En pantallas anchas la guía de canales muestra cuatro fichas por fila, no
+  cinco.
