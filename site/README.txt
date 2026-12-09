@@ -567,3 +567,17 @@ December 2026
   languages. It has no channel number because it is an app, not a channel.
 - Its button opens the Roku store page, and it has no Android button because
   there is no Android version. The printed and phone guides list it too.
+- Buttons on 39 small channels now open that channel's own app or site, not
+  another service's. Fixes include Islam Channel (was EWTN), SonLife (was GOD
+  TV), NHK, Euronews, France 24, NDTV, TRT World and Arirang (were Al Jazeera
+  or CNBC), Bloomberg (was CNBC), TJC, Gemporia, HobbyMaker, Must Have Ideas
+  and Ideal World (were QVC), Racing TV, MUTV and LFCTV (were Premier Sports),
+  Travelxp, GINX and Red Bull TV (were Blaze), and B4U, Zee on ZEE5 and Star
+  Plus, Star Gold, Star Bharat and Colors on JioHotstar (all were Blaze).
+- RTÉ One, RTÉ2 and RTÉjr open the RTÉ Player, TG4 opens tg4.ie and Cúla4
+  opens cula4.com. RTÉjr and Cúla4 are now two rows, one button each.
+- Sony TV, Sony Max, Sony SAB, Sony Max 2, Colors Rishtey, Colors Gujarati and
+  Colors Cineplex have no app of their own in the UK, so they say "Satellite
+  and cable only - no app" instead of opening another service.
+- The six printed and phone guides list 213 channels now, with RTÉjr and
+  Cúla4 on separate lines.

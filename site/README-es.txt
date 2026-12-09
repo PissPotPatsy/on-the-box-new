@@ -587,3 +587,18 @@ Diciembre de 2026
   un canal.
 - Su botón abre la página de la tienda de Roku, y no lleva botón de Android
   porque no hay versión para Android. Las guías también lo incluyen.
+- Los botones de 39 canales pequeños abren ya la app o la web del propio
+  canal, no la de otro servicio. Por ejemplo, Islam Channel (antes EWTN),
+  SonLife (antes GOD TV), NHK, Euronews, France 24, NDTV, TRT World y Arirang
+  (antes Al Jazeera o CNBC), Bloomberg (antes CNBC), TJC, Gemporia,
+  HobbyMaker, Must Have Ideas e Ideal World (antes QVC), Racing TV, MUTV y
+  LFCTV (antes Premier Sports), Travelxp, GINX y Red Bull TV (antes Blaze), y
+  B4U, Zee en ZEE5 y Star Plus, Star Gold, Star Bharat y Colors en JioHotstar
+  (antes todos en Blaze).
+- RTÉ One, RTÉ2 y RTÉjr abren el RTÉ Player, TG4 abre tg4.ie y Cúla4 abre
+  cula4.com. RTÉjr y Cúla4 son ahora dos filas, con un botón cada una.
+- Sony TV, Sony Max, Sony SAB, Sony Max 2, Colors Rishtey, Colors Gujarati y
+  Colors Cineplex no tienen app propia en el Reino Unido, así que dicen «Solo
+  en satélite y cable — sin app» en vez de abrir otro servicio.
+- Las seis guías, impresas y para el móvil, listan ya 213 canales, con RTÉjr y
+  Cúla4 en líneas separadas.
