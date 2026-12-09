@@ -585,3 +585,5 @@ December 2026
   help page.
 - U&Eden's button now opens UKTV's own channels page: U has no Eden page any
   more, so u.co.uk/channel/eden landed on the U home page.
+- The U&Eden row no longer says "U app": the channel has no page or shows
+  on U, so the row ends at its channel numbers.

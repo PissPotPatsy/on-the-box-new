@@ -606,3 +606,5 @@ Diciembre de 2026
   una página de ayuda.
 - El botón de U&Eden abre ahora la página de canales de UKTV: U ya no tiene
   página de Eden, así que u.co.uk/channel/eden llevaba a la portada de U.
+- La fila de U&Eden ya no dice «app U»: el canal no tiene página ni
+  programas en U, así que la fila acaba en sus números de canal.
