@@ -95,6 +95,29 @@ Windows (Chrome o Edge)
   «Aplicaciones», y luego «Instalar este sitio como aplicación». Se abre
   en su propia ventana y aparece en el menú Inicio.
 
+Comprobar la instalación en el móvil
+------------------------------------
+Hazlo en este orden, en Chrome en el móvil.
+
+  1. Escribe o pega la dirección en la barra de direcciones. No la abras
+     desde un enlace de otra app ni en una pestaña de incógnito.
+  2. Busca el botón dorado «Instalar app» bajo la introducción. Debe
+     aparecer solo.
+  3. Tócalo. Chrome debe ofrecer Instalar. Elige esa opción, no «Añadir a
+     pantalla de inicio». Si no sale ninguna ventana, apunta lo que dice
+     la página.
+  4. Cierra Chrome y abre On the Box desde el cajón de aplicaciones, no
+     desde un icono del escritorio. No debe verse la barra de direcciones.
+  5. Abre Ajustes y luego Aplicaciones. Debe aparecer On the Box, con el
+     botón Desinstalar. Si no aparece, Chrome creó un acceso directo.
+  6. Abre la app una vez con internet, activa el modo avión y ábrela otra
+     vez. La página y sus tarjetas deben seguir viéndose.
+  7. Toca Español, cierra la app y ábrela de nuevo. Debe seguir en
+     español.
+  8. Si también tienes la descarga: abre on-the-box.html desde Descargas.
+     El botón de instalar debe haber desaparecido, y una línea debe
+     remitirte a la dirección web. En español dice lo mismo.
+
 Acceso directo en la pantalla de inicio (cuando no se puede instalar)
 ---------------------------------------------------------------------
 Algunos móviles solo crean un acceso directo en lugar de una app: el icono
@@ -632,3 +655,7 @@ Diciembre de 2026
 - La zona de instalación comprueba ahora si la dirección permite instalar, así
   que una copia abierta por http sin cifrar o como enlace content: dice dónde
   instalar en vez de mostrar un botón que no puede funcionar.
+- La sección de instalación de los dos README ahora termina con una lista
+  corta para probar la instalación en un móvil real: botón, ventana de
+  instalación, cajón de aplicaciones, Ajustes, copia sin conexión, idioma y
+  la descarga.

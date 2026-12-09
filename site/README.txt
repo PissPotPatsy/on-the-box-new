@@ -88,6 +88,28 @@ Windows (Chrome or Edge)
   menu and choose "Install page as app" (Edge: "Apps", then "Install this site
   as an app"). It opens in its own window and gets a Start menu entry.
 
+Checking the install on your phone
+----------------------------------
+Do these in order, in Chrome on the phone.
+
+  1. Type or paste the address in the address bar. Do not open it from a
+     link inside another app, and do not use a private tab.
+  2. Look for the gold "Install app" button under the intro. It should be
+     there on its own.
+  3. Tap it. Chrome should offer Install. Choose that, not "Add to Home
+     screen". If no sheet appears, note the words the page shows.
+  4. Close Chrome and open On the Box from the app drawer, not from a
+     home-screen icon. No address bar should show.
+  5. Open Settings, then Apps. On the Box should be listed, with an
+     Uninstall button. If it is not listed, Chrome made a shortcut.
+  6. Open the app once with the internet on, then turn on airplane mode
+     and open it again. The page and its cards should still show.
+  7. Tap Español, close the app and open it again. It should still be in
+     Spanish.
+  8. If you also have the download: open on-the-box.html from Downloads.
+     The Install button should be gone, and one line should send you to
+     the live address instead. Spanish says the same.
+
 Home-screen shortcut (when installing isn't available)
 ------------------------------------------------------
 Some phones only make a shortcut rather than an installed app: the icon opens
@@ -610,3 +632,6 @@ December 2026
 - The install area now checks whether the address can install at all, so a
   copy opened over plain http or as a content: link says where to install
   instead of showing a button that cannot work.
+- The install section of both READMEs now ends with a short checklist for
+  trying the install on a real phone: button, install sheet, app drawer,
+  Settings, offline copy, language and the download.
