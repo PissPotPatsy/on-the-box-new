@@ -47,9 +47,12 @@ on-the-box/index.html directamente desde la carpeta.
 
 Instalarla como app
 -------------------
-Solo se puede instalar desde la dirección web, no desde estos archivos: los
-navegadores no la ofrecen si la página no se sirve por HTTPS. Abre
-https://kitty-tickle-transport-78g9fv.freebuff.site y pulsa el botón
+Solo se puede instalar desde la dirección web, no desde un archivo guardado:
+el navegador no puede instalar una página que está en el propio móvil, y solo
+ofrece la instalación por HTTPS. Un on-the-box.html guardado ya lo dice en la
+página, en vez de mostrar un botón que allí no puede funcionar.
+
+Abre https://kitty-tickle-transport-78g9fv.freebuff.site y pulsa el botón
 «Instalar app» de la página o sigue los pasos de tu dispositivo.
 
 Android (Chrome) — se instala como app
@@ -624,3 +627,5 @@ Diciembre de 2026
   directo se comprobaron; todos cargan.
 - Abrir el archivo HTML guardado en el móvil ya no muestra un botón «Instalar
   app» que allí no puede funcionar: la página dice que abras la dirección web.
+- La sección de instalación de los dos README dice ahora al principio que un
+  archivo guardado no se puede instalar y que hace falta la dirección web.
