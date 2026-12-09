@@ -596,3 +596,5 @@ December 2026
   answered 404 on every server that replied.
 - The EWTN button stays: ewtn.co.uk is behind a bot check that stopped every
   automated browser I tried, so it could not be confirmed from outside the UK.
+- NDTV and ZEE5 were checked from servers in other countries, where both
+  load, so both buttons stay.

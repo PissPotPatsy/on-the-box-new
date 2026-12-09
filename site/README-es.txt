@@ -618,3 +618,5 @@ Diciembre de 2026
 - El botón de EWTN se queda: ewtn.co.uk tiene una comprobación antirobot que
   frenó a todos los navegadores automáticos que probé, así que no se pudo
   confirmar desde fuera del Reino Unido.
+- NDTV y ZEE5 se comprobaron desde servidores de otros países, donde los dos
+  cargan, así que ambos botones se quedan.
