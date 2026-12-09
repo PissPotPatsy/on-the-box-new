@@ -587,3 +587,6 @@ December 2026
   more, so u.co.uk/channel/eden landed on the U home page.
 - The U&Eden row no longer says "U app": the channel has no page or shows
   on U, so the row ends at its channel numbers.
+- In Spanish, 12 channel labels sat one row too high (Sky History said
+  "MysteryX", Shudder said "Warhammer TV" and so on). Each one now sits on its
+  own channel, and the guides follow.

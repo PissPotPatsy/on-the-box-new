@@ -608,3 +608,6 @@ Diciembre de 2026
   página de Eden, así que u.co.uk/channel/eden llevaba a la portada de U.
 - La fila de U&Eden ya no dice «app U»: el canal no tiene página ni
   programas en U, así que la fila acaba en sus números de canal.
+- En español, 12 etiquetas de canal estaban una fila más arriba de lo debido
+  (Sky History decía «MysteryX», Shudder decía «Warhammer TV», etc.). Ahora
+  cada una está en su canal, y las guías también.
