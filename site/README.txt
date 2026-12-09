@@ -581,3 +581,7 @@ December 2026
   and cable only - no app" instead of opening another service.
 - The six printed and phone guides list 213 channels now, with RTÉjr and
   Cúla4 on separate lines.
+- Daystar's button now opens daystar.com/live, its live stream, instead of a
+  help page.
+- U&Eden's button now opens UKTV's own channels page: U has no Eden page any
+  more, so u.co.uk/channel/eden landed on the U home page.

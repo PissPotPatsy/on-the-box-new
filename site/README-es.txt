@@ -602,3 +602,7 @@ Diciembre de 2026
   en satélite y cable — sin app» en vez de abrir otro servicio.
 - Las seis guías, impresas y para el móvil, listan ya 213 canales, con RTÉjr y
   Cúla4 en líneas separadas.
+- El botón de Daystar abre ahora daystar.com/live, su emisión en directo, y no
+  una página de ayuda.
+- El botón de U&Eden abre ahora la página de canales de UKTV: U ya no tiene
+  página de Eden, así que u.co.uk/channel/eden llevaba a la portada de U.
