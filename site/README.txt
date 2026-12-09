@@ -555,3 +555,5 @@ December 2026
   get the zip and the guides without an account.
 - The page now stays exactly as wide as a small phone screen, so the longest
   switch no longer makes it slide sideways at 320 pixels in Spanish.
+- Warhammer TV is now in the live TV list, with its price and a note that it
+  is a paid app, not a channel with a number.
