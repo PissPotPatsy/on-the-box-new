@@ -582,3 +582,8 @@ Diciembre de 2026
   vez de la página de venta de Warhammer+.
 - Los botones de S4C, Talking Pictures TV y That's TV abren ya páginas que
   funcionan; las direcciones viejas daban 404, o estaban en venta o aparcadas.
+- Playlet, la app gratuita de YouTube para Roku, ya está en la lista de TV en
+  directo, en los dos idiomas. No tiene número de canal porque es una app, no
+  un canal.
+- Su botón abre la página de la tienda de Roku, y no lleva botón de Android
+  porque no hay versión para Android. Las guías también lo incluyen.

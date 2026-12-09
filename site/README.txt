@@ -563,3 +563,7 @@ December 2026
   of the Warhammer+ sales page.
 - The S4C, Talking Pictures TV and That's TV buttons now open pages that work;
   the old ones were a 404, a for-sale domain and a parked domain.
+- Playlet, the free YouTube app for Roku, is now on the live TV list, in both
+  languages. It has no channel number because it is an app, not a channel.
+- Its button opens the Roku store page, and it has no Android button because
+  there is no Android version. The printed and phone guides list it too.
