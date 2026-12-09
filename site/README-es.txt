@@ -580,3 +580,5 @@ Diciembre de 2026
   dos idiomas, y dicen que se comprobaron el 9 de diciembre de 2026.
 - El botón de Warhammer TV abre ahora warhammertv.com, la web del servicio, en
   vez de la página de venta de Warhammer+.
+- Los botones de S4C, Talking Pictures TV y That's TV abren ya páginas que
+  funcionan; las direcciones viejas daban 404, o estaban en venta o aparcadas.

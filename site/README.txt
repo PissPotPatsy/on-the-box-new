@@ -561,3 +561,5 @@ December 2026
   and say they were checked on 9 December 2026.
 - The Warhammer TV button now opens warhammertv.com, the site itself, instead
   of the Warhammer+ sales page.
+- The S4C, Talking Pictures TV and That's TV buttons now open pages that work;
+  the old ones were a 404, a for-sale domain and a parked domain.
