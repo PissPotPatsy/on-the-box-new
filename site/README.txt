@@ -600,3 +600,5 @@ December 2026
   load, so both buttons stay.
 - All the app, service and download links outside the live TV list were
   checked; all of them load.
+- Opening the saved HTML file on a phone no longer shows an Install app button
+  that cannot work there: the page says to open the live address to install.

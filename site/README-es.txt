@@ -622,3 +622,5 @@ Diciembre de 2026
   cargan, así que ambos botones se quedan.
 - Todos los enlaces de apps, servicios y descargas fuera de la lista de TV en
   directo se comprobaron; todos cargan.
+- Abrir el archivo HTML guardado en el móvil ya no muestra un botón «Instalar
+  app» que allí no puede funcionar: la página dice que abras la dirección web.
