@@ -551,3 +551,5 @@ December 2026
 - So the move to three across now starts at 1230px, not 1300px.
 - From 1780px the page is wider, so Spanish fits four wide guide cards.
 - On very wide screens Spanish stops at four guide cards, so no card sits alone.
+- The page now lists the full web address of every download, so anyone can
+  get the zip and the guides without an account.

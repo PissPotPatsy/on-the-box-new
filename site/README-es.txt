@@ -570,3 +570,5 @@ Diciembre de 2026
   guía, con los botones en una línea.
 - En pantallas muy anchas la guía en español se queda en cuatro fichas, así
   que ninguna queda sola en una fila.
+- La página ahora muestra la dirección web completa de cada descarga, así
+  que cualquiera puede bajar el zip y las guías sin cuenta.
