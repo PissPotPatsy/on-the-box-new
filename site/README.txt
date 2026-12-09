@@ -543,3 +543,4 @@ December 2026
 - Phone cards hug their text above 380px too, not just the smallest screens.
 - Card styles now use one selector each; nothing looks different.
 - Card links now have a 40px tap box on phones and tablets.
+- Long card buttons now wrap onto a second line instead of widening the page.

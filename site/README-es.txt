@@ -557,3 +557,5 @@ Diciembre de 2026
 - Los estilos de las fichas usan un solo selector; nada cambia de aspecto.
 - Los enlaces de las fichas tienen ahora un área táctil de 40 px, en móvil y
   en tablet.
+- Los botones largos de las fichas pasan a una segunda línea en vez de
+  ensanchar la página.
