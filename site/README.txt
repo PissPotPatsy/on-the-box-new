@@ -592,3 +592,5 @@ December 2026
   own channel, and the guides follow.
 - The Channel 4, ITV, QVC and Paramount+ links did not change: they were
   checked from servers in other countries, where all four load.
+- Bloomberg's button now opens bloomberg.com/live: the old /live/uk address
+  answered 404 on every server that replied.

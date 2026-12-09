@@ -613,3 +613,5 @@ Diciembre de 2026
   cada una está en su canal, y las guías también.
 - Los enlaces de Channel 4, ITV, QVC y Paramount+ no cambian: se comprobaron
   desde servidores de otros países, donde los cuatro cargan.
+- El botón de Bloomberg abre ahora bloomberg.com/live: la dirección anterior,
+  /live/uk, daba 404 en todos los servidores que respondieron.
