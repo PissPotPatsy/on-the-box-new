@@ -615,3 +615,6 @@ Diciembre de 2026
   desde servidores de otros países, donde los cuatro cargan.
 - El botón de Bloomberg abre ahora bloomberg.com/live: la dirección anterior,
   /live/uk, daba 404 en todos los servidores que respondieron.
+- El botón de EWTN se queda: ewtn.co.uk tiene una comprobación antirobot que
+  frenó a todos los navegadores automáticos que probé, así que no se pudo
+  confirmar desde fuera del Reino Unido.

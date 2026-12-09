@@ -594,3 +594,5 @@ December 2026
   checked from servers in other countries, where all four load.
 - Bloomberg's button now opens bloomberg.com/live: the old /live/uk address
   answered 404 on every server that replied.
+- The EWTN button stays: ewtn.co.uk is behind a bot check that stopped every
+  automated browser I tried, so it could not be confirmed from outside the UK.
