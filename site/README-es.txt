@@ -702,3 +702,6 @@ Diciembre de 2026
 - Se acabaron las fichas repetidas: la estantería 18+ repetía cada película y
   serie 18 que ya está en las listas, así que desaparece. El botón «18+» ahora
   filtra solo títulos 18. La TV en directo muestra cada canal una vez.
+- Nuevo botón de género «Zombis» junto a Terror, con las cuatro películas
+  de zombis: Train to Busan, Guerra mundial Z, Zombieland y 28 semanas
+  después.

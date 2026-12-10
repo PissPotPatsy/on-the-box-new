@@ -676,3 +676,5 @@ December 2026
 - No more duplicate cards: the 18+ shelf repeated the 18-rated films and
   series that are now already in the lists, so it is gone. The "18+" chip
   is now a filter for 18-rated titles. Live TV lists each channel once.
+- New "Zombie" genre button next to Horror ("Zombis" in Spanish), holding the
+  four zombie films: Train to Busan, World War Z, Zombieland and 28 Weeks Later.

@@ -1413,10 +1413,10 @@ const TITLES = [
   {t:"The Dinner Game", y:1998, k:"movie", g:"Comedy", s:[], rent:1, d:{en:"A man invites a fool to dinner and ends up the joke.", es:"Un hombre invita a cenar a un necio y acaba siendo el chiste."}},
 
   // ---------- horror ----------
-  {t:"Train to Busan", y:2016, k:"movie", g:"Horror", s:[], rent:1, d:{en:"A father and daughter fight to stay alive on a train full of the infected.", es:"Un padre y su hija luchan por sobrevivir en un tren lleno de infectados."}},
-  {t:"World War Z", y:2013, k:"movie", g:"Horror", s:["Prime Video","Paramount+"], d:{en:"A UN investigator races the world to find the source of a zombie outbreak.", es:"Un investigador de la ONU recorre el mundo buscando el origen de un brote zombi."}},
-  {t:"Zombieland", y:2009, k:"movie", g:"Horror", s:["Netflix","NOW (Sky Cinema)"], d:{en:"A nervous student and a gun nut cross a zombie-filled America by the rules.", es:"Un estudiante nervioso y un pistolero cruzan una América llena de zombis."}},
-  {t:"28 Weeks Later", y:2007, k:"movie", g:"Horror", r:18, s:["Disney+"], rent:1, d:{en:"Britain is rebuilt after the outbreak, then the infection comes back.", es:"El Reino Unido se reconstruye tras el brote, y la infección vuelve."}},
+  {t:"Train to Busan", y:2016, k:"movie", g:"Zombie", s:[], rent:1, d:{en:"A father and daughter fight to stay alive on a train full of the infected.", es:"Un padre y su hija luchan por sobrevivir en un tren lleno de infectados."}},
+  {t:"World War Z", y:2013, k:"movie", g:"Zombie", s:["Prime Video","Paramount+"], d:{en:"A UN investigator races the world to find the source of a zombie outbreak.", es:"Un investigador de la ONU recorre el mundo buscando el origen de un brote zombi."}},
+  {t:"Zombieland", y:2009, k:"movie", g:"Zombie", s:["Netflix","NOW (Sky Cinema)"], d:{en:"A nervous student and a gun nut cross a zombie-filled America by the rules.", es:"Un estudiante nervioso y un pistolero cruzan una América llena de zombis."}},
+  {t:"28 Weeks Later", y:2007, k:"movie", g:"Zombie", r:18, s:["Disney+"], rent:1, d:{en:"Britain is rebuilt after the outbreak, then the infection comes back.", es:"El Reino Unido se reconstruye tras el brote, y la infección vuelve."}},
   // monster films
   {t:"Godzilla Minus One", y:2023, k:"movie", g:"Sci-Fi", s:["Netflix"], d:{en:"A failed pilot takes on a giant sea beast that is flattening Japan.", es:"Un piloto fracasado se enfrenta a una bestia marina que arrasa Japón."}},
   {t:"Jaws", y:1975, k:"movie", g:"Horror", s:["Prime Video","NOW (Sky Cinema)"], d:{en:"A beach town keeps its waters open while a shark hunts the swimmers.", es:"Un pueblo de playa mantiene abierta el agua mientras un tiburón caza."}},
@@ -2648,7 +2648,7 @@ const NUM = {
 const GENRE_ES = {'Kids':'Infantil','Horror':'Terror','Comedy':'Comedia','Drama':'Drama','Anime':'Anime',
   'Crime':'Crimen','Sci-Fi':'Ciencia ficción','Romance':'Romance','Reality':'Reality','Action':'Acción',
   'Thriller':'Suspense','Factual':'Documental','Animation':'Animación','Musical':'Musical','Mystery':'Misterio',
-  'Steamy':'Picante'};
+  'Steamy':'Picante','Zombie':'Zombis'};
 
 let lang = 'en';
 try { const saved = localStorage.getItem('otb-lang'); if (saved === 'en' || saved === 'es') lang = saved; } catch (e) {}
@@ -3038,6 +3038,13 @@ function genreCounts(){
   const counts = new Map();
   pool.forEach(it => counts.set(it.g, (counts.get(it.g) || 0) + 1));
   const rows = [...counts.entries()].sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  // keep Zombie right after Horror, whatever the tallies say
+  const zi = rows.findIndex(r => r[0] === 'Zombie');
+  if (zi > -1){
+    const [z] = rows.splice(zi, 1);
+    const hi = rows.findIndex(r => r[0] === 'Horror');
+    rows.splice(hi > -1 ? hi + 1 : rows.length, 0, z);
+  }
   // one extra chip for anything from before 1990, so the old stuff is one tap away
   const classics = pool.filter(it => it.y < 1990).length;
   return classics ? [['classics', classics], ...rows] : rows;
