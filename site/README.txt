@@ -700,3 +700,6 @@ December 2026
 - The live TV guides now carry the Vizio note too: the set has no browser,
   so the guide is opened in Chrome and cast to the TV. That covers both
   print PDFs, both phone PDFs and both web pages.
+- The channel CSV now has a Sky column and a Sky Glass/Stream column, so
+  the box numbers and the Glass and Stream numbers stay apart, and every
+  regional number keeps its area, e.g. "131, 132 (Scotland)".

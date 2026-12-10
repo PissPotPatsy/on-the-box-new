@@ -3262,18 +3262,54 @@ document.querySelectorAll('[data-csv]').forEach(btn => {
     const isChan = btn.dataset.csv === 'channels';
     const head = isChan
       ? (lang === 'es'
-        ? ['Canal', 'Dónde verlo', 'Números (Sky, Freeview)']
-        : ['Channel', 'Where to watch', 'Numbers (Sky, Freeview)'])
+        ? ['Canal', 'Dónde verlo', 'Sky', 'Sky Glass/Stream', 'Freeview']
+        : ['Channel', 'Where to watch', 'Sky', 'Sky Glass/Stream', 'Freeview'])
       : (lang === 'es' ? ['Canal', 'Dónde verlo'] : ['Channel', 'Where to watch']);
-    // the Sky and Freeview numbers sit inside the "where to watch" text
+    // the numbers sit inside the "where to watch" text, next to their platform.
+    // Sky boxes get their own column, Sky Glass and Stream another, so a set
+    // of numbers is never mixed up with the other, and a region stays with its
+    // own number: "Sky 130 (131 in Scotland)" keeps both.
+    const WHERE = 'scotland|escocia|england|inglaterra|wales|gales|ni|northern ireland|irlanda del norte|ireland|irlanda|uk|reino unido';
+    const REGION = new RegExp('^(?:in|en)?\\s*(?:' + WHERE + ')(?:(?:\\s*[,&]\\s*|\\s+y\\s+)(?:' + WHERE + '))*$', 'i');
+    const AND = lang === 'es' ? ' y ' : ' & ';
+    // one number, plus the region that follows it in brackets
+    const pairs = t => {
+      const out = [];
+      const re = /(\d+(?:\s*[-\u2013]\s*\d+)?)(?:\s*\(([^)]*)\))?/g;
+      let m;
+      while ((m = re.exec(t))) {
+        const num = m[1].replace(/\s*([-\u2013])\s*/, '$1');
+        const inside = (m[2] || '').replace(/\s+/g, ' ').trim();
+        const two = inside.match(/^(\d+)\s+(?:in|en)\s+(.+)$/i);
+        if (two) { out.push([num, '']); out.push([two[1], two[2].trim()]); continue; }
+        out.push([num, REGION.test(inside) ? inside.replace(/^(?:in|en)\s+/i, '') : '']);
+      }
+      return out;
+    };
+    // "117 (Scotland) & 169 (England, Wales, NI)" keeps its own regions
+    const show = list => {
+      const bits = [];
+      list.forEach(([n, r]) => {
+        const last = bits[bits.length - 1];
+        if (last && last.region.toLowerCase() === r.toLowerCase()) last.nums.push(n);
+        else bits.push({ nums: [n], region: r });
+      });
+      return bits.map(b => b.nums.join(AND) + (b.region ? ' (' + b.region + ')' : '')).join(', ');
+    };
     const nums = w => {
-      const uniq = a => [...new Set(a)];
-      const sky = uniq([...w.matchAll(/Sky(?: Q| Glass\/Stream| Glass| Stream)?\s+(\d+)/g)].map(m => m[1]));
-      const fv = uniq([...w.matchAll(/Freeview\s+(\d+)/g)].map(m => m[1]));
-      const parts = [];
-      if (sky.length) parts.push('Sky ' + sky.join('/'));
-      if (fv.length) parts.push('Freeview ' + fv.join('/'));
-      return parts.join(' · ') || '—';
+      const out = { sky: [], glass: [], freeview: [] };
+      const labels = [...w.matchAll(/Sky Glass\/Stream|Sky Glass|Sky Stream|Sky|Freeview/gi)];
+      labels.forEach((m, i) => {
+        const like = m[0].toLowerCase();
+        const key = like === 'sky' ? 'sky' : like === 'freeview' ? 'freeview' : 'glass';
+        const rest = w.slice(m.index + m[0].length,
+          i + 1 < labels.length ? labels[i + 1].index : w.length).split('\u00b7')[0];
+        // only the run of numbers at the front belongs to this platform, so
+        // "free on Sky Q" or "(24 hours)" adds nothing
+        const run = rest.match(/^\s*(?:\d+(?:\s*[-\u2013]\s*\d+)?(?:\s*\([^)]*\))?\s*(?:[&,/]|y)?\s*)+/);
+        if (run) out[key].push(...pairs(run[0]));
+      });
+      return out;
     };
     // a long cell gets cut at a break, so the file reads well in a spreadsheet
     const short = w => {
@@ -3287,9 +3323,11 @@ document.querySelectorAll('[data-csv]').forEach(btn => {
     const lines = [head.map(cell).join(',')];
     document.getElementById(btn.dataset.csv).querySelectorAll('.chan').forEach(row => {
       const name = row.querySelector('.name').textContent.trim();
-      const where = row.querySelector('.where').textContent.trim();
+      const where = row.querySelector('.where').textContent.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
       if (isChan && CSV_SKIP.test(name)) return;
-      const cells = isChan ? [name, short(where), nums(where)] : [name, where];
+      const cells = isChan
+        ? (n => [name, short(where), show(n.sky) || '—', show(n.glass) || '—', show(n.freeview) || '—'])(nums(where))
+        : [name, where];
       lines.push(cells.map(cell).join(','));
     });
     const blob = new Blob(['\ufeff' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });

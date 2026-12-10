@@ -727,3 +727,6 @@ Diciembre de 2026
 - Las guías de TV en directo llevan también la nota de Vizio: la tele no
   tiene navegador, así que la guía se abre en Chrome y se envía a la tele.
   Eso cubre los dos PDF de imprimir, los dos del móvil y las dos webs.
+- El CSV de canales tiene ahora una columna Sky y otra Sky Glass/Stream,
+  así que los números del deco y los de Glass y Stream no se mezclan, y
+  cada número regional conserva su zona, p. ej. «131, 132 (Escocia)».
