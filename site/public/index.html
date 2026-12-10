@@ -3251,15 +3251,43 @@ document.getElementById('dlClassics').addEventListener('click', () => {
 // the channel lists leave as a spreadsheet too, and it is the list on screen:
 // names and numbers come from the rendered rows, so Spanish exports Spanish
 const DL_FILE = { channels: ['canales', 'channels'], music: ['musica', 'music'] };
+// adult websites are not channels, so their rows stay out of the spreadsheet
+const CSV_SKIP = /^(xvideos|pornhub|xnxx|youporn)$/i;
 document.querySelectorAll('[data-csv]').forEach(btn => {
   btn.addEventListener('click', () => {
     const cell = v => '"' + String(v).replace(/"/g, '""') + '"';
-    const head = lang === 'es' ? ['Canal', 'Dónde verlo'] : ['Channel', 'Where to watch'];
+    const isChan = btn.dataset.csv === 'channels';
+    const head = isChan
+      ? (lang === 'es'
+        ? ['Canal', 'Dónde verlo', 'Números (Sky, Freeview)']
+        : ['Channel', 'Where to watch', 'Numbers (Sky, Freeview)'])
+      : (lang === 'es' ? ['Canal', 'Dónde verlo'] : ['Channel', 'Where to watch']);
+    // the Sky and Freeview numbers sit inside the "where to watch" text
+    const nums = w => {
+      const uniq = a => [...new Set(a)];
+      const sky = uniq([...w.matchAll(/Sky(?: Q| Glass\/Stream| Glass| Stream)?\s+(\d+)/g)].map(m => m[1]));
+      const fv = uniq([...w.matchAll(/Freeview\s+(\d+)/g)].map(m => m[1]));
+      const parts = [];
+      if (sky.length) parts.push('Sky ' + sky.join('/'));
+      if (fv.length) parts.push('Freeview ' + fv.join('/'));
+      return parts.join(' · ') || '—';
+    };
+    // a long cell gets cut at a break, so the file reads well in a spreadsheet
+    const short = w => {
+      const s = w.replace(/\s+/g, ' ').trim();
+      if (s.length <= 110) return s;
+      const cut = s.slice(0, 110);
+      const at = Math.max(cut.lastIndexOf(' · '), cut.lastIndexOf(', '),
+        cut.lastIndexOf('; '), cut.lastIndexOf(' — '));
+      return (at > 60 ? cut.slice(0, at) : cut.replace(/\s+\S*$/, '')) + '…';
+    };
     const lines = [head.map(cell).join(',')];
     document.getElementById(btn.dataset.csv).querySelectorAll('.chan').forEach(row => {
       const name = row.querySelector('.name').textContent.trim();
       const where = row.querySelector('.where').textContent.trim();
-      lines.push([name, where].map(cell).join(','));
+      if (isChan && CSV_SKIP.test(name)) return;
+      const cells = isChan ? [name, short(where), nums(where)] : [name, where];
+      lines.push(cells.map(cell).join(','));
     });
     const blob = new Blob(['\ufeff' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');

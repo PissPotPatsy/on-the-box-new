@@ -691,3 +691,6 @@ December 2026
 - Six more films free on ITVX right now: Deadpool, Little Miss Sunshine,
   Educating Rita, Apollo 13, Enemy at the Gates and The Eagle Has Landed,
   taken from the ITVX film pages on 10 December 2026.
+- The channel CSV leaves out the adult website rows (four of them), cuts
+  the longest cells short, and has a third column with the Sky and
+  Freeview numbers.
