@@ -688,3 +688,6 @@ December 2026
   round in the first publish: English now shows English.
 - The channel list has its download button at the top of the section as well
   as at the end, so the CSV for all the TV channels is one tap away.
+- Six more films free on ITVX right now: Deadpool, Little Miss Sunshine,
+  Educating Rita, Apollo 13, Enemy at the Gates and The Eagle Has Landed,
+  taken from the ITVX film pages on 10 December 2026.

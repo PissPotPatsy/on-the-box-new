@@ -715,3 +715,6 @@ Diciembre de 2026
   primera publicación: el inglés muestra ya el texto en inglés.
 - La lista de canales tiene ya el botón de descarga al principio de la sección
   además de al final, para bajar el CSV de todos los canales de una vez.
+- Seis películas más gratis en ITVX ahora mismo: Deadpool, Pequeña Miss
+  Sunshine, Educando a Rita, Apolo 13, Enemigo a las puertas y El águila ha
+  aterrizado, según las páginas de ITVX del 10/12/2026.
