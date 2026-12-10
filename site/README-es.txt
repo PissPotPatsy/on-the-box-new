@@ -713,3 +713,5 @@ Diciembre de 2026
   o bloquearlos en Freeview, Freely y una tele inteligente.
 - Corregidas las notas de canales para adultos, que salieron cambiadas en la
   primera publicación: el inglés muestra ya el texto en inglés.
+- La lista de canales tiene ya el botón de descarga al principio de la sección
+  además de al final, para bajar el CSV de todos los canales de una vez.

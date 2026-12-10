@@ -686,3 +686,5 @@ December 2026
   them on Freeview, Freely and a smart TV.
 - Fixed the English and Spanish adult-channel notes, which were the wrong way
   round in the first publish: English now shows English.
+- The channel list has its download button at the top of the section as well
+  as at the end, so the CSV for all the TV channels is one tap away.
