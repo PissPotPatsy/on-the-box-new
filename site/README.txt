@@ -668,3 +668,6 @@ December 2026
 - Added four zombie films: "Train to Busan" (2016), "World War Z" (2013),
   "Zombieland" (2009) and "28 Weeks Later" (2007). UK availability checked
   on JustWatch UK, 9-10 December 2026.
+- Added four monster films: "Godzilla Minus One" (2023), "Jaws" (1975),
+  "Cloverfield" (2008) and "Pacific Rim" (2013). UK availability checked on
+  JustWatch UK, 10 December 2026.
