@@ -676,3 +676,6 @@ Diciembre de 2026
   un servicio de cable y streaming de Charter Communications de Estados
   Unidos. La tarjeta dice claramente que solo se vende allí y que no se puede
   ver desde el Reino Unido, y nombra Virgin TV y Sky como lo más parecido.
+- La tarjeta de Spectrum TV se ve ya en el móvil sin tocar «Más
+  suscripciones»: va con las primeras tarjetas de la lista de pago, y las
+  demás tarjetas extra siguen detrás del botón.

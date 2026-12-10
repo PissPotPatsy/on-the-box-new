@@ -651,3 +651,6 @@ December 2026
   streaming service from Charter Communications. The card says plainly that
   it is sold only in the United States and cannot be watched from the UK, and
   names Virgin TV and Sky as the nearest British equivalents.
+- The Spectrum TV card now shows on a phone without tapping "More
+  subscriptions": it sits with the first cards in the pay-TV list, while the
+  other extra cards stay behind the button.
