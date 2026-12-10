@@ -697,3 +697,6 @@ December 2026
 - The "On your TV" steps now cover Vizio: SmartCast and VIZIO OS have no
   browser and none in the app store, so the page is cast from Chrome on a
   computer, or from the Google Home app on an Android phone.
+- The live TV guides now carry the Vizio note too: the set has no browser,
+  so the guide is opened in Chrome and cast to the TV. That covers both
+  print PDFs, both phone PDFs and both web pages.

@@ -91,6 +91,9 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
     music_head = "Music channels" if en else "Canales de música"
     lead = (f"Where to watch films and telly: {SITE}" if en
             else f"Dónde ver cine y series: {SITE}")
+    vizio = ("Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV."
+             if en else
+             "Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele.")
     page_word = "page" if en else "página"
 
     doc = pymupdf.open()
@@ -110,6 +113,11 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
             page.insert_text((MARGIN_L, 76), lead, fontname="otb", fontsize=7.8, color=GREY)
             page.draw_line(pymupdf.Point(MARGIN_L, 86), pymupdf.Point(PAGE_W - MARGIN_R, 86),
                            color=RED, width=1.2)
+            note = vizio
+            note_size = 7.8
+            while note_size > 6.4 and width(note, note_size) > PAGE_W - MARGIN_L - MARGIN_R:
+                note_size -= 0.1
+            page.insert_text((MARGIN_L, 99), note, fontname="otb", fontsize=note_size, color=INK)
             state["y"] = 106
         else:
             state["y"] = TOP + 8

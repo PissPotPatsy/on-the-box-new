@@ -14,7 +14,8 @@ TEXT = {
     "en": dict(
         lang="en", title="On the Box — Live TV",
         subtitle=f"United Kingdom — every channel on the live TV list, checked {PRINTED['en']}",
-        lead=f"Where to watch films and telly: {SITE}",
+        lead=(f"Where to watch films and telly: {SITE}<br>Vizio: the set has no browser, "
+              "so open this guide in Chrome and cast it to the TV."),
         channels="Channels and where to find them", music="Music channels",
         note="Channel numbers change; check the site for the current list.",
     ),
@@ -22,7 +23,8 @@ TEXT = {
         lang="es", title="On the Box — TV en directo",
         subtitle=("Reino Unido — todos los canales de la lista de TV en directo, "
                   f"comprobados el {PRINTED['es']}"),
-        lead=f"Dónde ver cine y series: {SITE}",
+        lead=(f"Dónde ver cine y series: {SITE}<br>Vizio: la tele no tiene navegador, "
+              "así que abre esta guía en Chrome y envíala a la tele."),
         channels="Canales y dónde encontrarlos", music="Canales de música",
         note="Los números de canal cambian; consulta la web para la lista actual.",
     ),

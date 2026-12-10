@@ -724,3 +724,6 @@ Diciembre de 2026
 - Los pasos de «En la tele» cubren ya Vizio: SmartCast y VIZIO OS no tienen
   navegador ni lo ofrecen en su tienda, así que la página se envía desde
   Chrome en un ordenador o con Google Home en un móvil Android.
+- Las guías de TV en directo llevan también la nota de Vizio: la tele no
+  tiene navegador, así que la guía se abre en Chrome y se envía a la tele.
+  Eso cubre los dos PDF de imprimir, los dos del móvil y las dos webs.

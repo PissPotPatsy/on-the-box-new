@@ -28,8 +28,10 @@ SUBS = {
            f"comprobados el {PRINTED['es']}"),
 }
 LEADS = {
-    "en": f"Where to watch films and telly: {SITE} · one column, for reading on a phone",
-    "es": f"Dónde ver cine y series: {SITE} · una columna, para leer en el móvil",
+    "en": (f"Where to watch films and telly: {SITE} · one column, for reading on a phone<br/>"
+           "Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV."),
+    "es": (f"Dónde ver cine y series: {SITE} · una columna, para leer en el móvil<br/>"
+           "Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele."),
 }
 NOTES = {
     "en": "Channel numbers change; check the site for the current list.",
