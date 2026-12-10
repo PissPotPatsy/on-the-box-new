@@ -691,3 +691,6 @@ Diciembre de 2026
   texto.
 - Las películas para mayores de 18 años salen ya en la lista normal de
   Películas además de en la estantería 18+. Las series 18 siguen solo allí.
+- Añadidas cuatro películas de zombis: «Train to Busan» (2016), «Guerra
+  mundial Z» (2013), «Zombieland» (2009) y «28 semanas después» (2007).
+  Disponibilidad en el Reino Unido, JustWatch UK, 9-10/12/2026.

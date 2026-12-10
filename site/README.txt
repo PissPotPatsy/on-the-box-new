@@ -665,3 +665,6 @@ December 2026
 - Shortened those three descriptions so a narrow phone shows the whole text.
 - The 18-rated films now show in the normal Films list as well as in the
   18+ shelf. The 18-rated series stay in the shelf only.
+- Added four zombie films: "Train to Busan" (2016), "World War Z" (2013),
+  "Zombieland" (2009) and "28 Weeks Later" (2007). UK availability checked
+  on JustWatch UK, 9-10 December 2026.
