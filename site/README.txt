@@ -681,3 +681,8 @@ December 2026
 - Seven more films that the TV apps have free right now: Hell or High Water,
   Gosford Park, Sound of Metal and The Lady in the Van on BBC iPlayer; The
   Holdovers, Men in Black and Pearl on Channel 4. Checked 10 December 2026.
+- The parental controls note now covers adult channels: where they sit on Sky
+  and Virgin, why Sky Glass and Sky Stream have none, and how to hide or lock
+  them on Freeview, Freely and a smart TV.
+- Fixed the English and Spanish adult-channel notes, which were the wrong way
+  round in the first publish: English now shows English.
