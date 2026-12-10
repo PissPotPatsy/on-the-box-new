@@ -685,3 +685,5 @@ Diciembre de 2026
 - Añadidas las otras dos películas de Cincuenta sombras: «Cincuenta sombras
   más oscuras» (2017) y «Cincuenta sombras liberadas» (2018), para tener la
   trilogía junta. En el Reino Unido solo se alquilan (JustWatch UK, 9/12/2026).
+- Las tres tarjetas de Cincuenta sombras dicen ya qué película va primero,
+  segunda y última, para que se vea la trilogía y su orden.
