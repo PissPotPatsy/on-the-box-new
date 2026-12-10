@@ -654,3 +654,6 @@ December 2026
 - The Spectrum TV card now shows on a phone without tapping "More
   subscriptions": it sits with the first cards in the pay-TV list, while the
   other extra cards stay behind the button.
+- Added "Fifty Shades of Grey" (2015) to the films with the lights down.
+  It is rent only in the UK: Amazon Prime Video, Apple TV Store, Sky Store
+  and Rakuten TV (JustWatch UK, checked 9 December 2026).

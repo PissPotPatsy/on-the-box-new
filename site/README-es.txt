@@ -679,3 +679,6 @@ Diciembre de 2026
 - La tarjeta de Spectrum TV se ve ya en el móvil sin tocar «Más
   suscripciones»: va con las primeras tarjetas de la lista de pago, y las
   demás tarjetas extra siguen detrás del botón.
+- Añadida «Cincuenta sombras de Grey» (2015) a las películas con las luces
+  bajas. En el Reino Unido solo se alquila: Amazon Prime Video, Apple TV
+  Store, Sky Store y Rakuten TV (JustWatch UK, consultado el 9/12/2026).
