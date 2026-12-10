@@ -697,3 +697,5 @@ Diciembre de 2026
 - Añadidas cuatro películas de monstruos: «Godzilla Minus One» (2023),
   «Tiburón» (1975), «Monstruoso» (2008) y «Titanes del Pacífico» (2013).
   Disponibilidad en el Reino Unido, JustWatch UK, 10/12/2026.
+- Las series para mayores de 18 años salen ya en la lista normal de Series
+  además de en la estantería 18+, igual que las películas 18.

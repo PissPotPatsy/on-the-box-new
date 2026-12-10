@@ -671,3 +671,5 @@ December 2026
 - Added four monster films: "Godzilla Minus One" (2023), "Jaws" (1975),
   "Cloverfield" (2008) and "Pacific Rim" (2013). UK availability checked on
   JustWatch UK, 10 December 2026.
+- The 18-rated series now show in the normal Telly list as well as in the
+  18+ shelf, the same as the 18-rated films.
