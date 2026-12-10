@@ -687,3 +687,5 @@ Diciembre de 2026
   trilogía junta. En el Reino Unido solo se alquilan (JustWatch UK, 9/12/2026).
 - Las tres tarjetas de Cincuenta sombras dicen ya qué película va primero,
   segunda y última, para que se vea la trilogía y su orden.
+- Acortadas esas tres descripciones para que un móvil estrecho muestre todo el
+  texto.

@@ -662,3 +662,4 @@ December 2026
   only in the UK (JustWatch UK, checked 9 December 2026).
 - The three Fifty Shades cards now say which film comes first, second and
   last, so a reader can see the trilogy and its order.
+- Shortened those three descriptions so a narrow phone shows the whole text.
