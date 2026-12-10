@@ -694,3 +694,6 @@ December 2026
 - The channel CSV leaves out the adult website rows (four of them), cuts
   the longest cells short, and has a third column with the Sky and
   Freeview numbers.
+- The "On your TV" steps now cover Vizio: SmartCast and VIZIO OS have no
+  browser and none in the app store, so the page is cast from Chrome on a
+  computer, or from the Google Home app on an Android phone.

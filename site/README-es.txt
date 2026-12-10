@@ -721,3 +721,6 @@ Diciembre de 2026
 - El CSV de canales ya no incluye las webs para adultos (cuatro filas),
   acorta las celdas más largas y añade una tercera columna con los
   números de Sky y Freeview.
+- Los pasos de «En la tele» cubren ya Vizio: SmartCast y VIZIO OS no tienen
+  navegador ni lo ofrecen en su tienda, así que la página se envía desde
+  Chrome en un ordenador o con Google Home en un móvil Android.
