@@ -682,3 +682,6 @@ Diciembre de 2026
 - Añadida «Cincuenta sombras de Grey» (2015) a las películas con las luces
   bajas. En el Reino Unido solo se alquila: Amazon Prime Video, Apple TV
   Store, Sky Store y Rakuten TV (JustWatch UK, consultado el 9/12/2026).
+- Añadidas las otras dos películas de Cincuenta sombras: «Cincuenta sombras
+  más oscuras» (2017) y «Cincuenta sombras liberadas» (2018), para tener la
+  trilogía junta. En el Reino Unido solo se alquilan (JustWatch UK, 9/12/2026).

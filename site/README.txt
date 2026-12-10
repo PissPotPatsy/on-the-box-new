@@ -657,3 +657,6 @@ December 2026
 - Added "Fifty Shades of Grey" (2015) to the films with the lights down.
   It is rent only in the UK: Amazon Prime Video, Apple TV Store, Sky Store
   and Rakuten TV (JustWatch UK, checked 9 December 2026).
+- Added the other two Fifty Shades films: "Fifty Shades Darker" (2017) and
+  "Fifty Shades Freed" (2018), so the trilogy sits together. Both are rent
+  only in the UK (JustWatch UK, checked 9 December 2026).
