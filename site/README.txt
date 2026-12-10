@@ -663,3 +663,5 @@ December 2026
 - The three Fifty Shades cards now say which film comes first, second and
   last, so a reader can see the trilogy and its order.
 - Shortened those three descriptions so a narrow phone shows the whole text.
+- The 18-rated films now show in the normal Films list as well as in the
+  18+ shelf. The 18-rated series stay in the shelf only.

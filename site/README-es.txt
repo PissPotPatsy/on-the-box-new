@@ -689,3 +689,5 @@ Diciembre de 2026
   segunda y última, para que se vea la trilogía y su orden.
 - Acortadas esas tres descripciones para que un móvil estrecho muestre todo el
   texto.
+- Las películas para mayores de 18 años salen ya en la lista normal de
+  Películas además de en la estantería 18+. Las series 18 siguen solo allí.

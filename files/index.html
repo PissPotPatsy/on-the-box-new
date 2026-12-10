@@ -2836,7 +2836,7 @@ function renderCatalog(){
     if (filter === 'movie' && it.k !== 'movie') return false;
     if (filter === 'tv' && it.k !== 'tv' && !notice(it)) return false;
     if (filter === 'kids' && it.g !== 'Kids') return false;
-    if (isGrown(it) && !q && genre !== 'Steamy') return false;
+    if (isGrown(it) && it.k !== 'movie' && !q && genre !== 'Steamy') return false;
     if (womenOnly && !it.w) return false;
     if (genre === 'classics' && it.y >= 1990) return false;
     if (genre !== 'all' && genre !== 'classics' && it.g !== genre && !notice(it)) return false;
