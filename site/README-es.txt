@@ -699,3 +699,6 @@ Diciembre de 2026
   Disponibilidad en el Reino Unido, JustWatch UK, 10/12/2026.
 - Las series para mayores de 18 años salen ya en la lista normal de Series
   además de en la estantería 18+, igual que las películas 18.
+- Se acabaron las fichas repetidas: la estantería 18+ repetía cada película y
+  serie 18 que ya está en las listas, así que desaparece. El botón «18+» ahora
+  filtra solo títulos 18. La TV en directo muestra cada canal una vez.

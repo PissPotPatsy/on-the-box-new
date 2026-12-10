@@ -673,3 +673,6 @@ December 2026
   JustWatch UK, 10 December 2026.
 - The 18-rated series now show in the normal Telly list as well as in the
   18+ shelf, the same as the 18-rated films.
+- No more duplicate cards: the 18+ shelf repeated the 18-rated films and
+  series that are now already in the lists, so it is gone. The "18+" chip
+  is now a filter for 18-rated titles. Live TV lists each channel once.

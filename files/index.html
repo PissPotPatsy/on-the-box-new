@@ -938,7 +938,7 @@
       <button class="gchip free-toggle" id="freeBtn" aria-pressed="false" data-i18n="freeOnly">✦ Free to watch only</button>
       <button class="gchip women-toggle" id="womenBtn" aria-pressed="false" data-i18n="womenOnly">♀ Led by women</button>
       <button class="gchip both-toggle" id="bothBtn" aria-pressed="false" data-i18n="freeWomen">✦♀ Free and led by women</button>
-      <button class="gchip grown-jump" id="grownJump" type="button" data-i18n="grownJump">18+ Grown-up shelf</button>
+      <button class="gchip grown-jump" id="grownJump" type="button" aria-pressed="false" data-i18n="grownJump">18+ Grown-up shelf</button>
     </div>
   </div>
 
@@ -957,12 +957,6 @@
         <button class="gchip" id="clearBtn" type="button" data-i18n="clearFilters">Clear all filters</button>
       </div>
 
-      <section class="shelf" id="grownShelf" hidden>
-        <h2 class="section-title" data-i18n="grownTitle">Grown-up: 18-rated films and series</h2>
-        <p class="steamy-note" data-i18n="grownWarn">Adult content. Every film here carries an 18 certificate in the UK.</p>
-        <p class="shelf-count" id="grownCount"></p>
-        <div class="grid" id="grownGrid"></div>
-      </section>
     </section>
 
     <section id="live" hidden>
@@ -2387,6 +2381,7 @@ let filter = 'all';
 let genre = 'all';
 let freeOnly = false;
 let womenOnly = false;
+let grownOnly = false;   // 18+ filter, so the shelf is not repeated under the list
 let shown = [];            // what is on screen, so the download matches exactly
 
 // broadcasters that cost nothing beyond the licence
@@ -2845,6 +2840,7 @@ function renderCatalog(){
     if (filter === 'movie' && it.k !== 'movie') return false;
     if (filter === 'tv' && it.k !== 'tv' && !notice(it)) return false;
     if (filter === 'kids' && it.g !== 'Kids') return false;
+    if (grownOnly && !isGrown(it)) return false;
     if (womenOnly && !it.w) return false;
     if (genre === 'classics' && it.y >= 1990) return false;
     if (genre !== 'all' && genre !== 'classics' && it.g !== genre && !notice(it)) return false;
@@ -2878,17 +2874,6 @@ function renderCatalog(){
   if (wasHidden !== dlBtn.hidden) setPlaceholders();
 
   grid.innerHTML = items.map(cardHTML).join('');
-
-  const shelfEl = document.getElementById('grownShelf');
-  if (shelfEl){
-    const showShelf = !q && genre === 'all' && !freeOnly && !womenOnly && (filter === 'all' || filter === 'movie' || filter === 'tv');
-    shelfEl.hidden = !showShelf;
-    if (showShelf){
-      const grownItems = TITLES.filter(isGrown);
-      document.getElementById('grownGrid').innerHTML = grownItems.map(cardHTML).join('');
-      document.getElementById('grownCount').textContent = t('grownCount')(grownItems.length);
-    }
-  }
 
   const noteEl = document.getElementById('steamyNote');
   if (noteEl) noteEl.hidden = genre !== 'Steamy';
@@ -3105,12 +3090,13 @@ function renderGenres(){
 }
 
 document.getElementById('grownJump').addEventListener('click', () => {
-  // the shelf only exists on the whole-catalogue view, so go there first
-  filter = 'all';
-  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.filter === 'all'));
+  // the 18s sit in the normal lists, so this chip filters them instead of
+  // jumping to a second copy of the same cards
+  grownOnly = !grownOnly;
+  const b = document.getElementById('grownJump');
+  b.classList.toggle('on', grownOnly);
+  b.setAttribute('aria-pressed', String(grownOnly));
   renderCatalog();
-  const shelf = document.getElementById('grownShelf');
-  if (shelf && !shelf.hidden) shelf.scrollIntoView({behavior:'smooth', block:'start'});
 });
 
 document.getElementById('tabs').addEventListener('click', e => {
@@ -3173,6 +3159,9 @@ document.getElementById('clearBtn').addEventListener('click', () => {
   genre = 'all';
   freeOnly = false;
   womenOnly = false;
+  grownOnly = false;
+  document.getElementById('grownJump').classList.toggle('on', false);
+  document.getElementById('grownJump').setAttribute('aria-pressed', 'false');
   filter = 'all';
   qEl.value = '';
   freeBtn.classList.toggle('on', false);
