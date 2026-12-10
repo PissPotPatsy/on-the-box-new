@@ -647,3 +647,7 @@ December 2026
 - The watch-on-your-TV line balances its lines, so the last line never holds
   one word like "wifi." alone at phone widths. It already filled the text
   column, so nothing was made wider.
+- Spectrum TV is on the live TV page now, in the pay-TV list: a US cable and
+  streaming service from Charter Communications. The card says plainly that
+  it is sold only in the United States and cannot be watched from the UK, and
+  names Virgin TV and Sky as the nearest British equivalents.

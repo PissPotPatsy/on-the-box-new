@@ -1559,7 +1559,8 @@ const BUNDLES = [
   {n:"NOW", p:"£7.99/mo · £9.99 with HBO Max", d:"No contract, cancel monthly. Entertainment is £7.99, or £9.99 bundled with HBO Max Basic with Ads; Cinema and Sports passes sit on top.", c:["Sky Atlantic","Sky Sports","Sky Cinema"], u:"https://www.nowtv.com"},
   {n:"discovery+", p:"£3.99/mo · free with Sky TV", d:"Factual and reality — true crime, home, food and Discovery, TLC and Quest shows. TNT Sports moved out to HBO Max in March, so this is entertainment only now.", c:["Discovery","TLC","True crime","Home & food"], u:"https://www.discoveryplus.com/gb"},
   {n:"Virgin TV", p:"from £31.99/mo with broadband · £28.99 Flex TV", d:"Cable service, usually bundled. The 200+ channel Entertainment bundle is £31.99; the £28.99 Flex TV deal carries only the 150-odd essential channels.", c:["Sky Sports","TNT Sports","BBC","ITV"], u:"https://www.virginmedia.com"},
-  {n:"EE TV", p:"TV from £17/mo, plus EE broadband", d:"Freeview channels plus apps, with recording. Simple add-on for broadband customers.", c:["Freeview","Sky Sports","TNT Sports"], u:"https://ee.co.uk/tv"}
+    {n:"EE TV", p:"TV from £17/mo, plus EE broadband", d:"Freeview channels plus apps, with recording. Simple add-on for broadband customers.", c:["Freeview","Sky Sports","TNT Sports"], u:"https://ee.co.uk/tv"},
+  {n:"Spectrum TV", p:"US only — not sold in the UK", d:"Charter Communications' cable and streaming service: American channels, local stations and the Spectrum TV app, with streaming apps bundled in. It is sold only in the United States, and the app needs a US Spectrum subscription, so there is no way to watch it from the UK. Virgin TV or Sky are the nearest British equivalents.", c:["US cable","Local channels","Spectrum TV app"], u:"https://www.spectrum.com/cable-tv"}
 ];
 
 // Spanish copy for the bundle cards, same order as BUNDLES
@@ -1577,7 +1578,8 @@ const BUNDLES_ES = [
   {p:"7,99 £/mes · 9,99 £ con HBO Max", d:"Sin contrato, se cancela mes a mes. Entertainment cuesta 7,99 £, o 9,99 £ junto con HBO Max Basic con anuncios; los pases de Cine y Deportes van aparte.", c:["Sky Atlantic","Sky Sports","Sky Cinema"]},
   {p:"3,99 £/mes · gratis con Sky TV", d:"Documentales y telerrealidad: crimen real, hogar, comida y programas de Discovery, TLC y Quest. TNT Sports se fue a HBO Max en marzo, así que ahora solo queda entretenimiento.", c:["Discovery","TLC","Crimen real","Hogar y comida"]},
   {p:"desde 31,99 £/mes con fibra · 28,99 £ con Flex TV", d:"Servicio de cable, normalmente en paquete. El paquete Entertainment, con más de 200 canales, cuesta 31,99 £; el de Flex TV (28,99 £) solo lleva los 150 canales esenciales.", c:["Sky Sports","TNT Sports","BBC","ITV"]},
-  {p:"TV desde 17 £/mes, más fibra de EE", d:"Los canales de Freeview y las apps, con grabación. Un extra sencillo para clientes de fibra.", c:["Freeview","Sky Sports","TNT Sports"]}
+    {p:"TV desde 17 £/mes, más fibra de EE", d:"Los canales de Freeview y las apps, con grabación. Un extra sencillo para clientes de fibra.", c:["Freeview","Sky Sports","TNT Sports"]},
+  {p:"Solo en EE. UU. · no se vende en el Reino Unido", d:"El servicio de cable y streaming de Charter Communications: canales estadounidenses, cadenas locales y la app Spectrum TV, con apps de streaming incluidas. Solo se vende en Estados Unidos y la app necesita una suscripción de Spectrum, así que no se puede ver desde el Reino Unido. Virgin TV o Sky son lo más parecido que hay allí.", c:["Cable de EE. UU.","Cadenas locales","App Spectrum TV"]}
 ];
 
 const FREEBIES = [
@@ -2943,7 +2945,7 @@ function chanRow([n, w, key, note, label], i, esWheres, esNames){
    a button. Wider screens always show the lot. */
 const FREE_SHORT = 7;
 const NOLOGIN_SHORT = 4;
-const PAY_EXTRA = ['Channel 4+', 'ITVX Premium', 'NOW', 'discovery+', 'Virgin TV', 'EE TV'];
+const PAY_EXTRA = ['Channel 4+', 'ITVX Premium', 'NOW', 'discovery+', 'Virgin TV', 'EE TV', 'Spectrum TV'];
 
 function moreToggle(btnId, gridId, extraCount, storeKey){
   const btn = document.getElementById(btnId);

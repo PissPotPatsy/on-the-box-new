@@ -672,3 +672,7 @@ Diciembre de 2026
 - La línea de ver en la tele reparte sus líneas, así que la última nunca deja
   una palabra suelta como «wifi.» en el móvil. Ya ocupaba todo el ancho del
   texto, así que no se ha ensanchado.
+- Spectrum TV está ya en la página de TV en directo, en la lista de pago: es
+  un servicio de cable y streaming de Charter Communications de Estados
+  Unidos. La tarjeta dice claramente que solo se vende allí y que no se puede
+  ver desde el Reino Unido, y nombra Virgin TV y Sky como lo más parecido.
