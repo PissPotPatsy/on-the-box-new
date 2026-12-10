@@ -678,3 +678,6 @@ December 2026
   is now a filter for 18-rated titles. Live TV lists each channel once.
 - New "Zombie" genre button next to Horror ("Zombis" in Spanish), holding the
   four zombie films: Train to Busan, World War Z, Zombieland and 28 Weeks Later.
+- Seven more films that the TV apps have free right now: Hell or High Water,
+  Gosford Park, Sound of Metal and The Lady in the Van on BBC iPlayer; The
+  Holdovers, Men in Black and Pearl on Channel 4. Checked 10 December 2026.

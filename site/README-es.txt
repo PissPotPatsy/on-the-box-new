@@ -705,3 +705,6 @@ Diciembre de 2026
 - Nuevo botón de género «Zombis» junto a Terror, con las cuatro películas
   de zombis: Train to Busan, Guerra mundial Z, Zombieland y 28 semanas
   después.
+- Siete películas más que las apps de la tele tienen gratis ahora: Hell or
+  High Water, Gosford Park, Sound of Metal y The Lady in the Van en BBC
+  iPlayer; The Holdovers, Men in Black y Pearl en Channel 4. 10/12/2026.
