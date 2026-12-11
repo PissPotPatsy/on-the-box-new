@@ -791,3 +791,7 @@ Diciembre de 2026
   series llegan por el canal adicional Hallmark TV en Prime Video, 4,49 £/mes
   tras 7 días de prueba, y que Hallmark+ solo funciona en EE. UU. Enlaza
   directamente con el canal adicional.
+- Peacock ya estaba en la lista, así que se ha actualizado su fila en vez
+  de repetirla: ahora dice «Peacock TV», da la fecha exacta del cierre de
+  la app británica (9 de enero de 2024) y añade ITVX a Sky, NOW y Hayu
+  como sitios donde aparecen sus series.

@@ -762,3 +762,7 @@ December 2026
   channel on UK TV, so the row says the films and series come through the
   Hallmark TV add-on on Prime Video, £4.49/mo after a 7-day trial, and that
   Hallmark+ works only in the US. It links straight to the add-on.
+- Peacock was already in the list, so its row is refreshed rather than
+  repeated: it now reads "Peacock TV", gives the exact date the UK app
+  shut (9 January 2024), and adds ITVX to Sky, NOW and Hayu as places its
+  shows turn up.
