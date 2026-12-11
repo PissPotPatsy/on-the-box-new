@@ -773,3 +773,6 @@ Diciembre de 2026
   inventado para esa hora; al elegir un canal se ve toda su noche. El
   apartado dice claramente que es un ejemplo, que no se reproduce nada y
   que la programación real de esta noche está en la guía de arriba.
+- Las tres filas de música que decían «en abierto en Sky Q» acaban ya con
+  «— gratis»: NOW 70s / NOW 80s, NOW 90s & 00s / NOW Rock y Clubland TV.
+  Las notas de Samsung TV Plus y de NOW XMAS van antes de la etiqueta.

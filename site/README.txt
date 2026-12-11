@@ -746,3 +746,6 @@ December 2026
   time; pick a channel to see its whole evening. The section says plainly
   that it is a sample, that no video plays, and that tonight's real
   listings are in the TV guide above it.
+- The three music rows that said "free-to-air on Sky Q" now end with
+  "— free": NOW 70s / NOW 80s, NOW 90s & 00s / NOW Rock and Clubland TV.
+  The Samsung TV Plus note and the NOW XMAS note come before the tag.
