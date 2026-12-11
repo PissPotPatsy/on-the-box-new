@@ -803,3 +803,11 @@ December 2026
   Spanish. They now include Movy and carry a checked date of 11 December
   2026. The site no longer says the print PDF is four pages, because it
   now runs to five.
+
+- Two free services joined the no-sign-up list: The Roku Channel and LG
+  Channels. Both are legal and paid for by adverts. The Roku Channel has
+  500-plus live channels, films and Roku Originals in the UK, on Roku
+  players, compatible Samsung TVs and Fire TV. LG Channels is built into LG
+  TVs from 2016 on and has more than 100 channels here. Neither needs an
+  account, and neither is a broadcast channel, so they stay out of the
+  channel table.

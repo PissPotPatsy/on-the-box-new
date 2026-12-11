@@ -834,3 +834,11 @@ Diciembre de 2026
   inglés y en español. Ya incluyen Movy y llevan fecha de comprobación del
   11 de diciembre de 2026. La web ya no dice que el PDF de imprenta tenga
   cuatro páginas, porque ahora tiene cinco.
+
+- Dos servicios gratis nuevos en la lista sin registro: The Roku Channel y
+  LG Channels. Los dos son legales y se pagan con anuncios. The Roku Channel
+  ofrece más de 500 canales en directo, películas y originales de Roku en el
+  Reino Unido, en reproductores Roku, teles Samsung compatibles y Fire TV.
+  LG Channels viene de serie en las teles LG de 2016 en adelante y tiene más
+  de 100 canales aquí. Ninguno necesita cuenta y ninguno es un canal de
+  emisión, así que no entran en la tabla de canales.
