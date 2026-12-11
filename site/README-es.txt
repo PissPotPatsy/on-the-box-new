@@ -842,3 +842,14 @@ Diciembre de 2026
   LG Channels viene de serie en las teles LG de 2016 en adelante y tiene más
   de 100 canales aquí. Ninguno necesita cuenta y ninguno es un canal de
   emisión, así que no entran en la tabla de canales.
+
+- Nueva fila: Crunchyroll (anime, de pago). Dice dónde se ve (Sky Glass y
+  Sky Stream, móviles, tabletas y teles inteligentes) y que cuesta desde
+  5,99 £ al mes, sin plan gratis desde el 31 de diciembre de 2025. No tiene
+  número en Freeview ni en Sky, porque no es un canal de emisión.
+- Reescrita la nota de anime de la sección de madrugada. Cartoon Network no
+  tiene bloque de anime en el Reino Unido: Toonami va en Cartoon Network
+  solo en EE. UU., y el bloque Adult Swim de E4 terminó en octubre de 2025.
+  La nota dice qué puede ver el público británico: Pokémon Horizons en CBBC
+  los fines de semana y todas sus series en BBC iPlayer, y diez sagas de One
+  Piece en iPlayer.

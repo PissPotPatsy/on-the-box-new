@@ -1028,7 +1028,7 @@
       <h2 class="section-title" data-i18n="lateTitle">After 10pm: grown-up telly on the free channels</h2>
       <p class="section-sub" data-i18n="lateSub">The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel's own listings — what you find there is tonight's real schedule, not a guess. Live telly needs a TV licence.</p>
       <div class="guide" id="lateNight"></div>
-      <p class="section-sub" id="lateAnime" data-i18n="lateAnime">Anime after 10pm: there is no regular late-night anime slot on UK telly right now — it went with E4’s Adult Swim block in October 2025. Free anime is on demand: One Piece and Pokémon Horizons on BBC iPlayer.</p>
+      <p class="section-sub" id="lateAnime" data-i18n="lateAnime">Anime on UK telly: Cartoon Network has no anime block here — Toonami runs on Cartoon Network in the US only, and E4’s Adult Swim block ended in October 2025. What is left is children’s telly and on demand: CBBC (Freeview 201) shows Pokémon Horizons at weekends, and BBC iPlayer has every series plus ten arcs of One Piece. A TV licence covers both. Crunchyroll, the big anime service, has had no free tier since 31 December 2025 and costs from £5.99 a month.</p>
 
       <h2 class="section-title" data-i18n="guideTitle">TV guide</h2>
       <p class="section-sub" data-i18n="guideSub">Tonight's listings, straight from the broadcasters — the schedule online is the same one on your telly, so these links stay honest. "Watch live" opens the stream, "Listings" opens the full day.</p>
@@ -2020,6 +2020,7 @@ const WATCH = {
   animeplanet: ['https://www.anime-planet.com/anime/watch-online', 'Anime-Planet'],
   bcvhs:   ['https://bcvhs.tv/', 'BCVHS TV'],
   movy:    ['https://movy.sx/', 'Movy'],
+  crunchyroll: ['https://www.crunchyroll.com/', 'Crunchyroll'],
   rte:     ['https://www.rte.ie/player/',            'RTÉ Player'],
   tg4:     ['https://www.tg4.ie/',                   'TG4'],
   cula4:   ['https://cula4.com/',                    'Cúla4'],
@@ -2159,6 +2160,7 @@ const CHANNELS = [
   ["Anime-Planet (anime streaming)", "anime-planet.com · a free, ad-supported anime site and app run by fans, with legal, licensed episodes · not a live channel, so it has no Freeview or Sky number", 'animeplanet'],
   ["BCVHS TV", "bcvhs.tv · 56 free channels of old American TV taped off air, adverts and all, played from the Internet Archive · times are US Pacific · a website and a Fire TV app, not a broadcast channel, so it has no Freeview or Sky number", 'bcvhs'],
   ["Movy (movy.sx)", "movy.sx · an unlicensed streaming site: films, TV and anime, free and with no account, but the rights holders have not agreed to it and some films are still in the cinema · a website only, so it has no Freeview or Sky number · use it at your own risk", 'movy'],
+  ["Crunchyroll (anime, paid)", "Crunchyroll app · Sky Glass and Sky Stream · phones, tablets and smart TVs · from £5.99/mo, and no free tier since 31 December 2025 · not a broadcast channel, so it has no Freeview or Sky number", 'crunchyroll'],
   ["Apple TV (Apple Originals)", "Apple TV app · Android, Apple devices, smart TVs and Sky · no adverts", 'apple'],
   ["Disney+ (Disney, Pixar, Marvel, Star Wars)", "Disney+ app · smart TVs, phones, Sky and Virgin · Star for grown-up drama", 'disney'],
   ["Hulu", "not a UK service — its shows stream on Disney+ here, on the Star shelf", 'disney'],
@@ -2391,6 +2393,7 @@ const CH_ES = [
   "anime-planet.com · web y app de anime gratis con anuncios, hecha por fans, con episodios legales y con licencia · no es un canal en directo, así que no tiene número en Freeview ni en Sky",
   "bcvhs.tv · 56 canales gratis de tele antigua de EE. UU. grabada de la emisión, con sus anuncios, desde Internet Archive · horario del Pacífico de EE. UU. · web y app para Fire TV; no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "movy.sx · una web de emisión sin licencia: películas, series y anime gratis y sin cuenta, pero sin el permiso de los titulares de los derechos y con películas que aún están en el cine · solo web, así que no tiene número en Freeview ni en Sky · úsala bajo tu responsabilidad",
+  "App de Crunchyroll · Sky Glass y Sky Stream · móviles, tabletas y teles inteligentes · desde 5,99 £/mes, y sin plan gratis desde el 31 de diciembre de 2025 · no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "App de Apple TV · Android, dispositivos Apple, teles inteligentes y Sky · sin anuncios",
   "App de Disney+ · teles inteligentes, móviles, Sky y Virgin · Star, para series de adultos",
   "no es un servicio británico: sus series se ven aquí en Disney+, en el apartado Star",
@@ -2563,16 +2566,17 @@ const CH_NAME_ES = {
   56: "Shudder (terror y suspense)",
   57: "Warhammer TV (animaciones e historias de Warhammer)",
   58: "Playlet (YouTube sin anuncios)",
-  63: "Apple TV (originales de Apple)",
-  68: "Netflix (originales y películas)",
-  69: "Prime Video (originales y películas de Amazon)",
-  94: "Great! Christmas (antes Great! Romance)",
-  175: "Noticias locales",
-  177: "CNBC (el canal de negocios de NBC)",
-  194: "NBC 6 (Miami)",
-  197: "Radio y pódcast",
-  198: "EWTN católico",
-  216: "Babestation (Babenation en Sky)"
+  63: "Crunchyroll (anime, de pago)",
+  64: "Apple TV (originales de Apple)",
+  69: "Netflix (originales y películas)",
+  70: "Prime Video (originales y películas de Amazon)",
+  95: "Great! Christmas (antes Great! Romance)",
+  176: "Noticias locales",
+  178: "CNBC (el canal de negocios de NBC)",
+  195: "NBC 6 (Miami)",
+  198: "Radio y pódcast",
+  199: "EWTN católico",
+  217: "Babestation (Babenation en Sky)"
 };
 
 const MUSIC_NAME_ES = {};
@@ -2639,7 +2643,7 @@ const LANG = {
     lateTitle: 'After 10pm: grown-up telly on the free channels',
     lateSub: 'The free channels save their 15 and 18 certificates for after the watershed. Programmes change every night, so each card links straight to that channel\u2019s own listings: what you find there is tonight\u2019s real schedule, not a guess. Live telly needs a TV licence.',
     lateTonight: 'Tonight',
-    lateAnime: 'Anime after 10pm: there is no regular late-night anime slot on UK telly right now \u2014 it went with E4\u2019s Adult Swim block in October 2025. Free anime is on demand: One Piece and Pok\u00e9mon Horizons on BBC iPlayer.',
+    lateAnime: 'Anime on UK telly: Cartoon Network has no anime block here — Toonami runs on Cartoon Network in the US only, and E4’s Adult Swim block ended in October 2025. What is left is children’s telly and on demand: CBBC (Freeview 201) shows Pokémon Horizons at weekends, and BBC iPlayer has every series plus ten arcs of One Piece. A TV licence covers both. Crunchyroll, the big anime service, has had no free tier since 31 December 2025 and costs from £5.99 a month.',
     grownTitle: 'Grown-up: 18-rated films and series',
     grownWarn: 'Adult content. Every title here carries an 18 certificate in the UK and sits on one of the paid services listed on its card — nowhere near the kids shelves. Watch them on a grown-up profile.'
     ,grownCount: n => n + (n === 1 ? ' title' : ' titles'),
@@ -2759,7 +2763,7 @@ const LANG = {
     lateTitle: 'Después de las 10: televisión de adultos en los canales gratis',
     lateSub: 'Los canales gratuitos reservan las calificaciones 15 y 18 para después del horario protegido. La programación cambia cada noche, así que cada ficha enlaza con la parrilla del propio canal: lo que encuentres ahí es la de esta noche, no una suposición. La tele en directo necesita licencia de TV.',
     lateTonight: 'Esta noche',
-    lateAnime: 'Anime después de las 10: ahora mismo ningún canal británico tiene un hueco fijo de anime de madrugada; se fue con el bloque Adult Swim de E4 en octubre de 2025. El anime gratis está bajo demanda: One Piece y Pok\u00e9mon Horizons en BBC iPlayer.',
+    lateAnime: 'Anime en la tele británica: Cartoon Network no tiene bloque de anime aquí — Toonami va en Cartoon Network solo en EE. UU., y el bloque Adult Swim de E4 terminó en octubre de 2025. Quedan la tele infantil y la carta: CBBC (Freeview 201) emite Pokémon Horizons los fines de semana, y BBC iPlayer tiene todas las series y diez sagas de One Piece. Hace falta licencia de televisión para las dos. Crunchyroll, el gran servicio de anime, no tiene plan gratis desde el 31 de diciembre de 2025 y cuesta desde 5,99 £ al mes.',
     grownTitle: 'Para adultos: cine y series 18',
     grownWarn: 'Contenido adulto. Todos estos títulos tienen calificación 18 en el Reino Unido y están en uno de los servicios de pago que indica su ficha, lejos de las secciones infantiles. Vívelos en un perfil de adultos.'
     ,grownCount: n => n + (n === 1 ? ' título' : ' títulos'),

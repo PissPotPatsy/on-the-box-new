@@ -811,3 +811,13 @@ December 2026
   TVs from 2016 on and has more than 100 channels here. Neither needs an
   account, and neither is a broadcast channel, so they stay out of the
   channel table.
+
+- New row: Crunchyroll (anime, paid). It says where it plays (Sky Glass and
+  Sky Stream, phones, tablets and smart TVs) and that it costs from £5.99 a
+  month with no free tier since 31 December 2025. It has no Freeview or Sky
+  number, because it is not a broadcast channel.
+- Rewritten anime note under the late-night section. Cartoon Network has no
+  anime block in the UK: Toonami runs on Cartoon Network in the US only, and
+  E4's Adult Swim block ended in October 2025. The note now names what UK
+  viewers can get: Pokémon Horizons on CBBC at weekends and every series of
+  it on BBC iPlayer, plus ten arcs of One Piece on iPlayer.
