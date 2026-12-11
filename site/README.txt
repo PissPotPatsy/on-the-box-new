@@ -712,3 +712,7 @@ December 2026
   through an aerial, the number says "(aerial)". The CSV fills its
   Freeview / Freely column from the same rows, so 100 rows now carry a
   number there in both languages.
+- Three channel rows read better: the children's channels now say "Freeview
+  205 (streamed) · Freely 353 (aerial)", the That's TV row says "aerial"
+  once, and the NHK World Japan and SonLife rows put their Freely number
+  beside the Freeview one instead of after the note.

@@ -738,3 +738,7 @@ Diciembre de 2026
   canales de freely.co.uk. Donde Freely solo llega al canal por antena, el
   número dice «solo por antena». El CSV llena con esas filas su columna
   Freeview / Freely, así que 100 filas llevan ya número en los dos idiomas.
+- Tres filas de canales se leen mejor: los infantiles dicen «Freeview 205
+  (en streaming) · Freely 353 (solo por antena)», la de That's TV solo dice
+  «antena» una vez, y las de NHK World Japan y SonLife llevan el número de
+  Freely junto al de Freeview en vez de tras la nota.
