@@ -758,3 +758,7 @@ December 2026
 - New channel row: AMC. It says the channel closed in the UK on
   28 September 2023, that AMC's UK arm now runs True Crime, Legend,
   Acorn TV and Shudder, and that AMC+ works only in the US.
+- New channel row: Hallmark Channel (Hallmark TV). There is no Hallmark
+  channel on UK TV, so the row says the films and series come through the
+  Hallmark TV add-on on Prime Video, £4.49/mo after a 7-day trial, and that
+  Hallmark+ works only in the US. It links straight to the add-on.

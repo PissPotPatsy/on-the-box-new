@@ -786,3 +786,8 @@ Diciembre de 2026
 - Nueva fila de canal: AMC. Dice que el canal cerró en el Reino Unido el
   28 de septiembre de 2023, que la rama británica de AMC gestiona ahora
   True Crime, Legend, Acorn TV y Shudder, y que AMC+ solo funciona en EE. UU.
+- Nueva fila de canal: Hallmark Channel (Hallmark TV). No hay canal de
+  Hallmark en la tele británica, así que la fila dice que las películas y
+  series llegan por el canal adicional Hallmark TV en Prime Video, 4,49 £/mes
+  tras 7 días de prueba, y que Hallmark+ solo funciona en EE. UU. Enlaza
+  directamente con el canal adicional.
