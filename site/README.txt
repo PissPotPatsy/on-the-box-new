@@ -729,3 +729,7 @@ December 2026
   both numbers. Babestation and SmileTV3 read the same way.
 - Spanish channel names with an English note in brackets now give the note
   in Spanish, e.g. "S4C (resto del Reino Unido)".
+- BBC One, BBC Two, ITV1, ITV2, Channel 4, E4 and Film4 now end with
+  "— free", as the other free rows do.
+- Spanish Babestation now reads "Babestation (Babenation en Sky)", so
+  no English is left in the name.

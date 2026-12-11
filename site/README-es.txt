@@ -755,3 +755,7 @@ Diciembre de 2026
   «solo por antena» para los dos números. Babestation y SmileTV3 igual.
 - Los nombres en español con una nota en inglés la dicen ya en español, p.
   ej. «S4C (resto del Reino Unido)».
+- BBC One, BBC Two, ITV1, ITV2, Channel 4, E4 y Film4 acaban ya con
+  «— gratis», como las demás filas gratis.
+- Babestation en español dice ya «Babestation (Babenation en Sky)», así
+  que no queda inglés en el nombre.

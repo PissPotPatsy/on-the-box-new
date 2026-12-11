@@ -1935,14 +1935,14 @@ const APP_NAMES = {stvp: 'Samsung TV Plus'};
 const NO_ANDROID = new Set(['playlet']);
 
 const CHANNELS = [
-  ["BBC One", "BBC iPlayer (free) · Freeview 1 · Freely 1 · Sky · Virgin", 'bbcone'],
-  ["BBC Two", "BBC iPlayer (free) · Freeview 2 · Freely 2 · Sky · Virgin", 'bbcone'],
+  ["BBC One", "BBC iPlayer (free) · Freeview 1 · Freely 1 · Sky · Virgin — free", 'bbcone'],
+  ["BBC Two", "BBC iPlayer (free) · Freeview 2 · Freely 2 · Sky · Virgin — free", 'bbcone'],
   ["BBC Three", "BBC iPlayer (free) · Freeview 23 (24 in Scotland) · Freely 10 · Sky 115 · Sky Glass/Stream 118 · Virgin 107 — free", 'bbcthree'],
   ["BBC Four", "BBC iPlayer (free) · Freeview 9 · Freely 11 · Sky 116 · Sky Glass/Stream 119 · Virgin 108 — free", 'bbcthree'],
   ["BBC Alba", "Freeview 7 (Scotland) · Freely 12 (Scotland), 58 (England, Wales, NI) · Sky 117 (Scotland) & 169 (England, Wales, NI) · Sky Glass/Stream 121 (Scotland), 174 (England & Wales), 177 (NI) · Virgin 161 (120 in Scotland) · Freesat 109 — free, in Gaelic", 'alba'],
   ["BBC Scotland", "Freeview 9 (Scotland) · Freely 8 (Scotland), 53 (England, Wales, NI) · Sky 115 (Scotland) & 180 (England, Wales, NI) · Sky Glass/Stream 120 (Scotland), 173 (England & Wales), 176 (NI) · Virgin 108 (Scotland) & 162 · Freesat 106 (Scotland) & 110 (England, Wales, NI) — free", 'bbcscot'],
-  ["ITV1", "ITVX (free) · Freeview 3 · Freely 3 · Sky · Virgin", 'itv1'],
-  ["ITV2", "ITVX (free) · Freeview 6 · Freely 6 · Sky · Virgin", 'itv2'],
+  ["ITV1", "ITVX (free) · Freeview 3 · Freely 3 · Sky · Virgin — free", 'itv1'],
+  ["ITV2", "ITVX (free) · Freeview 6 · Freely 6 · Sky · Virgin — free", 'itv2'],
   ["STV (Central East, Central West & North)", "Freeview 3 & 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 (111 in some areas) — Scotland only, free; STV+1 on Freeview 35 and Virgin 303", 'stv'],
   ["UTV", "Freeview 3 & 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 — Northern Ireland only, free; UTV+1 on Freeview 35 and Virgin 303", 'itvx'],
   ["ITV1 +1", "Freeview 35 (England & Wales) · Freely 251 (aerial) · Sky 203 · Virgin 303 · Freesat 112 — free, not on Sky Glass/Stream", 'itvx'],
@@ -1952,8 +1952,8 @@ const CHANNELS = [
   ["ITV3", "Freeview 10 · Freely 7 · Sky 119 · Sky Glass/Stream 123 · Virgin 117 · Freesat 115 — free", 'itv3'],
   ["ITV4", "Freeview 26 · Freely 21 · Sky 120 · Sky Glass/Stream 124 · Virgin 118 · Freesat 117 — free", 'itv4'],
   ["ITV Quiz", "Freeview 28 · Freely 22 · Sky 131 (132 in Scotland) · Sky Glass/Stream 125 · Virgin 119 · Freesat 119 — free", null],
-  ["Channel 4", "Channel 4 app (free) · Freeview 4 (7 in Wales) · Freely 4 (8 in Wales) · Sky · Virgin", 'c4'],
-  ["E4", "Channel 4 app (free) · Freeview 13 · Freely 13 · Sky · Virgin", 'c4'],
+  ["Channel 4", "Channel 4 app (free) · Freeview 4 (7 in Wales) · Freely 4 (8 in Wales) · Sky · Virgin — free", 'c4'],
+  ["E4", "Channel 4 app (free) · Freeview 13 · Freely 13 · Sky · Virgin — free", 'c4'],
   ["S4C", "Wales: Freeview 4 & 104 HD · Freely 4 (Wales), 63 (England, Scotland, NI) · Sky 104 · Sky Glass/Stream 104 · Virgin 104 · Freesat 104 — free, in Welsh", 's4c'],
   ["S4C (rest of the UK)", "Freely 63 · Sky 134 (135 in Scotland) · Sky Glass/Stream 172 (175 in NI) · Virgin 164 · Freesat 120 — free", 's4c'],
   ["RTÉ One", "Sky 161 (Northern Ireland) · Sky Glass/Stream 172 (Northern Ireland) · Virgin 875 · Freeview 54 (Northern Ireland) · Freely 55 (Northern Ireland) — free", 'rte'],
@@ -2015,7 +2015,7 @@ const CHANNELS = [
   ["U&Drama", "Freeview 20 · Freely 20 · Sky 143 · Freesat 158 · Virgin 116 — free · U app", 'udave'],
   ["U&Alibi", "Sky 109 (110 in Wales) · Sky Glass/Stream 120 · Virgin 114 — pay TV", null],
   ["U&Gold", "Sky 110 (111 in Wales) · Sky Glass/Stream 121 · Virgin 124 — pay TV", null],
-  ["Film4", "Channel 4 app (free) · Freeview 14 · Freely 14", 'c4'],
+  ["Film4", "Channel 4 app (free) · Freeview 14 · Freely 14 — free", 'c4'],
   ["Film4 +1", "Freeview 47 · Freely 257 (aerial) · Sky 314 · Virgin 430 · Freesat 301 — free, one hour behind Film4; not on Sky Glass/Stream", 'c4'],
   ["Talking Pictures TV", "Freeview 82 · Freely 36 · Sky 324 · Virgin 445 · Freesat 306 — free", 'tptv'],
   ["wedotv Movies UK", "Freeview 98 · Freely 143 — free, streamed: a portal of free films and series", null],
@@ -2156,14 +2156,14 @@ const ADULT_COUNT = 12;
 
 // Spanish detail lines for the channel rows, same order as CHANNELS
 const CH_ES = [
-  "BBC iPlayer (gratis) · Freeview 1 · Freely 1 · Sky · Virgin",
-  "BBC iPlayer (gratis) · Freeview 2 · Freely 2 · Sky · Virgin",
+  "BBC iPlayer (gratis) · Freeview 1 · Freely 1 · Sky · Virgin — gratis",
+  "BBC iPlayer (gratis) · Freeview 2 · Freely 2 · Sky · Virgin — gratis",
   "BBC iPlayer (gratis) · Freeview 23 (24 en Escocia) · Freely 10 · Sky 115 · Sky Glass/Stream 118 · Virgin 107 — gratis",
   "BBC iPlayer (gratis) · Freeview 9 · Freely 11 · Sky 116 · Sky Glass/Stream 119 · Virgin 108 — gratis",
   "Freeview 7 (Escocia) · Freely 12 (Escocia), 58 (Inglaterra, Gales, Irlanda del Norte) · Sky 117 (Escocia) y 169 (Inglaterra, Gales, Irlanda del Norte) · Sky Glass/Stream 121 (Escocia), 174 (Inglaterra y Gales), 177 (Irlanda del Norte) · Virgin 161 (120 en Escocia) · Freesat 109 — gratis, en gaélico",
   "Freeview 9 (Escocia) · Freely 8 (Escocia), 53 (Inglaterra, Gales, Irlanda del Norte) · Sky 115 (Escocia) y 180 (Inglaterra, Gales, Irlanda del Norte) · Sky Glass/Stream 120 (Escocia), 173 (Inglaterra y Gales), 176 (Irlanda del Norte) · Virgin 108 (Escocia) y 162 · Freesat 106 (Escocia) y 110 (Inglaterra, Gales, Irlanda del Norte) — gratis",
-  "ITVX (gratis) · Freeview 3 · Freely 3 · Sky · Virgin",
-  "ITVX (gratis) · Freeview 6 · Freely 6 · Sky · Virgin",
+  "ITVX (gratis) · Freeview 3 · Freely 3 · Sky · Virgin — gratis",
+  "ITVX (gratis) · Freeview 6 · Freely 6 · Sky · Virgin — gratis",
   "Freeview 3 y 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 (111 en algunas zonas) — solo en Escocia, gratis; STV+1 en Freeview 35 y Virgin 303",
   "Freeview 3 y 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 — solo en Irlanda del Norte, gratis; UTV+1 en Freeview 35 y Virgin 303",
   "Freeview 35 (Inglaterra y Gales) · Freely 251 (solo por antena) · Sky 203 · Virgin 303 · Freesat 112 — gratis, no está en Sky Glass/Stream",
@@ -2173,8 +2173,8 @@ const CH_ES = [
   "Freeview 10 · Freely 7 · Sky 119 · Sky Glass/Stream 123 · Virgin 117 · Freesat 115 — gratis",
   "Freeview 26 · Freely 21 · Sky 120 · Sky Glass/Stream 124 · Virgin 118 · Freesat 117 — gratis",
   "Freeview 28 · Freely 22 · Sky 131 (132 en Escocia) · Sky Glass/Stream 125 · Virgin 119 · Freesat 119 — gratis",
-  "app de Channel 4 (gratis) · Freeview 4 (7 en Gales) · Freely 4 (8 en Gales) · Sky · Virgin",
-  "app de Channel 4 (gratis) · Freeview 13 · Freely 13 · Sky · Virgin",
+  "app de Channel 4 (gratis) · Freeview 4 (7 en Gales) · Freely 4 (8 en Gales) · Sky · Virgin — gratis",
+  "app de Channel 4 (gratis) · Freeview 13 · Freely 13 · Sky · Virgin — gratis",
   "Gales: Freeview 4 y 104 HD · Freely 4 (Gales), 63 (Inglaterra, Escocia, Irlanda del Norte) · Sky 104 · Sky Glass/Stream 104 · Virgin 104 · Freesat 104 — gratis, en galés",
   "Freely 63 · Sky 134 (135 en Escocia) · Sky Glass/Stream 172 (175 en Irlanda del Norte) · Virgin 164 · Freesat 120 — gratis",
   "Sky 161 (Irlanda del Norte) · Sky Glass/Stream 172 (Irlanda del Norte) · Virgin 875 · Freeview 54 (Irlanda del Norte) · Freely 55 (Irlanda del Norte) — gratis",
@@ -2236,7 +2236,7 @@ const CH_ES = [
   "Freeview 20 · Freely 20 · Sky 143 · Freesat 158 · Virgin 116 — gratis · app U",
   "Sky 109 (110 en Gales) · Sky Glass/Stream 120 · Virgin 114 — de pago",
   "Sky 110 (111 en Gales) · Sky Glass/Stream 121 · Virgin 124 — de pago",
-  "app de Channel 4 (gratis) · Freeview 14 · Freely 14",
+  "app de Channel 4 (gratis) · Freeview 14 · Freely 14 — gratis",
 "Freeview 47 · Freely 257 (solo por antena) · Sky 314 · Virgin 430 · Freesat 301 — gratis, una hora por detrás de Film4; no está en Sky Glass/Stream",
   "Freeview 82 · Freely 36 · Sky 324 · Virgin 445 · Freesat 306 — gratis",
   "Freeview 98 · Freely 143 — gratis, en streaming: un portal de películas y series gratis",
@@ -2388,7 +2388,8 @@ const CH_NAME_ES = {
   168: "CNBC (el canal de negocios de NBC)",
   185: "NBC 6 (Miami)",
   186: "Radio y pódcast",
-  187: "EWTN católico"
+  187: "EWTN católico",
+  205: "Babestation (Babenation en Sky)"
 };
 
 const MUSIC_NAME_ES = {};
