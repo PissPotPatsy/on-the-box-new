@@ -133,9 +133,13 @@ def build(lang, source, target):
             ]))
             story.append(KeepTogether([table]))
 
-    story.append(Spacer(1, 10))
-    story.append(HRFlowable(width="100%", thickness=0.6, color=HAIR, spaceAfter=4))
-    story.append(Paragraph(html.escape(NOTES[lang]), SUB))
+    # the note travels as one block and follows the last row closely, so a longer
+    # list cannot strand it alone on a page of its own
+    story.append(KeepTogether([
+        Spacer(1, 6),
+        HRFlowable(width="100%", thickness=0.6, color=HAIR, spaceAfter=3),
+        Paragraph(html.escape(NOTES[lang]), SUB),
+    ]))
 
     def make_canvas(*args, **kwargs):
         # the document's own lang= would otherwise reach the canvas twice

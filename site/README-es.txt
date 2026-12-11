@@ -853,3 +853,10 @@ Diciembre de 2026
   La nota dice qué puede ver el público británico: Pokémon Horizons en CBBC
   los fines de semana y todas sus series en BBC iPlayer, y diez sagas de One
   Piece en iPlayer.
+
+- Arregladas las guías en español: las filas de música de la guía web y del
+  PDF para el móvil llevaban números de canal bajo cada canal de música,
+  porque el generador usaba las líneas españolas de la lista de canales para
+  la lista de música. Ahora llevan sus propias líneas. La nota final ya no
+  se queda sola en una última página casi vacía, así que la guía española
+  para el móvil vuelve a tener 12 páginas.

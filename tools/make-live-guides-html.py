@@ -80,11 +80,12 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
     es = lang == "es"
     names_es = names_es or {}
 
-    def rows(items):
+    def rows(items, es_items):
         out = []
         for i, item in enumerate(items):
             name, where = item[0], item[1]
-            w = ch_es[i] if es else where
+            # each list has its own Spanish lines: channels and music do not share them
+            w = es_items[i] if es else where
             if es and names_es.get(str(i)):
                 name = names_es[str(i)]
             out.append(
@@ -107,12 +108,12 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
 
   <h2>{t['channels']}</h2>
   <ul class="list">
-{rows(channels)}
+{rows(channels, ch_es)}
   </ul>
 
   <h2>{t['music']}</h2>
   <ul class="list">
-{rows(music)}
+{rows(music, music_es)}
   </ul>
 
   <footer>On the Box — {SITE} · {t['note']}</footer>

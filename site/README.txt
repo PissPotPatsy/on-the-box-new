@@ -821,3 +821,9 @@ December 2026
   E4's Adult Swim block ended in October 2025. The note now names what UK
   viewers can get: Pokémon Horizons on CBBC at weekends and every series of
   it on BBC iPlayer, plus ten arcs of One Piece on iPlayer.
+
+- Fixed the Spanish guides: the music rows in the Spanish web guide and the
+  Spanish phone PDF had channel numbers under each music channel, because
+  the builder read the channel list's Spanish lines for the music list. They
+  now show their own lines. The closing note no longer lands alone on a
+  near-empty last page, so the Spanish phone guide is back to 12 pages.
