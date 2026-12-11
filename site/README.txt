@@ -766,3 +766,10 @@ December 2026
   repeated: it now reads "Peacock TV", gives the exact date the UK app
   shut (9 January 2024), and adds ITVX to Sky, NOW and Hayu as places its
   shows turn up.
+- Rewind TV and That's TV were already listed, so their numbers were
+  checked and corrected: Rewind TV now shows Freesat 164 as well, and says
+  it is not on Virgin, Sky Glass or Sky Stream. Five related channels are
+  new: That's TV 2 (Freeview 65, Freely 45), That's Classics (93, 405),
+  your TV (71, 46), Blimey! (86 and 144, Greater Manchester) and
+  TV Warehouse (87 and 459, plus Sky 673 and the +1). Every number was
+  checked against Freeview, Freely, Freesat and Sky listings.

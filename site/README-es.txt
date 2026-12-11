@@ -795,3 +795,10 @@ Diciembre de 2026
   de repetirla: ahora dice «Peacock TV», da la fecha exacta del cierre de
   la app británica (9 de enero de 2024) y añade ITVX a Sky, NOW y Hayu
   como sitios donde aparecen sus series.
+- Rewind TV y That's TV ya estaban en la lista, así que se han revisado y
+  corregido sus números: Rewind TV incluye ya Freesat 164 y dice que no
+  está en Virgin, Sky Glass ni Sky Stream. Cinco canales relacionados son
+  nuevos: That's TV 2 (Freeview 65, Freely 45), That's Classics (93, 405),
+  your TV (71, 46), Blimey! (86 y 144, Gran Mánchester) y TV Warehouse
+  (87 y 459, más Sky 673 y el +1). Cada número se comprobó con listas de
+  Freeview, Freely, Freesat y Sky.
