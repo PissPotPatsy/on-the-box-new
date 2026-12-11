@@ -779,3 +779,7 @@ Diciembre de 2026
 - La guía de práctica de la página de tele en directo tiene ya doce
   canales gratis en vez de ocho: BBC News, ITV2, More4 y 5USA se suman a
   la lista, cada uno con su noche inventada. La introducción dice ya doce.
+- Nueva fila de canal: The CW, junto a las otras cadenas de EE. UU. Dice
+  que no se emite en directo en el Reino Unido, que sus series llegan
+  después a servicios de streaming británicos y que la app gratuita de CW
+  solo funciona en EE. UU.

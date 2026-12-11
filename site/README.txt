@@ -752,3 +752,6 @@ December 2026
 - The practice guide on the Live TV page now has twelve free channels
   rather than eight: BBC News, ITV2, More4 and 5USA join the list, each
   with its own made-up evening. The intro now says twelve.
+- New channel row: The CW, with the other US networks. It says the
+  channel is not carried live in the UK, that its shows turn up later on
+  British streaming services, and that the free CW app works only in the US.
