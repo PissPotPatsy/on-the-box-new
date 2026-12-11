@@ -759,3 +759,6 @@ Diciembre de 2026
   «— gratis», como las demás filas gratis.
 - Babestation en español dice ya «Babestation (Babenation en Sky)», así
   que no queda inglés en el nombre.
+- CBBC, CBeebies, BBC News, TBN UK, Daystar, Revelation y bctv acaban ya
+  con «— gratis», como las demás filas gratis. BBC News dice «YouTube —
+  gratis» en vez de «YouTube (gratis)».

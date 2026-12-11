@@ -733,3 +733,6 @@ December 2026
   "— free", as the other free rows do.
 - Spanish Babestation now reads "Babestation (Babenation en Sky)", so
   no English is left in the name.
+- CBBC, CBeebies, BBC News, TBN UK, Daystar, Revelation and bctv now end
+  with "— free", as the other free rows do. BBC News reads "YouTube — free"
+  in place of "YouTube (free)".
