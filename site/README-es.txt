@@ -733,3 +733,8 @@ Diciembre de 2026
 - El CSV de canales conserva los números de Freely junto a los de Freeview:
   la última columna es ahora «Freeview / Freely» y dice «671 · Freely 742»,
   así que ningún número de Freely se pierde.
+- Cada fila de canal que Freely tiene lleva ya su número de Freely junto al
+  de Freeview, p. ej. «Freeview 9 · Freely 11»: 95 filas, según la lista de
+  canales de freely.co.uk. Donde Freely solo llega al canal por antena, el
+  número dice «solo por antena». El CSV llena con esas filas su columna
+  Freeview / Freely, así que 100 filas llevan ya número en los dos idiomas.

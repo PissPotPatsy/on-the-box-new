@@ -706,3 +706,9 @@ December 2026
 - The channel CSV keeps the Freely numbers next to the Freeview ones: the
   last column is now "Freeview / Freely" and reads "671 · Freely 742", so
   a Freely number is never dropped.
+- Every channel row Freely carries now shows its Freely number beside the
+  Freeview one, e.g. "Freeview 9 · Freely 11": 95 rows, taken from the
+  channel list on freely.co.uk. Where Freely only reaches the channel
+  through an aerial, the number says "(aerial)". The CSV fills its
+  Freeview / Freely column from the same rows, so 100 rows now carry a
+  number there in both languages.
