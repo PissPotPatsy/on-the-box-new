@@ -806,3 +806,10 @@ Diciembre de 2026
   es una web y app de anime gratis con anuncios, hecha por fans y con
   episodios con licencia, y que no tiene número en Freeview ni en Sky.
   Enlaza con la página de vídeos del sitio y con la app de Android.
+
+- Se han comprobado los números de canal fila por fila con las listas de
+  Freeview, Freesat y Sky, y se han corregido los que estaban mal o
+  faltaban. BBC Three ya no dice 24 en Escocia, porque ese número es el de
+  BBC Four allí. BBC Four dice ya 24 en Escocia. 5STAR dice ya Sky 129 en
+  Escocia. La fila de Sky One es ahora Sky Showcase, porque Sky One pasó a
+  llamarse Sky Showcase en 2021; sus números no cambian.

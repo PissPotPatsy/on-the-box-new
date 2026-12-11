@@ -777,3 +777,10 @@ December 2026
   ad-supported anime site and app run by fans with licensed episodes, and
   that it has no Freeview or Sky number. It links to the site's watch page
   and to the Android app.
+
+- Channel numbers checked row by row against the Freeview, Freesat and Sky
+  lists, then fixed where they were wrong or missing. BBC Three no longer
+  says 24 in Scotland, because that number is BBC Four there. BBC Four now
+  says 24 in Scotland. 5STAR now says Sky 129 in Scotland. The Sky One row
+  is now Sky Showcase, because Sky One became Sky Showcase in 2021; its
+  numbers are unchanged.
