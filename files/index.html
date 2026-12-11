@@ -3262,13 +3262,14 @@ document.querySelectorAll('[data-csv]').forEach(btn => {
     const isChan = btn.dataset.csv === 'channels';
     const head = isChan
       ? (lang === 'es'
-        ? ['Canal', 'Dónde verlo', 'Sky', 'Sky Glass/Stream', 'Freeview']
-        : ['Channel', 'Where to watch', 'Sky', 'Sky Glass/Stream', 'Freeview'])
+        ? ['Canal', 'Dónde verlo', 'Sky', 'Sky Glass/Stream', 'Freeview / Freely']
+        : ['Channel', 'Where to watch', 'Sky', 'Sky Glass/Stream', 'Freeview / Freely'])
       : (lang === 'es' ? ['Canal', 'Dónde verlo'] : ['Channel', 'Where to watch']);
     // the numbers sit inside the "where to watch" text, next to their platform.
     // Sky boxes get their own column, Sky Glass and Stream another, so a set
     // of numbers is never mixed up with the other, and a region stays with its
-    // own number: "Sky 130 (131 in Scotland)" keeps both.
+    // own number: "Sky 130 (131 in Scotland)" keeps both. Freely numbers sit
+    // next to the Freeview ones in the same cell, marked with "Freely".
     const WHERE = 'scotland|escocia|england|inglaterra|wales|gales|ni|northern ireland|irlanda del norte|ireland|irlanda|uk|reino unido';
     const REGION = new RegExp('^(?:in|en)?\\s*(?:' + WHERE + ')(?:(?:\\s*[,&]\\s*|\\s+y\\s+)(?:' + WHERE + '))*$', 'i');
     const AND = lang === 'es' ? ' y ' : ' & ';
@@ -3297,11 +3298,12 @@ document.querySelectorAll('[data-csv]').forEach(btn => {
       return bits.map(b => b.nums.join(AND) + (b.region ? ' (' + b.region + ')' : '')).join(', ');
     };
     const nums = w => {
-      const out = { sky: [], glass: [], freeview: [] };
-      const labels = [...w.matchAll(/Sky Glass\/Stream|Sky Glass|Sky Stream|Sky|Freeview/gi)];
+      const out = { sky: [], glass: [], freeview: [], freely: [] };
+      const labels = [...w.matchAll(/Sky Glass\/Stream|Sky Glass|Sky Stream|Sky|Freeview|Freely/gi)];
       labels.forEach((m, i) => {
         const like = m[0].toLowerCase();
-        const key = like === 'sky' ? 'sky' : like === 'freeview' ? 'freeview' : 'glass';
+        const key = like === 'sky' ? 'sky' : like === 'freeview' ? 'freeview'
+          : like === 'freely' ? 'freely' : 'glass';
         const rest = w.slice(m.index + m[0].length,
           i + 1 < labels.length ? labels[i + 1].index : w.length).split('\u00b7')[0];
         // only the run of numbers at the front belongs to this platform, so
@@ -3326,7 +3328,9 @@ document.querySelectorAll('[data-csv]').forEach(btn => {
       const where = row.querySelector('.where').textContent.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
       if (isChan && CSV_SKIP.test(name)) return;
       const cells = isChan
-        ? (n => [name, short(where), show(n.sky) || '—', show(n.glass) || '—', show(n.freeview) || '—'])(nums(where))
+        ? (n => [name, short(where), show(n.sky) || '—', show(n.glass) || '—',
+            [n.freeview.length ? show(n.freeview) : '',
+              n.freely.length ? 'Freely ' + show(n.freely) : ''].filter(Boolean).join(' · ') || '—'])(nums(where))
         : [name, where];
       lines.push(cells.map(cell).join(','));
     });

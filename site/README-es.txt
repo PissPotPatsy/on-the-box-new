@@ -730,3 +730,6 @@ Diciembre de 2026
 - El CSV de canales tiene ahora una columna Sky y otra Sky Glass/Stream,
   así que los números del deco y los de Glass y Stream no se mezclan, y
   cada número regional conserva su zona, p. ej. «131, 132 (Escocia)».
+- El CSV de canales conserva los números de Freely junto a los de Freeview:
+  la última columna es ahora «Freeview / Freely» y dice «671 · Freely 742»,
+  así que ningún número de Freely se pierde.

@@ -703,3 +703,6 @@ December 2026
 - The channel CSV now has a Sky column and a Sky Glass/Stream column, so
   the box numbers and the Glass and Stream numbers stay apart, and every
   regional number keeps its area, e.g. "131, 132 (Scotland)".
+- The channel CSV keeps the Freely numbers next to the Freeview ones: the
+  last column is now "Freeview / Freely" and reads "671 · Freely 742", so
+  a Freely number is never dropped.
