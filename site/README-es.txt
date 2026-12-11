@@ -768,3 +768,8 @@ Diciembre de 2026
   gratis». Las filas que solo son gratis parte del día, o solo en algunas
   plataformas, mantienen esa nota después de la etiqueta, porque un «— gratis»
   a secas sería falso.
+- Novedad en la página de tele en directo: una guía de práctica. Un control
+  va de las 18:00 a medianoche y ocho canales gratis muestran un programa
+  inventado para esa hora; al elegir un canal se ve toda su noche. El
+  apartado dice claramente que es un ejemplo, que no se reproduce nada y
+  que la programación real de esta noche está en la guía de arriba.

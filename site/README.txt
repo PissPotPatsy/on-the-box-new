@@ -741,3 +741,8 @@ December 2026
   the six shopping rows read "shopping channel — free". Rows that are free
   only for part of the day, or only on some platforms, keep that note after
   the tag, because a bare "— free" would be wrong there.
+- New on the Live TV page: a practice guide. A slider runs from 18:00 to
+  midnight, and eight free channels show an invented programme for that
+  time; pick a channel to see its whole evening. The section says plainly
+  that it is a sample, that no video plays, and that tonight's real
+  listings are in the TV guide above it.
