@@ -797,3 +797,9 @@ December 2026
   Freeview or Sky number, and tells the reader to use it at their own risk.
   It has no Play Store link, because there is no phone app. The note under
   the lists now names it as the one exception to "no pirate streams".
+
+- The printable guides were rebuilt from the new list: the two-column
+  PDFs, the one-column phone PDFs and the two HTML pages, in English and
+  Spanish. They now include Movy and carry a checked date of 11 December
+  2026. The site no longer says the print PDF is four pages, because it
+  now runs to five.

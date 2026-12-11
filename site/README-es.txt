@@ -828,3 +828,9 @@ Diciembre de 2026
   que se use bajo la propia responsabilidad. No tiene enlace a Play Store,
   porque no hay app para el móvil. La nota de debajo de las listas la nombra
   ahora como la única excepción a «sin streams pirata».
+
+- Se han rehecho las guías para imprimir con la lista nueva: los PDF a dos
+  columnas, los PDF de una columna para el móvil y las dos páginas HTML, en
+  inglés y en español. Ya incluyen Movy y llevan fecha de comprobación del
+  11 de diciembre de 2026. La web ya no dice que el PDF de imprenta tenga
+  cuatro páginas, porque ahora tiene cinco.
