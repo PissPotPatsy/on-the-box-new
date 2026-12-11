@@ -755,3 +755,6 @@ December 2026
 - New channel row: The CW, with the other US networks. It says the
   channel is not carried live in the UK, that its shows turn up later on
   British streaming services, and that the free CW app works only in the US.
+- New channel row: AMC. It says the channel closed in the UK on
+  28 September 2023, that AMC's UK arm now runs True Crime, Legend,
+  Acorn TV and Shudder, and that AMC+ works only in the US.

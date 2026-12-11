@@ -783,3 +783,6 @@ Diciembre de 2026
   que no se emite en directo en el Reino Unido, que sus series llegan
   después a servicios de streaming británicos y que la app gratuita de CW
   solo funciona en EE. UU.
+- Nueva fila de canal: AMC. Dice que el canal cerró en el Reino Unido el
+  28 de septiembre de 2023, que la rama británica de AMC gestiona ahora
+  True Crime, Legend, Acorn TV y Shudder, y que AMC+ solo funciona en EE. UU.
