@@ -813,3 +813,10 @@ Diciembre de 2026
   BBC Four allí. BBC Four dice ya 24 en Escocia. 5STAR dice ya Sky 129 en
   Escocia. La fila de Sky One es ahora Sky Showcase, porque Sky One pasó a
   llamarse Sky Showcase en 2021; sus números no cambian.
+
+- Nueva fila: BCVHS TV. No es un canal de emisión: bcvhs.tv emite 56 canales
+  gratis de tele antigua de EE. UU., grabada de la emisión con sus anuncios
+  originales, desde Internet Archive. La fila dice que el horario es el del
+  Pacífico de EE. UU. y que no tiene número en Freeview ni en Sky. Enlaza con
+  la web; la app de Fire TV se instala aparte, así que la fila no tiene
+  enlace a Play Store.

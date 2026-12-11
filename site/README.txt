@@ -784,3 +784,9 @@ December 2026
   says 24 in Scotland. 5STAR now says Sky 129 in Scotland. The Sky One row
   is now Sky Showcase, because Sky One became Sky Showcase in 2021; its
   numbers are unchanged.
+
+- New row: BCVHS TV. It is not a broadcast channel: bcvhs.tv plays 56 free
+  channels of old American TV, taped off air with the original adverts, from
+  the Internet Archive. The row says the times are US Pacific, and that it
+  has no Freeview or Sky number. It links to the site; the Fire TV app
+  installs by side-load, so the row has no Play Store link.
