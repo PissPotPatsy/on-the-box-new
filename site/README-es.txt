@@ -776,3 +776,6 @@ Diciembre de 2026
 - Las tres filas de música que decían «en abierto en Sky Q» acaban ya con
   «— gratis»: NOW 70s / NOW 80s, NOW 90s & 00s / NOW Rock y Clubland TV.
   Las notas de Samsung TV Plus y de NOW XMAS van antes de la etiqueta.
+- La guía de práctica de la página de tele en directo tiene ya doce
+  canales gratis en vez de ocho: BBC News, ITV2, More4 y 5USA se suman a
+  la lista, cada uno con su noche inventada. La introducción dice ya doce.

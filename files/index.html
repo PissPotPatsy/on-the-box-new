@@ -1035,7 +1035,7 @@
       <div class="guide" id="guide"></div>
 
       <h2 class="section-title" data-i18n="simTitle">Practice guide: try the listings</h2>
-      <p class="section-sub" data-i18n="simSub">A make-believe evening on eight free channels, so you can see how a guide reads: the times, the blocks, the channel names. No video plays here, and this is not tonight's telly — the real listings are in the TV guide above.</p>
+      <p class="section-sub" data-i18n="simSub">A make-believe evening on twelve free channels, so you can see how a guide reads: the times, the blocks, the channel names. No video plays here, and this is not tonight's telly — the real listings are in the TV guide above.</p>
       <div class="sim">
         <div class="sim-top">
           <span class="sim-clock" id="simClock">20:00</span>
@@ -1900,6 +1900,15 @@ const SIM = [
     ["21:00","Documentary: the 1980s","Documental: los años 80"],
     ["22:00","Late debate","Debate de noche"],
     ["23:00","Comedy: stand-up hour","Comedia: hora de monólogos"]]},
+  {n:"BBC News", ch:"Freeview 231 · iPlayer", p:[
+    ["18:00","News hour","Hora de noticias"],
+    ["19:00","World news","Noticias del mundo"],
+    ["19:30","Business report","Informe económico"],
+    ["20:00","News hour","Hora de noticias"],
+    ["21:00","The interview","La entrevista"],
+    ["21:30","World news","Noticias del mundo"],
+    ["22:00","News hour","Hora de noticias"],
+    ["23:00","Late bulletin","Boletín de noche"]]},
   {n:"ITV1", ch:"Freeview 3 · ITVX", p:[
     ["18:00","Regional news","Noticias regionales"],
     ["18:30","Evening news","Noticias de la tarde"],
@@ -1909,6 +1918,13 @@ const SIM = [
     ["21:00","Drama: series 2, part 3","Serie: temporada 2, parte 3"],
     ["22:00","News at ten","Noticias de las diez"],
     ["22:30","Film: action night","Película: noche de acción"]]},
+  {n:"ITV2", ch:"Freeview 6 · ITVX", p:[
+    ["18:00","Comedy: the rewind","Comedia: rebobinado"],
+    ["19:00","Film: family favourite","Película: favorita familiar"],
+    ["21:00","Drama: the group","Serie: el grupo"],
+    ["22:00","Comedy: new episode","Comedia: episodio nuevo"],
+    ["22:30","Reality: the villa","Reality: la villa"],
+    ["23:30","Comedy: late repeat","Comedia: repetición de noche"]]},
   {n:"Channel 4", ch:"Freeview 4 · Channel 4 app", p:[
     ["18:00","Quiz: quickfire","Concurso: fuego rápido"],
     ["18:30","News: the day","Noticias: el día"],
@@ -1917,6 +1933,13 @@ const SIM = [
     ["21:00","Drama: the firm","Serie: el bufete"],
     ["22:00","Comedy: panel show","Comedia: mesa redonda"],
     ["23:00","Late: stand-up","Noche: monólogos"]]},
+  {n:"More4", ch:"Freeview 18 · Channel 4 app", p:[
+    ["18:00","Property: the build","Casas: la obra"],
+    ["19:00","Current affairs: the week","Actualidad: la semana"],
+    ["20:00","Documentary: the great trains","Documental: los grandes trenes"],
+    ["21:00","Drama: the coastguard","Serie: el salvamento"],
+    ["22:00","Documentary: the 1990s","Documental: los años 90"],
+    ["23:00","Late: the archive","Noche: el archivo"]]},
   {n:"Channel 5", ch:"Freeview 5 · 5 app", p:[
     ["18:00","News: five tonight","Noticias: cinco esta noche"],
     ["19:00","Documentary: the motorway","Documental: la autopista"],
@@ -1924,6 +1947,12 @@ const SIM = [
     ["21:00","Drama: the harbour","Serie: el puerto"],
     ["22:00","Film: thriller night","Película: noche de suspense"],
     ["23:45","Late: reality repeat","Noche: repetición de realities"]]},
+  {n:"5USA", ch:"Freeview 21 · 5 app", p:[
+    ["18:00","Crime: the unit","Crimen: la unidad"],
+    ["19:00","Crime: two episodes","Crimen: dos episodios"],
+    ["20:00","Film: action","Película: acción"],
+    ["22:00","Crime: the late case","Crimen: el caso de noche"],
+    ["23:00","Crime: late repeat","Crimen: repetición"]]},
   {n:"E4", ch:"Freeview 13 · Channel 4 app", p:[
     ["18:00","Comedy: American repeat","Comedia: repetición americana"],
     ["19:00","Comedy: two episodes","Comedia: dos episodios"],
@@ -2643,7 +2672,7 @@ const LANG = {
     guideWeb: 'In the browser',
     guideWebSub: 'Opens as a web page — one column on a phone, two on a computer.',
     simTitle: 'Practice guide: try the listings',
-    simSub: 'A make-believe evening on eight free channels, so you can see how a guide reads: the times, the blocks, the channel names. No video plays here, and this is not tonight\'s telly — the real listings are in the TV guide above.',
+    simSub: 'A make-believe evening on twelve free channels, so you can see how a guide reads: the times, the blocks, the channel names. No video plays here, and this is not tonight\'s telly — the real listings are in the TV guide above.',
     simSample: 'Sample',
     simHint: 'Move the slider, then pick a channel.',
     simEvening: 'The whole evening on',
@@ -2763,7 +2792,7 @@ const LANG = {
     guideWeb: 'En el navegador',
     guideWebSub: 'Se abre como una web: una columna en el móvil y dos en el ordenador.',
     simTitle: 'Guía de práctica: prueba la parrilla',
-    simSub: 'Una noche inventada en ocho canales gratis, para que veas cómo se lee una guía: las horas, los bloques y los nombres de los canales. Aquí no se reproduce nada y no es la tele de esta noche: la programación real está en la guía de arriba.',
+    simSub: 'Una noche inventada en doce canales gratis, para que veas cómo se lee una guía: las horas, los bloques y los nombres de los canales. Aquí no se reproduce nada y no es la tele de esta noche: la programación real está en la guía de arriba.',
     simSample: 'Ejemplo',
     simHint: 'Mueve el control y elige un canal.',
     simEvening: 'Toda la noche en',

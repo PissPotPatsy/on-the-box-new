@@ -749,3 +749,6 @@ December 2026
 - The three music rows that said "free-to-air on Sky Q" now end with
   "— free": NOW 70s / NOW 80s, NOW 90s & 00s / NOW Rock and Clubland TV.
   The Samsung TV Plus note and the NOW XMAS note come before the tag.
+- The practice guide on the Live TV page now has twelve free channels
+  rather than eight: BBC News, ITV2, More4 and 5USA join the list, each
+  with its own made-up evening. The intro now says twelve.
