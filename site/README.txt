@@ -716,3 +716,5 @@ December 2026
   205 (streamed) · Freely 353 (aerial)", the That's TV row says "aerial"
   once, and the NHK World Japan and SonLife rows put their Freely number
   beside the Freeview one instead of after the note.
+- Legend now shows its Freely number, 38.
+- The Great! Player row no longer says aerial and streamed on one line.

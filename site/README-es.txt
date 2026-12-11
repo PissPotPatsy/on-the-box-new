@@ -742,3 +742,5 @@ Diciembre de 2026
   (en streaming) · Freely 353 (solo por antena)», la de That's TV solo dice
   «antena» una vez, y las de NHK World Japan y SonLife llevan el número de
   Freely junto al de Freeview en vez de tras la nota.
+- Legend ya muestra su número de Freely: el 38.
+- La fila de Great! Player ya no dice «solo por antena» y streaming a la vez.
