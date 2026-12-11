@@ -773,3 +773,7 @@ December 2026
   your TV (71, 46), Blimey! (86 and 144, Greater Manchester) and
   TV Warehouse (87 and 459, plus Sky 673 and the +1). Every number was
   checked against Freeview, Freely, Freesat and Sky listings.
+- New row: Anime-Planet. It is not a TV channel: the row says it is a free,
+  ad-supported anime site and app run by fans with licensed episodes, and
+  that it has no Freeview or Sky number. It links to the site's watch page
+  and to the Android app.

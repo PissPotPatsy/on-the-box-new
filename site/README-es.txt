@@ -802,3 +802,7 @@ Diciembre de 2026
   your TV (71, 46), Blimey! (86 y 144, Gran Mánchester) y TV Warehouse
   (87 y 459, más Sky 673 y el +1). Cada número se comprobó con listas de
   Freeview, Freely, Freesat y Sky.
+- Nueva fila: Anime-Planet. No es un canal de televisión: la fila dice que
+  es una web y app de anime gratis con anuncios, hecha por fans y con
+  episodios con licencia, y que no tiene número en Freeview ni en Sky.
+  Enlaza con la página de vídeos del sitio y con la app de Android.
