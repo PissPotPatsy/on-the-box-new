@@ -718,3 +718,14 @@ December 2026
   beside the Freeview one instead of after the note.
 - Legend now shows its Freely number, 38.
 - The Great! Player row no longer says aerial and streamed on one line.
+- Seven rows that named a Freely number but no Freeview number now name
+  both: BBC One 1, BBC Two 2, ITV1 3, ITV2 6, Channel 4 4 (7 in Wales),
+  E4 13 and Film4 14.
+- S4C (rest of the UK) now puts "Freely 63" first, as the other rows do.
+- Great! Mystery now reads "Freeview 50 (5am-3am)", so the time no longer
+  looks part of the number.
+- Three adult rows now give each number its own word: Xpanded TV reads
+  "Freeview 671 (aerial) · Freely 742 (aerial)", not "aerial only" over
+  both numbers. Babestation and SmileTV3 read the same way.
+- Spanish channel names with an English note in brackets now give the note
+  in Spanish, e.g. "S4C (resto del Reino Unido)".

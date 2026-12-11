@@ -744,3 +744,14 @@ Diciembre de 2026
   Freely junto al de Freeview en vez de tras la nota.
 - Legend ya muestra su número de Freely: el 38.
 - La fila de Great! Player ya no dice «solo por antena» y streaming a la vez.
+- Siete filas que daban número de Freely pero no de Freeview dan ya los dos:
+  BBC One 1, BBC Two 2, ITV1 3, ITV2 6, Channel 4 4 (7 en Gales), E4 13 y
+  Film4 14.
+- S4C (resto del Reino Unido) pone ya «Freely 63» delante, como las demás.
+- Great! Mystery dice ya «Freeview 50 (de 5:00 a 3:00)», así que la hora no
+  parece parte del número.
+- Tres filas para adultos dan ya a cada número su palabra: Xpanded TV dice
+  «Freeview 671 (solo por antena) · Freely 742 (solo por antena)», y no
+  «solo por antena» para los dos números. Babestation y SmileTV3 igual.
+- Los nombres en español con una nota en inglés la dicen ya en español, p.
+  ej. «S4C (resto del Reino Unido)».
