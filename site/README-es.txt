@@ -762,3 +762,9 @@ Diciembre de 2026
 - CBBC, CBeebies, BBC News, TBN UK, Daystar, Revelation y bctv acaban ya
   con «— gratis», como las demás filas gratis. BBC News dice «YouTube —
   gratis» en vez de «YouTube (gratis)».
+- Todas las filas gratis acaban ya con «— gratis»: 44 filas cambiadas. Las
+  notas sobre una zona, un número más o una plataforma que falta van ahora
+  antes de la etiqueta, y las seis filas de compras dicen «canal de compras —
+  gratis». Las filas que solo son gratis parte del día, o solo en algunas
+  plataformas, mantienen esa nota después de la etiqueta, porque un «— gratis»
+  a secas sería falso.

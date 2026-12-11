@@ -736,3 +736,8 @@ December 2026
 - CBBC, CBeebies, BBC News, TBN UK, Daystar, Revelation and bctv now end
   with "— free", as the other free rows do. BBC News reads "YouTube — free"
   in place of "YouTube (free)".
+- Every free row now ends with "— free": 44 rows changed. Notes about a
+  region, an extra number or a missing platform now come before the tag, and
+  the six shopping rows read "shopping channel — free". Rows that are free
+  only for part of the day, or only on some platforms, keep that note after
+  the tag, because a bare "— free" would be wrong there.
