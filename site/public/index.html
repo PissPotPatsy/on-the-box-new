@@ -1095,7 +1095,7 @@
   </main>
 
   <div class="note" data-i18n="note1">
-    <strong>How this works:</strong> UK rights shift about like a delayed train — HBO now has its own app here, HBO Max, though its shows still turn up on Sky and NOW too, and the free broadcasters rotate their shelves monthly. A green chip means it's free there — BBC iPlayer, ITVX, Channel 4, 5, or an ad-supported service such as Tubi, Pluto TV, Plex or YouTube. Those ad-supported catalogues rotate constantly, so treat free as “right now”. Each card's link opens live UK listings, so you get the real answer rather than a stale one. Everything here points at the services themselves: no dodgy streams, no mirror sites.
+    <strong>How this works:</strong> UK rights shift about like a delayed train — HBO now has its own app here, HBO Max, though its shows still turn up on Sky and NOW too, and the free broadcasters rotate their shelves monthly. A green chip means it's free there — BBC iPlayer, ITVX, Channel 4, 5, or an ad-supported service such as Tubi, Pluto TV, Plex or YouTube. Those ad-supported catalogues rotate constantly, so treat free as “right now”. Each card's link opens live UK listings, so you get the real answer rather than a stale one. Everything here points at the services themselves: no dodgy streams, no mirror sites — apart from Movy, which the row marks as unlicensed.
   </div>
   <div class="note" data-i18n="note2">
     <strong>One UK quirk:</strong> a TV licence is legally required to watch live telly on any channel, or to use iPlayer at all. Watching on demand on ITVX, Channel 4, 5, Netflix and the rest doesn't need one. Prices are in pounds and include VAT, as you'd expect.
@@ -2013,6 +2013,7 @@ const WATCH = {
   primehall: ['https://www.amazon.co.uk/gp/video/offers/?benefitId=hallmarkuk', 'Prime Video'],
   animeplanet: ['https://www.anime-planet.com/anime/watch-online', 'Anime-Planet'],
   bcvhs:   ['https://bcvhs.tv/', 'BCVHS TV'],
+  movy:    ['https://movy.sx/', 'Movy'],
   rte:     ['https://www.rte.ie/player/',            'RTÉ Player'],
   tg4:     ['https://www.tg4.ie/',                   'TG4'],
   cula4:   ['https://cula4.com/',                    'Cúla4'],
@@ -2086,7 +2087,7 @@ const LIVE_KEYS = new Set(['bbcone','bbcthree','cbbc','parl','alba','bbcscot','b
 // apps whose Android lookup name is null but whose button still needs a name
 const APP_NAMES = {stvp: 'Samsung TV Plus'};
 // apps that live on one kind of box only, so a Play Store search finds nothing
-const NO_ANDROID = new Set(['playlet', 'bcvhs']);
+const NO_ANDROID = new Set(['playlet', 'bcvhs', 'movy']);
 
 const CHANNELS = [
   ["BBC One", "BBC iPlayer (free) · Freeview 1 · Freely 1 · Sky · Virgin — free", 'bbcone'],
@@ -2151,6 +2152,7 @@ const CHANNELS = [
   ["Hallmark Channel (Hallmark TV)", "no UK channel on Freeview, Sky or Virgin — the films and series come through the Hallmark TV add-on on Prime Video, £4.49/mo after a 7-day trial; Hallmark+ is US only", 'primehall'],
   ["Anime-Planet (anime streaming)", "anime-planet.com · a free, ad-supported anime site and app run by fans, with legal, licensed episodes · not a live channel, so it has no Freeview or Sky number", 'animeplanet'],
   ["BCVHS TV", "bcvhs.tv · 56 free channels of old American TV taped off air, adverts and all, played from the Internet Archive · times are US Pacific · a website and a Fire TV app, not a broadcast channel, so it has no Freeview or Sky number", 'bcvhs'],
+  ["Movy (movy.sx)", "movy.sx · an unlicensed streaming site: films, TV and anime, free and with no account, but the rights holders have not agreed to it and some films are still in the cinema · a website only, so it has no Freeview or Sky number · use it at your own risk", 'movy'],
   ["Apple TV (Apple Originals)", "Apple TV app · Android, Apple devices, smart TVs and Sky · no adverts", 'apple'],
   ["Disney+ (Disney, Pixar, Marvel, Star Wars)", "Disney+ app · smart TVs, phones, Sky and Virgin · Star for grown-up drama", 'disney'],
   ["Hulu", "not a UK service — its shows stream on Disney+ here, on the Star shelf", 'disney'],
@@ -2382,6 +2384,7 @@ const CH_ES = [
   "no hay canal de Hallmark en Freeview, Sky ni Virgin: las películas y series llegan por el canal adicional Hallmark TV en Prime Video, 4,49 £/mes tras 7 días de prueba; Hallmark+ solo funciona en EE. UU.",
   "anime-planet.com · web y app de anime gratis con anuncios, hecha por fans, con episodios legales y con licencia · no es un canal en directo, así que no tiene número en Freeview ni en Sky",
   "bcvhs.tv · 56 canales gratis de tele antigua de EE. UU. grabada de la emisión, con sus anuncios, desde Internet Archive · horario del Pacífico de EE. UU. · web y app para Fire TV; no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
+  "movy.sx · una web de emisión sin licencia: películas, series y anime gratis y sin cuenta, pero sin el permiso de los titulares de los derechos y con películas que aún están en el cine · solo web, así que no tiene número en Freeview ni en Sky · úsala bajo tu responsabilidad",
   "App de Apple TV · Android, dispositivos Apple, teles inteligentes y Sky · sin anuncios",
   "App de Disney+ · teles inteligentes, móviles, Sky y Virgin · Star, para series de adultos",
   "no es un servicio británico: sus series se ven aquí en Disney+, en el apartado Star",
@@ -2554,16 +2557,16 @@ const CH_NAME_ES = {
   56: "Shudder (terror y suspense)",
   57: "Warhammer TV (animaciones e historias de Warhammer)",
   58: "Playlet (YouTube sin anuncios)",
-  62: "Apple TV (originales de Apple)",
-  67: "Netflix (originales y películas)",
-  68: "Prime Video (originales y películas de Amazon)",
-  93: "Great! Christmas (antes Great! Romance)",
-  174: "Noticias locales",
-  176: "CNBC (el canal de negocios de NBC)",
-  193: "NBC 6 (Miami)",
-  196: "Radio y pódcast",
-  197: "EWTN católico",
-  215: "Babestation (Babenation en Sky)"
+  63: "Apple TV (originales de Apple)",
+  68: "Netflix (originales y películas)",
+  69: "Prime Video (originales y películas de Amazon)",
+  94: "Great! Christmas (antes Great! Romance)",
+  175: "Noticias locales",
+  177: "CNBC (el canal de negocios de NBC)",
+  194: "NBC 6 (Miami)",
+  197: "Radio y pódcast",
+  198: "EWTN católico",
+  216: "Babestation (Babenation en Sky)"
 };
 
 const MUSIC_NAME_ES = {};
@@ -2711,7 +2714,7 @@ const LANG = {
     dlHow: 'How it works',
     musicTitle: 'Music and music videos',
     musicSub: 'The Box channels — 4Music, Kiss, Kerrang! — shut in 2024, so the videos moved. These are the music channels still running. All are free: on Sky Q the NOW channels are free-to-air, while Stream and Glass need Sky Essential. Spotify at the bottom is the streaming service rather than a channel — free with adverts, £12.99 for Premium.',
-    note1: '<strong>How this works:</strong> UK rights shift about like a delayed train — HBO now has its own app here, HBO Max, though its shows still turn up on Sky and NOW too, and the free broadcasters rotate their shelves monthly. A green chip means it\'s free there — BBC iPlayer, ITVX, Channel 4, 5, or an ad-supported service such as Tubi, Pluto TV, Plex or YouTube. Those ad-supported catalogues rotate constantly, so treat free as “right now”. Each card\'s link opens live UK listings, so you get the real answer rather than a stale one. Everything here points at the services themselves: no dodgy streams, no mirror sites.',
+    note1: '<strong>How this works:</strong> UK rights shift about like a delayed train — HBO now has its own app here, HBO Max, though its shows still turn up on Sky and NOW too, and the free broadcasters rotate their shelves monthly. A green chip means it\'s free there — BBC iPlayer, ITVX, Channel 4, 5, or an ad-supported service such as Tubi, Pluto TV, Plex or YouTube. Those ad-supported catalogues rotate constantly, so treat free as “right now”. Each card\'s link opens live UK listings, so you get the real answer rather than a stale one. Everything here points at the services themselves: no dodgy streams, no mirror sites — apart from Movy, which the row marks as unlicensed.',
     note2: '<strong>One UK quirk:</strong> a TV licence is legally required to watch live telly on any channel, or to use iPlayer at all. Watching on demand on ITVX, Channel 4, 5, Netflix and the rest doesn\'t need one. Prices are in pounds and include VAT, as you\'d expect.',
     noteAdult: '<strong>Adult channels:</strong> Sky satellite, Virgin and the aerial services carry adult channels, high in the numbers; Sky Glass and Sky Stream carry none. Lock them down:<ul><li><b>Sky</b> — Settings, then Parental, entered with your Sky TV PIN: Family setting hides the adult channels and puts a PIN on 18-rated shows.</li><li><b>Virgin TV</b> — Settings, then Parental Controls, with your four-digit PIN (1234 when the box was installed, so change it). The newer boxes lock the adult channels with it, and on the older ones you pick Hide Adult Channels.</li><li><b>Freeview and Freely</b> — neither has a PIN of its own, so hide the adult channels with the parental lock on your box or TV, and set it again after every retune.</li><li><b>Any smart TV</b> — choose the PIN yourself, not with the children in the room, and keep it to yourself.</li></ul>',
     note3: '<strong>Parental controls, in brief:</strong> every big service gives you the same two things — a four-digit PIN and an age ceiling. Mostly they are set per device or per profile, so do it on every screen the kids watch on.<ul><li><b>BBC iPlayer</b> — “Parental controls” at the foot of the home page: turn on the PG Lock and choose a 4-digit PIN. It is per device, so a browser PIN does not cover the TV app. “Add child” creates a kids profile.</li><li><b>Netflix</b> — a maturity rating on each profile, plus a profile-lock PIN on the grown-up ones, so nobody can just switch across.</li><li><b>Prime Video</b> — Settings, then Permissions: create the Account PIN, then switch the viewing and purchase restrictions on. The PIN on its own blocks nothing.</li><li><b>Sky</b> — Settings, then Parental, entered with your Sky TV PIN: “Family setting” puts a PIN on pre-watershed 12, 15 and 18 shows and on purchases, and hides the adult channels. Sky Glass and Sky Stream carry no adult channels at all.</li><li><b>Freeview &amp; Freely</b> — neither has a PIN of its own: you hide or block the adult channels in the parental lock on your box, TV or streaming device, and on Freeview you have to set it again after every retune.</li><li><b>Disney+</b> — Junior Mode, or a content rating on each profile, with a PIN on the adult profiles.</li><li><b>HBO Max</b> — a Kids profile with a ratings ceiling (U, PG, 12, 15 or 18), a Profile PIN on the adult profiles, and Kid‑Proof Exit so they cannot wander out of the kids one.</li><li><b>NOW</b> — ratings and a profile PIN on each profile (its payment PIN is separate).</li><li><b>ITVX</b> — a kids profile plus a PIN on your main profile, and that PIN carries over to every supported device — though profiles only exist on some devices, so check yours.</li><li><b>Channel 4</b> — a 16+ or 18+ PIN, which has to be set on each device separately.</li></ul>',
@@ -2831,7 +2834,7 @@ const LANG = {
     dlHow: 'Cómo funciona',
     musicTitle: 'Música y videoclips',
     musicSub: 'Los canales Box — 4Music, Kiss, Kerrang! — cerraron en 2024, así que los videoclips se mudaron. Estos son los canales de música que siguen. Todos son gratis: en Sky Q los canales NOW se ven sin suscripción, mientras que Stream y Glass necesitan Sky Essential. Spotify, al final, es el servicio de streaming más que un canal: gratis con anuncios, 12,99 £ para Premium.',
-    note1: '<strong>Cómo funciona:</strong> los derechos en el Reino Unido cambian como un tren con retraso — las series de HBO ya tienen su propia app, HBO Max, aunque también aparecen en Sky y NOW, y las cadenas gratuitas renuevan su catálogo cada mes. Una etiqueta verde significa que es gratis ahí — BBC iPlayer, ITVX, Channel 4, 5 o un servicio con anuncios como Tubi, Pluto TV, Plex o YouTube. Esos catálogos con anuncios rotan sin parar, así que toma «gratis» como «ahora mismo». El enlace de cada ficha abre la disponibilidad real en el Reino Unido, para que tengas la respuesta de verdad y no una desfasada. Todo apunta a los propios servicios: sin streams pirata ni webs espejo.',
+    note1: '<strong>Cómo funciona:</strong> los derechos en el Reino Unido cambian como un tren con retraso — las series de HBO ya tienen su propia app, HBO Max, aunque también aparecen en Sky y NOW, y las cadenas gratuitas renuevan su catálogo cada mes. Una etiqueta verde significa que es gratis ahí — BBC iPlayer, ITVX, Channel 4, 5 o un servicio con anuncios como Tubi, Pluto TV, Plex o YouTube. Esos catálogos con anuncios rotan sin parar, así que toma «gratis» como «ahora mismo». El enlace de cada ficha abre la disponibilidad real en el Reino Unido, para que tengas la respuesta de verdad y no una desfasada. Todo apunta a los propios servicios: sin streams pirata ni webs espejo, salvo Movy, que la fila marca como sin licencia.',
     note2: '<strong>Una rareza británica:</strong> la licencia de televisión es obligatoria por ley para ver tele en directo en cualquier canal, o para usar iPlayer. Ver contenido a la carta en ITVX, Channel 4, 5, Netflix y los demás no la necesita. Los precios están en libras e incluyen IVA, como cabe esperar.',
     noteAdult: '<strong>Canales para adultos:</strong> el satélite de Sky, Virgin y los canales por antena llevan canales para adultos, en los números altos; Sky Glass y Sky Stream no llevan ninguno. Ciérralos:<ul><li><b>Sky</b> — Ajustes y luego Control parental, con tu PIN de Sky TV: el ajuste Familiar oculta los canales para adultos y pide PIN en los programas 18.</li><li><b>Virgin TV</b> — Ajustes y luego Control parental, con tu PIN de cuatro cifras (1234 al instalar el decodificador, cámbialo). Los equipos nuevos bloquean los canales para adultos con él; en los antiguos eliges Ocultar canales para adultos.</li><li><b>Freeview y Freely</b> — no tienen PIN propio: oculta los canales para adultos con el bloqueo parental del decodificador o de la tele, y vuelve a ponerlo tras cada resintonización.</li><li><b>Cualquier tele inteligente</b> — elige el PIN tú, sin los niños delante, y no lo compartas.</li></ul>',
     note3: '<strong>Control parental, en resumen:</strong> todos los servicios grandes te dan lo mismo: un PIN de cuatro dígitos y un límite de edad. Casi siempre van por dispositivo o por perfil, así que actívalos en todas las pantallas donde ven los niños.<ul><li><b>BBC iPlayer</b> — la opción de control parental al final de la portada: activa el PG Lock y elige un PIN de 4 dígitos. Va por dispositivo, así que el PIN del navegador no cubre la app de la tele. “Add child” crea un perfil infantil.</li><li><b>Netflix</b> — clasificación por edades en cada perfil y un PIN de bloqueo en los de adultos, para que nadie pueda cambiarse sin más.</li><li><b>Prime Video</b> — Ajustes y luego Permisos: crea el PIN de la cuenta y después activa las restricciones de reproducción y de compra. El PIN solo no bloquea nada.</li><li><b>Sky</b> — Ajustes y luego Parental, con tu PIN de Sky TV: “Family setting” pone PIN a los programas 12, 15 y 18 antes del horario protegido y a las compras, y esconde los canales para adultos. Sky Glass y Sky Stream no tienen canales para adultos.</li><li><b>Freeview y Freely</b> — ninguno tiene un PIN propio: los canales para adultos se esconden o se bloquean en el control parental del descodificador, la tele o el aparato de streaming, y en Freeview hay que volver a ponerlo tras cada resintonización.</li><li><b>Disney+</b> — Modo Junior, o una clasificación por edades en cada perfil, con PIN en los perfiles de adultos.</li><li><b>HBO Max</b> — perfil infantil con tope de edad (U, PG, 12, 15 o 18), PIN en los perfiles de adultos y «Kid‑Proof Exit» para que no se salgan del infantil.</li><li><b>NOW</b> — clasificaciones y PIN por perfil (el PIN de pago es aparte).</li><li><b>ITVX</b> — perfil infantil y un PIN en el perfil principal, que se mantiene en todos los dispositivos compatibles, aunque los perfiles solo existen en algunos aparatos, así que comprueba el tuyo.</li><li><b>Channel 4</b> — un PIN 16+ o 18+, que hay que poner en cada dispositivo por separado.</li></ul>',

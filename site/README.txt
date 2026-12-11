@@ -790,3 +790,10 @@ December 2026
   the Internet Archive. The row says the times are US Pacific, and that it
   has no Freeview or Sky number. It links to the site; the Fire TV app
   installs by side-load, so the row has no Play Store link.
+
+- New row: Movy (movy.sx). It is not a licensed service: it plays films, TV
+  and anime without the rights holders' agreement, and some films are still
+  in the cinema. The row says so first, says it is a website only with no
+  Freeview or Sky number, and tells the reader to use it at their own risk.
+  It has no Play Store link, because there is no phone app. The note under
+  the lists now names it as the one exception to "no pirate streams".

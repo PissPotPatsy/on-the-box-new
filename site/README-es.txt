@@ -820,3 +820,11 @@ Diciembre de 2026
   Pacífico de EE. UU. y que no tiene número en Freeview ni en Sky. Enlaza con
   la web; la app de Fire TV se instala aparte, así que la fila no tiene
   enlace a Play Store.
+
+- Nueva fila: Movy (movy.sx). No es un servicio con licencia: emite
+  películas, series y anime sin el permiso de los titulares de los derechos,
+  y algunas películas siguen en el cine. La fila lo dice primero, dice que
+  solo es una web y que no tiene número en Freeview ni en Sky, y avisa de
+  que se use bajo la propia responsabilidad. No tiene enlace a Play Store,
+  porque no hay app para el móvil. La nota de debajo de las listas la nombra
+  ahora como la única excepción a «sin streams pirata».
