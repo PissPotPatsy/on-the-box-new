@@ -877,3 +877,7 @@ Diciembre de 2026
   diciembre: Channel 5 emite películas de Navidad del estilo de Hallmark. Las
   películas propias de Hallmark siguen solo en el canal adicional Hallmark TV
   en Prime Video en el Reino Unido.
+
+- Nueva fila en Directo: Scholastic TV (227 canales). Una app gratis, no un
+  canal en directo: Clifford, The Magic School Bus, la serie original de
+  Goosebumps y más, en Roku, Fire TV, Apple TV y Android, con anuncios.

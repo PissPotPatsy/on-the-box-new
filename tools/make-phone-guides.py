@@ -53,7 +53,7 @@ H2 = ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=13.5, leading=17,
                     textColor=INK, spaceBefore=10, spaceAfter=4)
 NAME = ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=10.5, leading=13,
                       textColor=INK)
-WHERE = ParagraphStyle("where", fontName="Helvetica", fontSize=9.5, leading=12.5,
+WHERE = ParagraphStyle("where", fontName="Helvetica", fontSize=9.5, leading=12.2,
                        textColor=GREY, spaceBefore=1)
 
 
@@ -102,8 +102,8 @@ def build(lang, source, target):
     doc = BaseDocTemplate(
         target, pagesize=A4, lang="es" if lang == "es" else "en-GB",
         title=TITLES[lang], author="On the Box", subject=SUBS[lang],
-        leftMargin=14 * mm, rightMargin=14 * mm,
-        topMargin=12 * mm, bottomMargin=15 * mm,
+        leftMargin=12 * mm, rightMargin=12 * mm,
+        topMargin=12 * mm, bottomMargin=14 * mm,
     )
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="main",
                   leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)

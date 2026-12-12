@@ -842,3 +842,7 @@ December 2026
 - The Hallmark row now says where to find the same kind of film in December:
   Channel 5 shows Hallmark-style Christmas films. Hallmark's own films are
   still only on the Hallmark TV add-on on Prime Video in the UK.
+
+- New live row: Scholastic TV (227 channels). A free app, not a live channel:
+  Clifford, The Magic School Bus, the original Goosebumps and more, on Roku,
+  Fire TV, Apple TV and Android, with adverts.
