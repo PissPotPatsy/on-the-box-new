@@ -838,3 +838,7 @@ December 2026
 
 - The printable guides were rebuilt with the new row, in both languages, and
   now carry a checked date of 12 December 2026.
+
+- The Hallmark row now says where to find the same kind of film in December:
+  Channel 5 shows Hallmark-style Christmas films. Hallmark's own films are
+  still only on the Hallmark TV add-on on Prime Video in the UK.

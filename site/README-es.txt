@@ -872,3 +872,8 @@ Diciembre de 2026
 
 - Se han rehecho las guías con la fila nueva, en los dos idiomas, y ahora
   llevan fecha de comprobación del 12 de diciembre de 2026.
+
+- La fila de Hallmark ahora dice dónde encontrar el mismo tipo de película en
+  diciembre: Channel 5 emite películas de Navidad del estilo de Hallmark. Las
+  películas propias de Hallmark siguen solo en el canal adicional Hallmark TV
+  en Prime Video en el Reino Unido.
