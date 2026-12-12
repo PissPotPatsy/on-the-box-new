@@ -1,0 +1,559 @@
+ON THE BOX — una web para saber dónde ver pelis y series en el Reino Unido
+==========================================================================
+
+Qué es
+------
+Una sola página web que responde a una pregunta: ¿qué servicio británico
+tiene la película o la serie que quieres, y dónde ves la tele en directo?
+Todo funciona en el navegador: sin servidor, sin base de datos, sin cuentas y
+sin analítica.
+
+Qué hay en la carpeta
+---------------------
+on-the-box.html         la descarga principal: toda la página en un archivo.
+                        Tócalo y se abre, sin descomprimir y sin instalar nada
+app-manifest.json       la copia que busca el propio archivo on-the-box.html
+guides/                 las guías imprimibles de TV: live-tv-guide.pdf y
+                        live-tv-guide-es.pdf, las mismas dos como webs, y
+                        live-tv-guide-phone.pdf / -es.pdf: una columna,
+                        para leer en el móvil
+on-the-box/             la misma página como carpeta, para publicarla online
+  index.html            toda la página: estructura, estilos y datos
+                        en un archivo
+  manifest.json         permite instalarla como app en el móvil
+  app-manifest.json     el manifiesto al que apunta la página
+  service-worker.js     copia sin conexión y renovación de la caché
+  icon-180.png          iconos para la pantalla de inicio
+  icon-192.png
+  icon-512.png
+  icon-maskable-512.png
+README.txt              la versión en inglés de este archivo
+install-android.png     los pasos de instalación en Android, en una imagen
+install-android-es.png  la misma imagen en español
+README-es.txt           este archivo en español
+
+Cómo usarla
+-----------
+La descarga principal es on-the-box.html. Es toda la página en un solo archivo:
+tócalo donde lo hayas descargado y se abre; no hay que descomprimir ni
+instalar nada, y todo menos los enlaces en vivo funciona sin conexión.
+
+El zip sirve para otras dos cosas. Para publicar la web, sube el contenido de
+on-the-box/ a cualquier alojamiento estático y mantén los nombres de los
+archivos como están: sin servidor, sin base de datos y sin nada que compilar.
+Para instalarla como app, usa la dirección web, como explica la sección de
+instalación: los navegadores solo la ofrecen por HTTPS. También puedes abrir
+on-the-box/index.html directamente desde la carpeta.
+
+Instalarla como app
+-------------------
+Solo se puede instalar desde la dirección web, no desde estos archivos: los
+navegadores no la ofrecen si la página no se sirve por HTTPS. Abre
+https://kitty-tickle-transport-78g9fv.freebuff.site y pulsa el botón
+«Instalar app» de la página o sigue los pasos de tu dispositivo.
+
+Android (Chrome) — se instala como app
+  1. Abre https://kitty-tickle-transport-78g9fv.freebuff.site en Chrome.
+     Escríbela o pégala; no la abras desde un enlace de otra app ni en una
+     pestaña de incógnito.
+  2. Toca el botón dorado «Instalar app» / Install app que hay bajo la
+     introducción (el texto depende del idioma del móvil) y luego «Instalar»
+     / Install en la ventana. Elige esa opción, no «Añadir a pantalla de
+     inicio».
+  3. Ábrela desde el cajón de aplicaciones, no desde un icono del escritorio.
+  4. Para comprobar que es una app de verdad: en Ajustes → Aplicaciones debe
+     aparecer On the Box con el botón Desinstalar.
+
+  Si en Ajustes > Aplicaciones no aparece On the Box, el móvil creó un acceso
+  directo en lugar de una app, y reinstalar no lo cambia. Chrome tampoco
+  instala desde una pestaña de incógnito, por eso el paso 1 pide no usarla.
+  En cualquier caso la página funciona con normalidad (buscador, pestañas,
+  idioma, enlaces y copia sin conexión), y la sección de accesos directos de
+  más abajo es la forma de usarla.
+
+Android (Samsung Internet, Firefox, otros navegadores)
+  Estos crean un acceso directo en la pantalla de inicio en lugar de una app,
+  y el acceso directo vuelve a abrir la web dentro del navegador con su
+  barra de direcciones. Firefox no puede instalar webs: la página te lo dice
+  cuando tocas el botón de instalar. Chrome es el que más probabilidades
+  tiene de crear una app de verdad en vez de un acceso directo.
+
+iPhone y iPad (solo Safari)
+  Chrome y Firefox en iPhone y iPad no pueden instalar webs. Abre la
+  dirección en Safari, toca el botón Compartir y luego «Añadir a pantalla de
+  inicio». Normalmente se abre a pantalla completa desde el icono.
+
+En iPhone y iPad, usa la dirección web en lugar de esta descarga: Safari no
+puede abrir una página que va dentro de un zip.
+
+Windows (Chrome o Edge)
+  Pulsa el icono de instalar del extremo derecho de la barra de direcciones,
+  o abre el menú y elige «Instalar página como app». En Edge es
+  «Aplicaciones», y luego «Instalar este sitio como aplicación». Se abre
+  en su propia ventana y aparece en el menú Inicio.
+
+Acceso directo en la pantalla de inicio (cuando no se puede instalar)
+---------------------------------------------------------------------
+Algunos móviles solo crean un acceso directo en lugar de una app: el icono
+abre la web en el navegador, con la barra de direcciones a la vista. Aun así
+funciona, se actualiza solo y guarda una copia sin conexión en cuanto abres
+la página una vez.
+
+Android (Chrome)
+  1. Abre la misma dirección en Chrome.
+  2. Toca el menú de tres puntos, arriba a la derecha, y luego Añadir a
+     pantalla de inicio.
+  3. Ponle de nombre «On the Box» y guarda.
+  4. Ábrelo desde el icono; carga en una pestaña del navegador.
+
+  En Edge: menú, luego «Añadir al teléfono» y luego «Añadir a pantalla de
+  inicio». En Samsung Internet: menú, luego «Añadir página a» y luego
+  «Pantalla de inicio». Abre la dirección en el navegador, no en una pestaña
+  de incógnito ni desde un enlace de otra app.
+
+iPhone y iPad (Safari)
+  Toca Compartir, luego «Añadir a pantalla de inicio» y luego Añadir. Suele
+  abrirse a pantalla completa; en algunos aparatos se abre con una barra.
+
+Lo que no te ofrece un acceso directo: ni una entrada en Ajustes >
+Aplicaciones, ni un sitio en el cajón de aplicaciones, ni una ventana propia,
+ni que se vea a pantalla completa. Para quitarlo, mantén pulsado el icono y
+bórralo. No deja nada en el móvil.
+
+Una copia abierta desde la carpeta (sin instalar)
+  Muestra la página completa, pero no se puede instalar: ni icono en la
+  pantalla de inicio, ni entrada en el cajón de aplicaciones, ni copia sin
+  conexión. Instálala desde la dirección web.
+
+Idiomas
+-------
+Inglés y español, con los botones EN / ES de arriba. Los títulos, los nombres
+de los canales y sus diales se quedan como están en las listas británicas;
+todo lo demás está traducido, incluidas las tarjetas de los servicios
+gratis.
+
+Qué hay en la página
+--------------------
+- 356 títulos (películas, series, tele infantil, anime y clásicos) con el
+  servicio británico que los tiene y un enlace a justwatch.com/uk para
+  comprobarlo.
+- Tarjetas de suscripción de 14 servicios con los precios «desde» actuales en
+  el Reino Unido.
+- 16 servicios gratis: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
+  Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
+  STV Player, S4C Clic y BFI Player.
+- 191 filas de canales en directo con los diales de Freeview, Sky,
+  Glass/Stream, Virgin y Freesat, más una sección con la guía de tele.
+- Filas de música y vídeos musicales, y qué pone cada canal.
+- Una sección de descargas que explica qué servicios dejan guardar
+  programas sin conexión y en qué aparatos.
+- Indicaciones sobre control parental y un botón para instalar la app que le
+  pide al navegador que la instale cuando puede y, si no, muestra las
+  instrucciones de tu dispositivo.
+
+Notas de precisión
+------------------
+Los precios y los números de canal se comprobaron en diciembre de 2026 en
+las webs de los propios servicios y en listas de canales publicadas. La
+disponibilidad cambia constantemente: por eso cada tarjeta enlaza al
+servicio o a JustWatch, que siempre está al día. Los catálogos gratis, en
+especial, rotan cada mes.
+
+Aquí no se aloja ninguna emisión y no se enlaza nada raro: cada enlace va a
+un servicio británico con licencia o a una cadena.
+
+Actualizaciones
+---------------
+Diciembre de 2026
+- El catálogo tiene ahora un filtro de un toque, «Protagonizadas por mujeres»,
+  junto a «Solo gratis», y otro, «Gratis y protagonizadas por mujeres»,
+  para los 18 títulos que cumplen las dos cosas.
+- Los pasos de instalación escritos en este archivo coinciden ahora palabra
+  por palabra con las dos imágenes de instalación, en los dos idiomas.
+- La redacción de estas notas se ha revisado para que suene a español y no a
+  una traducción del inglés.
+- El código de la web solo cambia en una cosa: Ghosts (BBC, 2019), que está en
+  BBC iPlayer y Netflix, deja el catálogo en 270 títulos.
+- Diez películas de amor se suman al estante de Romance, comprobadas en cada
+  servicio: The Notebook, Before Sunrise, 10 Things I Hate About You, Pretty
+  Woman, The Holiday, Past Lives, Rye Lane, Last Christmas, Crazy Rich Asians
+  y Roman Holiday. El catálogo llega ahora a 302 títulos.
+- Nueve películas para mayores de 18 años se suman a un estante nuevo,
+  Picante, comprobadas en cada servicio: Eyes Wide Shut, Showgirls, The
+  Handmaiden, Fatal Attraction, Unfaithful, Blue Is the Warmest Colour, Cruel
+  Intentions, The Dreamers y The Piano Teacher. El catálogo llega a 311.
+- Doce películas más protagonizadas por mujeres, comprobadas en cada
+  servicio: Kill Bill: Vol. 1, Erin Brockovich, Million Dollar Baby, The Devil
+  Wears Prada, Mean Girls, Bridesmaids, Hidden Figures, Lady Bird, Promising
+  Young Woman, Nomadland, The Favourite y CODA. El catálogo llega a 323.
+- Diez películas más para mayores de 18 en el estante Picante, comprobadas en
+  cada servicio: Crash, Boogie Nights, The Duke of Burgundy, Nymphomaniac
+  Vol. I y Vol. II, Benedetta, Titane, Blue Velvet, Mulholland Drive y Damage.
+  El catálogo llega a 333 títulos.
+- La descarga principal es ahora el archivo único on-the-box.html, que se abre
+  sin descomprimir; el zip queda para publicar la web e instalarla.
+- Doce series más protagonizadas por mujeres, comprobadas en cada servicio:
+  Mare of Easttown, Big Little Lies, Sharp Objects, Unbelievable, Dead to Me,
+  Bad Sisters, I May Destroy You, The Diplomat, Orange Is the New Black,
+  Gilmore Girls, Call the Midwife y Sex and the City. El catálogo llega a 345
+  títulos.
+- La insignia 18 aparece también en las películas de terror que la BBFC
+  clasifica para mayores de 18: The Substance, The Exorcist, The Thing,
+  Midsommar, Scream, Hellraiser, Barbarian, Ready or Not y Evil Dead Rise.
+  El resto del estante es para 15 años y no lleva insignia.
+- Siete películas de romance más y una serie, comprobadas en cada servicio:
+  Sleepless in Seattle, You've Got Mail, Portrait of a Lady on Fire, Moulin
+  Rouge!, Silver Linings Playbook, Palm Springs y Brooklyn, además de Buffy
+  la cazavampiros completa. El catálogo llega a 356 títulos.
+- La insignia 18 aparece también en las 25 series que la BBFC clasifica para
+  mayores de 18, desde The Sopranos, Breaking Bad y Peaky Blinders hasta The
+  White Lotus, The Boys, Sex and the City y The Inbetweeners. Las series con
+  calificación 15 o inferior, como Fleabag y Buffy, no llevan insignia.
+- Film4 +1 se suma a la lista de tele en directo: Freeview 47, Sky 314,
+  Virgin 430 y Freesat 301, comprobados en la guía de canales de Channel 4;
+  no está en Sky Glass ni Sky Stream.
+- La ficha de Buffy indica ahora que incluye las siete temporadas, en los dos
+  idiomas, para que nadie tenga que adivinar si está la serie completa.
+- El estante de Clásicos (todo lo anterior a 1990: 47 títulos, 27 películas y
+  20 series) tiene ahora un botón de descarga. Guarda la lista que estás viendo
+  en un CSV con título, año, género y dónde verlo, que se abre en Excel o
+  Numbers. Los filtros cuentan: con "Solo gratis" se descargan solo los gratis.
+- En el móvil, la descarga de Clásicos ocupa todo el ancho: es una
+  barra encima de las fichas en lugar de una píldora pequeña con hueco al lado.
+  En el ordenador sigue igual.
+- El botón de descarga está ahora en todos los estantes, no solo en Clásicos:
+  cualquier lista filtrada se puede guardar en CSV (los 356 títulos, Películas,
+  Series, Infantil, un género, solo gratis, con mujeres, o una búsqueda). El
+  nombre dice qué parte es: on-the-box-peliculas-comedia-gratis.csv.
+- El botón de descarga está en la barra, junto al buscador, así que sigue a la
+  vista mientras bajas por una lista larga. En el móvil se esconde el texto y
+  queda una flecha grande junto al buscador.
+- La barra fija ahora esquiva el reloj del móvil y el hueco de la cámara cuando
+  la página va como app instalada, así que la flecha de descarga nunca queda
+  bajo la barra de estado. En pantallas sin muesca no cambia nada.
+- How to Lose a Guy in 10 Days (2003) se suma a Romance, comprobada en
+  JustWatch UK: está en Netflix, Prime Video y Paramount+, y la BBFC le da
+  12A. Es cosa de dos, así que no cuenta como protagonizada por mujeres.
+  El catálogo llega a 356 títulos.
+- The Proposal (2009) y 27 Dresses (2008) se suman a Romance, comprobadas en
+  JustWatch UK: The Proposal está en Prime Video y Disney+, 27 Dresses en
+  Disney+, y la BBFC da 12 a las dos. El catálogo llega a 356 títulos.
+- La lista de canales en español vuelve a cuadrar con la inglesa: desde
+  Film4 +1 cada fila mostraba los números del canal siguiente. Ahora los 192
+  canales coinciden, y la guía imprimible de TV (inglés y español) se ha
+  rehecho con esa misma lista.
+- La franja que se queda fija arriba en el móvil ahora solo lleva el buscador
+  y la flecha de descarga, unos 65px en vez de 160: las pestañas bajan con la
+  página en lugar de viajar con la franja. La flecha sigue libre del reloj y
+  del notch, y la franja desaparece en la vista de TV en directo, donde no hay
+  nada que buscar ni descargar.
+- Las pestañas vuelven a viajar en la franja fija, en una sola fila fina que
+  se desliza de lado en el móvil, así que Cine o Series quedan a un toque
+  desde cualquier punto de la página. Con las pestañas la franja mide 113px en
+  un móvil de 320, frente a 65px sin ellas, y baja a 64px en la vista de TV en
+  directo, donde desaparece el buscador.
+- En el móvil las cinco pestañas pasan a Todo, Películas, Series, Infantil y
+  Directo, así que las cinco caben en una pantalla de 320 sin deslizar. En
+  pantallas anchas siguen diciendo Todo, Películas, Series, Infantil y TV en
+  directo y canales.
+- U&DaveJaVu se suma a la lista de TV en directo: U&Dave una hora después y
+  gratis. Freeview 74 (no en todas las zonas), Sky 211 (212 en Gales) y
+  Virgin 327, comprobados en la lista oficial de Freeview y en las guías de
+  canales británicas de noviembre de 2026. No está en Sky Glass/Stream ni en
+  Freesat, y no tiene directo en la app U. Las dos guías imprimibles se han
+  rehecho con él: 193 canales.
+- La zona de instalación ofrece ahora la página entera como descarga zip,
+  junto al botón de instalar, con una línea que explica que, una vez
+  descomprimida, se abre sin conexión en el móvil, la tablet o el navegador
+  de la tele.
+- El archivo suelto on-the-box.html tiene ahora su propia copia del
+  manifiesto de la app en el zip, así que al abrirlo desde la descarga ya no
+  aparece un manifiesto que falta en la consola del navegador.
+- El zip incluye ahora también las guías imprimibles de TV en directo: los
+  PDF en inglés y español y sus dos versiones web, en una carpeta guides.
+- La carpeta guides incluye ahora ediciones para el móvil:
+  live-tv-guide-phone.pdf y live-tv-guide-phone-es.pdf, en una columna A4,
+  para leerlas en el móvil sin desplazar de lado. Las ediciones de impresión
+  no cambian.
+- La vista de TV en directo enlaza ahora las seis guías en la propia página:
+  los PDF de impresión, los PDF para el móvil y las versiones de navegador,
+  en inglés y español. Se sirven desde la web en guides/, además de ir en el zip.
+- El pie de página enumera ahora las seis guías en tres líneas cortas
+  (impresión, móvil, navegador), cada una en inglés y español. En pantallas
+  estrechas los dos enlaces se mantienen juntos, así que ninguna línea
+  empieza por el punto separador.
+- Los dos enlaces a las guías de navegador terminan ahora en .html, así que
+  también funcionan al abrir la página desde una carpeta descomprimida. En la
+  web esa dirección redirige a la misma guía, así que allí no cambia nada.
+- El zip incluye ahora icon-180.png también en su nivel superior, así que el
+  icono de inicio del iPhone se encuentra al abrir la página desde la carpeta.
+- Abierta desde la carpeta, el botón "descargar la página en un zip" se
+  oculta, porque el zip no puede contenerse a sí mismo. En la web se mantiene.
+- Las tres tarjetas de guías de la vista de TV en directo ocupan ahora todo el
+  ancho: tres columnas iguales en ordenador o televisor, y en tableta la
+  tercera tarjeta usa la fila entera en vez de dejar un hueco a su lado.
+- La zona de instalación ahora explica los pasos de cada móvil además de
+  mostrar el botón: iPhone e iPad (Compartir, «Añadir a pantalla de
+  inicio» y «Añadir»), Android en Chrome (los tres puntos, «Instalar app»
+  e «Instalar») y Android en Samsung Internet («Añadir página a» y
+  «Pantalla de inicio», que solo abre dentro del navegador). Los pasos
+  aparecen en móviles y tabletas, en inglés y en español.
+- Cartoon Network tiene ahora su propia tarjeta en la pestaña infantil,
+  con dónde encontrarlo: Sky 601-602, Virgin 704-705 y NOW, y sus series
+  en HBO Max.
+- Cartoonito también tiene su propia tarjeta en la pestaña infantil, con
+  Sky 610, Sky Glass/Stream 211, Virgin 706 y NOW.
+- El buscador encuentra ahora también canales, no solo películas y
+  series: escribe «Cartoon Network» y aparece con sus números y un
+  enlace para verlo en directo.
+- Boomerang también tiene tarjeta en la pestaña infantil: Sky 603,
+  Sky Glass/Stream 210, Virgin 730 y NOW.
+- La búsqueda respeta la pestaña en la que estás: en Infantil solo salen
+  series y canales infantiles, y en Películas no salen canales.
+- Nickelodeon también tiene tarjeta en la pestaña infantil: Sky 604,
+  Sky Glass/Stream 205, Virgin 712 y NOW.
+- Sky Kids también tiene tarjeta en la pestaña infantil: Sky 609,
+  Sky Glass/Stream 203, Virgin 707 y NOW.
+- Los canales infantiles gratis (POP, Tiny Pop, Ketchup TV y Ketchup Too)
+  tienen ya tarjeta en la pestaña infantil, con su número de Freeview.
+- El resto de canales infantiles también: Nick Jr, Nicktoons, Disney Jr,
+  BabyTV y CBBC/CBeebies, cada uno con sus números.
+- POP UP (Freeview 207) y Cartoon Classics (Freeview 210) también tienen
+  tarjeta, ambos gratis y en streaming.
+- RTÉjr / Cúla4 tiene tarjeta, con sus números para Irlanda del Norte:
+  Sky 621 y 624, Sky Glass/Stream 213 y 214.
+- Esa tarjeta son ahora dos: RTÉjr (2011) en Sky 621 y Sky Glass/Stream
+  213, y Cúla4 (2023) en Sky 624 y 214.
+- La fila de Sony Entertainment TV ahora solo dice Sony TV, el nombre que
+  usa la guía de Sky.
+- BritBox tiene tarjeta avisando de que ya no existe: desde abril de
+  2024 sus series solo están en ITVX Premium.
+- Esa tarjeta sigue arriba en la pestaña Telly con cualquier género
+  elegido, para que nadie busque una app que cerró. El recuento de
+  arriba dice "13 series y 1 servicio de Terror" en vez de contar el
+  aviso como una serie.
+- La lista de canales y la de música de la pestaña Live TV tienen su
+  botón "Descargar esta lista (CSV)", para guardar todos los canales
+  como hoja de cálculo, en el idioma que esté en pantalla.
+- Las tres filas de Utsav vuelven a ser Star Plus, Star Gold y Star
+  Bharat, como las lista la guía de Sky desde el 13 de agosto de 2026;
+  la nota dice qué nombre tenía cada una antes.
+- Ya están las tres filas de canales que faltaban: Cartoon Classics en
+  Freeview 210 (entre los infantiles), Sky 607 y 608 en las filas de
+  CBBC y CBeebies, y Freeview 98 en Travelxp.
+- La tarjeta de CBBC / CBeebies ya da también los números de Sky, así
+  que dice lo mismo que las filas de canales de abajo.
+- La lista de canales se ha cotejado con la lista oficial de Freeview del
+  18 de noviembre de 2026. Cartoon Classics ya no está en Freeview 210,
+  y su fila y su tarjeta lo dicen; POP es el 205 y Tiny Pop el 206, no
+  un rango 205-207; Travelxp se queda solo con su número de Sky, porque
+  Freeview 98 es wedotv Movies UK; Great! Romance también está en
+  Freeview 52, con su nombre navideño hasta enero. Añadidos: POP UP
+  (207), wedotv Movies UK (98), Great! Player (62) y Lucky Cat TV (63).
+- La tarjeta de Sky Stream da el precio real sin permanencia (18 £, no
+  15 £) y Ultimate desde 24 £; HBO Max dice tres planes, no cuatro, y
+  da el precio de TNT Sports con 12 meses.
+- Las guías imprimibles de TV en directo (HTML y PDF, en inglés y en
+  español) se han rehecho con la lista actual: 198 canales y 8 filas de
+  música, con los cambios de nombre y las últimas incorporaciones, y
+  fechadas el 5 de diciembre de 2026.
+- Se han corregido las tarjetas de gratis: la app de 5 incluye 5DRAMA y
+  5ACTION, además de los canales de Paramount, y la tarjeta de Freely ya
+  dice que también se vende como aparato que se enchufa. Se ha quitado la
+  frase sin confirmar sobre CBS News 24/7 de la tarjeta de CBS en Pluto TV.
+- Ya está Red One (2024): la película navideña de acción con Dwayne
+  Johnson y Chris Evans, en streaming en Prime Video.
+- Se han revisado las tarjetas de pago. HBO Max ya tiene cuatro planes
+  (faltaba el de 5,99 £ estándar con anuncios), la tarjeta de Shudder
+  cambia el precio de la App Store, que no pudimos confirmar, por el
+  canal de Prime Video de 4,99 £, y Virgin TV empieza en 31,99 £ con el
+  paquete de más de 200 canales; el de Flex TV (28,99 £) va aparte.
+- Se han puesto al día tres tarjetas de gratis: U incluye U&Eden y nombra
+  los dos canales de pago (U&Gold y U&Alibi); BFI Player dice que es
+  sobre todo una suscripción de 6,99 £ al mes, con alquileres y una
+  sección de archivo gratis; y la tarjeta de CBS aclara que la cadena
+  estadounidense no emite aquí, en vez de decir que CBS no tiene canal.
+- Se han revisado y corregido veinticinco fichas de películas y series.
+  La mayoría decía Prime Video cuando Prime solo las alquila, así que
+  ahora ponen "Solo para alquilar" (Oppenheimer, Whiplash, Nope,
+  Showgirls y otras), y The Twilight Zone pone "Solo para comprar".
+  Top Gun: Maverick pasa a Paramount+ y NOW Cinema, 28 Days Later a
+  BBC iPlayer, Halloween a Shudder, Gomorrah y Chernobyl a NOW, y
+  The King's Speech se queda solo con ITVX.
+- Las fichas sin suscripción llevan ahora una etiqueta "Solo para
+  alquilar" (To rent only en inglés) en el hueco de los canales, en vez
+  de la frase al final de la descripción, y The Twilight Zone muestra
+  "Solo para comprar". Así esas fichas ya no quedan vacías.
+- 28 Days Later ya no está en BBC iPlayer y solo se puede alquilar
+  (3,49 £), así que lleva la etiqueta de solo alquiler. Notting Hill ya
+  no es gratis en Channel 4; está en NOW (Sky Cinema).
+- Nueve películas han salido de BBC iPlayer: Bridget Jones's Diary,
+  Longlegs, Shaun the Sheep Movie, Past Lives, Blue Velvet, Zog,
+  Last Christmas, Get Out y The Substance. Mantienen sus otros
+  servicios, y Past Lives, Blue Velvet, Longlegs y Zog llevan ahora la
+  etiqueta de solo alquiler. (Sus ventanas en iPlayer terminan entre
+  el 8 de diciembre de 2026 y el 31 de enero de 2027.)
+- Hetty Feather sale de BBC iPlayer el 5 de marzo de 2027, cuando
+  caducan sus últimos episodios, así que la ficha muestra ahora la
+  etiqueta de solo compra (Apple TV y Amazon venden la serie).
+  Mortimer & Whitehouse: Gone Fishing, Gavin & Stacey y This Country
+  siguen en iPlayer: sus episodios restantes llegan hasta diciembre
+  de 2027, diciembre de 2034 y mayo de 2027.
+- Tres fichas avisan ahora de lo que sale pronto de BBC iPlayer: las
+  temporadas 1–3 y 5 de Gone Fishing el 31 de enero de 2027, las
+  temporadas 2–3 de This Country el 27 de enero de 2027, y Gavin &
+  Stacey, todas sus temporadas y especiales, el 14 de febrero de 2027.
+- BBC iPlayer desaparece de seis fichas cuya emisión acaba antes de
+  marzo: Octonauts, Bluey, Fireman Sam, Bob the Builder, Peter Rabbit
+  y The Worst Witch. Cada una mantiene sus otros servicios.
+- Cinco fichas avisan ahora de cuándo acaban sus episodios en BBC
+  iPlayer: Topsy and Tim el 31 de marzo de 2027, Would I Lie to You?
+  para el 1 de abril de 2027, y cuatro episodios de Grace's Amazing
+  Machines (10 de abril), Swashbuckle (15 de abril) y los especiales
+  de Dodger (18 de abril).
+- Tres fichas dan ya su fecha de salida de iPlayer: Raa Raa the Noisy
+  Lion el 30 de abril de 2027, Yes Minister el 6 de mayo de 2027 y
+  Grizzy and the Lemmings para el 2 de junio de 2027. La nota de This
+  Country dice ahora que se va del todo el 26 de mayo de 2027.
+- La ficha de QI dice ahora que 339 de sus episodios salen de BBC
+  iPlayer para el 3 de marzo de 2027, mientras que cuatro siguen
+  hasta marzo de 2028.
+- Cinco fichas dicen ya qué episodios suyos salen de BBC iPlayer en
+  2027: The Traitors pierde su extra The Fireplace el 4 de febrero,
+  Silent Witness las temporadas 29, 1 y 5 para el 28 de mayo, los
+  episodios de We're All Friends de Something Special el 25 de abril,
+  la temporada 1 de The Next Step el 30 de abril y la 1 de Malory
+  Towers el 17 de mayo.
+- Seis fichas muestran ya la etiqueta de solo compra, porque ninguna
+  tiene otro servicio de streaming: Raa Raa the Noisy Lion, This
+  Country, Dodger, Silent Witness, The Traitors y Something Special,
+  todas a la venta en Apple TV. Topsy and Tim y The Next Step salen
+  de la lista: no se venden ni se emiten en ningún otro sitio del
+  Reino Unido.
+- Las seis fichas de solo compra dan ya una idea del precio en
+  Apple TV: 8,99 £ Raa Raa, 7,99 £ los volúmenes de Something
+  Special, 9,99 £ Dodger, entre 7,99 y 9,99 £ The Traitors, 9,99 £
+  por temporada This Country (The Aftermath 2,49 £) y entre 9,99 y
+  15,99 £ Silent Witness.
+- Doctor Who muestra ya la etiqueta de solo compra: la serie de 2005
+  se vende en descarga en Amazon Video y Sky Store. Old Jack's Boat y
+  The Story of Tracy Beaker salen de la lista, porque ninguna se vende
+  en digital aquí.
+- Otras trece fichas muestran la etiqueta de solo compra, porque se
+  venden en el Reino Unido y no tienen otro servicio: Happy Valley,
+  Vigil, I May Destroy You, Call the Midwife, The Thick of It, The
+  Great British Sewing Bee, The Repair Shop, Interview with the
+  Vampire, Postman Pat: Special Delivery Service, Chuggington,
+  Horrible Histories, Deadly 60 y Scooby-Doo and Guess Who?.
+- Las siete películas de Julia Donaldson — The Gruffalo, Room on the
+  Broom, Stick Man, The Highway Rat, Superworm, Tiddler y The Snail
+  and the Whale — muestran una nueva etiqueta «Para comprar o
+  alquilar». Todas se pueden comprar o alquilar en el Reino Unido,
+  así que ninguna de las dos etiquetas anteriores era correcta.
+- Strictly Come Dancing muestra la etiqueta de solo compra, porque
+  algunas de sus temporadas se venden en Apple TV.
+- Antiques Roadshow incluye ahora U junto a BBC iPlayer: 68
+  episodios, al parecer de una sola temporada reciente, gratis con
+  anuncios.
+- In the Night Garden incluye ahora YouTube junto a BBC iPlayer: su
+  canal oficial publica episodios completos.
+- Bluey, Teletubbies, Octonauts y Bob the Builder incluyen ahora
+  YouTube: sus canales oficiales publican episodios completos.
+- Siete series infantiles más incluyen ahora YouTube: Fireman Sam,
+  Postman Pat, Peter Rabbit, Bing, JoJo & Gran Gran, Dennis & Gnasher
+  y Go Jetters.
+- Go Jetters ya no incluye YouTube: solo hay recopilaciones, no episodios completos.
+- Go Jetters incluye ahora CBeebies en lugar de YouTube: los episodios completos están en la tele.
+- Spelunkr se suma a la lista de tele gratis: 39 canales retro hechos con cintas del archivo.
+- Texto de la ficha de Spelunkr recortado a dos líneas para que el enlace quede alineado.
+- Pluto TV UK enlaza ya directamente a pluto.tv/gb/, no al viejo redireccionamiento /uk/.
+- Channelbox entra en la lista gratis: más de 90 canales en Freeview 271 y Freely 561.
+- Añadida la videoteca gratis de YouTube: películas de estudio con anuncios, sin suscripción.
+- La ficha de Channelbox ya no da cifra: canales gratis en 271 y 561.
+- Las fichas de iPlayer, ITVX, Channel 4 y 5 avisan de que hace falta cuenta gratis.
+- CBS en Pluto TV enlaza ya con la página británica de Pluto, no la estadounidense.
+- Alargado el texto de Channelbox para que su enlace quede alineado.
+- La entradilla de la lista gratis nombra ya YouTube y Channelbox.
+- Añadida El tercer hombre: de 1949, en blanco y negro, gratis en Plex.
+- Añadido Christmas Plus: películas y canales navideños gratis.
+- Añadido Late Fee TV: canales retro de dominio público, gratis y sin cuenta.
+- Añadido 90sTV: música, dibujos y anuncios de los 90, desde YouTube.
+- La intro de la lista gratis ahora nombra 90sTV para clips de los 90.
+- Añadido Turnstr+: películas y series gratis de cineastas independientes.
+- Descripción de Turnstr+ acortada para igualar la tarjeta a las demás.
+- La tarjeta de Plex ya tiene el mismo alto que las de al lado.
+- Las tarjetas gratis tienen altura mínima: las cortas ya no encogen.
+- Tarjetas gratis: las descripciones ya empiezan a la misma altura.
+- Descripciones más largas para BBC iPlayer, Plex, Samsung TV Plus y Rakuten TV.
+- Tarjetas de pago alineadas: descripción, etiquetas y enlace a la misma altura.
+- Los nombres de canal tienen dos líneas fijas: las ubicaciones alinean.
+- Las descargas comparten altura de fila: los enlaces "Cómo funciona" alinean.
+- Las filas gratis comparten altura: los enlaces "Abrir" alinean.
+- Las filas de la guía de TV comparten altura: la segunda ya no es más alta.
+- Nueva sección «En la tele»: pasos en Samsung y LG, y compartir pantalla.
+- Modo tele desde 1400px: texto mayor y cabecera compacta.
+- Pasos de tele: escribe la dirección desde SmartThings o ThinQ.
+- Modo tele ahora desde 1200px: también en televisores de 1280.
+- Modo tele: las etiquetas de servicio y género suben a 16px.
+- Modo tele: buscador, pestañas y géneros más compactos; se ven las películas.
+- Modo tele: géneros y buscador más compactos; se ve más la primera fila.
+- Modo tele: cabecera de 286 a 183px; el idioma pasa a la esquina.
+- Teles grandes: la página se ensancha desde 2000px y llena la pantalla.
+- Modo tele: botón «Volver arriba» al bajar por la página.
+- Nueva sección «Sin registrarse»: webs gratis que no piden cuenta.
+- «YouTube films» abre ahora la vista «Gratis con anuncios».
+- Turnstr+: indica elegir «Continue as Guest» en su acceso.
+- HBO Max: TNT Sports es un plan aparte, no un extra de los planes.
+- Título oculto en la parrilla: los lectores de pantalla no saltan niveles.
+- «CBS en Pluto TV» abre el canal CSI 24 horas de Pluto, no su portada.
+- Tarjeta CBS: fuera Matlock, que no está en Pluto TV en UK.
+- Tarjeta CBS: añadido JAG, con canal propio gratis en Pluto TV UK.
+- YouTube: las series gratis están en EE. UU. y Australia, no solo en EE. UU.
+- App 5: añadido 5SELECT; fuera la línea de los canales de Paramount.
+- Shudder: el canal de Prime Video cuesta 5,99 £, no 4,99 £.
+- Descargas de Channel 4: basta una cuenta gratis, no hace falta Channel 4+.
+- Catálogo: fuera BBC iPlayer de Teletubbies y Regular Show.
+- Catálogo: Teen Titans Go! no está en BBC iPlayer; Nosferatu ya no está en NOW.
+- Nueva sección para adultos: 36 películas con calificación 18, revisadas.
+- Nueva sección de madrugada: qué emiten los canales gratis desde las 10.
+- Botón 18+ en los filtros para saltar a la sección de adultos.
+- Las series 18 pasan también a la sección de adultos.
+- Fight Club, Fatal Attraction y Unfaithful son 15 en el Reino Unido, no 18.
+- La fila de Toonami ahora enlaza con HBO Max y nombra dónde se ven sus series.
+- Nueva línea bajo las fichas nocturnas: ningún canal británico tiene hueco fijo de anime.
+- La fila de Adult Swim ahora nombra HBO Max y Disney+ y su botón dice HBO Max.
+- Los botones nombran el servicio al que abren cuando no es una emisión en directo.
+- ITV1 a ITV4 y los canales de 5 abren ya sus reproductores en directo.
+- 5STAR abre ya su propia página en directo y no la general de 5.
+- ITV1 abre ya su reproductor en directo sin pasar por la redirección.
+- Añadidos los canales para adultos del Reino Unido a la lista en directo, con notas 18+.
+- Añadida una línea de aviso 18+ sobre los canales para adultos.
+- Television X enlaza ya con su sitio oficial.
+- Xpanded TV enlaza ya con su sitio oficial.
+- Los tres canales de Aylo enlazan ya con la página del pack de adultos de Aylo.
+- Los resultados de búsqueda de canales para adultos llevan ya el aviso 18+.
+- Añadido XVideos a las filas para adultos, como web y no como canal.
+- Añadido Pornhub a las filas para adultos, como web y no como canal.
+- Añadidos XNXX y YouPorn a las filas para adultos, con sus notas de acceso en el Reino Unido.
+- Las filas para adultos indican ya que no están en Sky Glass ni Sky Stream.
+- La nota de control parental cubre ya los canales para adultos de Freeview y Freely.
+- Los avisos 18+ ya no dicen que Freeview y Freely usen un PIN propio.
+- La fila de Babestation en Sky ya no habla de un PIN: Sky esconde los canales.
+- Adult Channel enlaza ya con el pack de Aylo; su antiguo dominio está en venta.
+- Sky 902 emite todo el día y los canales de Freely necesitan antena.
+- Añadido Xumo Play a los servicios gratis; en el Reino Unido solo está en Sky Glass y Stream.
+- La fila de XXX Girl Girl menciona ya la ventana gratis de 20:00 a 22:10 de los listados.
+- Añadido Boared Games TV, un sintonizador gratis de canales retro, a la lista sin cuenta.
+- Añadido BackWhen TV, otro reproductor gratis de canales retro, a la lista sin cuenta.
+- Boared Games TV y BackWhen TV aparecen ya entre las cuatro primeras fichas sin cuenta.
+- Acortados los textos de Boared Games y BackWhen para que las filas no se estiren.
+- Servicios gratis: 5SELECT ahora es 5DRAMA y Xumo Play también está en Sky Q.
+- Boared Games TV no tiene app para iPhone; en Internet Archive los derechos varían.
+- Aclarados los límites sin anuncios de ITVX y Channel 4, y textos de Samsung y YouTube.
+- Acortados los textos de CBS en Pluto TV y Xumo Play para igualar las filas.
+- En la lista gratis cada fila mide lo de su ficha más alta, no el bloque.
+- En móviles estrechos las fichas gratis y sin registro se ajustan al texto.
+- En móviles las fichas se ajustan al texto también por encima de 380 px.
+- Los estilos de las fichas usan un solo selector; nada cambia de aspecto.
+- Los enlaces de las fichas tienen ahora un área táctil de 40 px, en móvil y
+  en tablet.
