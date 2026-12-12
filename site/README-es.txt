@@ -860,3 +860,15 @@ Diciembre de 2026
   la lista de música. Ahora llevan sus propias líneas. La nota final ya no
   se queda sola en una última página casi vacía, así que la guía española
   para el móvil vuelve a tener 12 páginas.
+
+- Nueva fila: Christmas 24 (antes Movies 24), colocada después de Talking
+  Pictures TV. Da los números: Sky 312, Sky Glass/Stream 313 y Virgin 419, y
+  las versiones +1 en Sky 315, Sky Glass/Stream 314 y Virgin 420. Dice que el
+  canal es el nombre de invierno de Movies 24, de octubre a principios de
+  enero, y que viene con los paquetes de Sky y Virgin sin coste extra. Los
+  números se comprobaron el 12 de diciembre de 2026 en la lista de Sky para
+  Sky Glass y Sky Stream, en la guía de satélite de Sky y en la guía de
+  canales de Virgin.
+
+- Se han rehecho las guías con la fila nueva, en los dos idiomas, y ahora
+  llevan fecha de comprobación del 12 de diciembre de 2026.

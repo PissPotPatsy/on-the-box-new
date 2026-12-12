@@ -827,3 +827,14 @@ December 2026
   the builder read the channel list's Spanish lines for the music list. They
   now show their own lines. The closing note no longer lands alone on a
   near-empty last page, so the Spanish phone guide is back to 12 pages.
+
+- New row: Christmas 24 (was Movies 24), placed after Talking Pictures TV. It
+  gives the numbers: Sky 312, Sky Glass/Stream 313 and Virgin 419, with the
+  +1 versions on Sky 315, Sky Glass/Stream 314 and Virgin 420. It says the
+  channel is the winter name of Movies 24, from October to early January, and
+  that it comes with Sky and Virgin packages at no extra charge. The numbers
+  were checked on 12 December 2026 against Sky's own list for Sky Glass and
+  Sky Stream, Sky's satellite guide and Virgin's channel guide.
+
+- The printable guides were rebuilt with the new row, in both languages, and
+  now carry a checked date of 12 December 2026.

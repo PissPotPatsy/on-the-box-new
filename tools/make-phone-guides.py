@@ -20,7 +20,7 @@ from reportlab.platypus import (
 )
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "11 December 2026", "es": "11 de diciembre de 2026"}
+PRINTED = {"en": "12 December 2026", "es": "12 de diciembre de 2026"}
 TITLES = {"en": "On the Box — Live TV", "es": "On the Box — TV en directo"}
 SUBS = {
     "en": f"United Kingdom — every channel on the live TV list, checked {PRINTED['en']}",
@@ -103,7 +103,7 @@ def build(lang, source, target):
         target, pagesize=A4, lang="es" if lang == "es" else "en-GB",
         title=TITLES[lang], author="On the Box", subject=SUBS[lang],
         leftMargin=14 * mm, rightMargin=14 * mm,
-        topMargin=14 * mm, bottomMargin=17 * mm,
+        topMargin=12 * mm, bottomMargin=15 * mm,
     )
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="main",
                   leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)

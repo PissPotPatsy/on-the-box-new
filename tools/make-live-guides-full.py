@@ -12,7 +12,7 @@ import os
 import pymupdf
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "11 December 2026", "es": "11 de diciembre de 2026"}
+PRINTED = {"en": "12 December 2026", "es": "12 de diciembre de 2026"}
 
 PAGE_W, PAGE_H = 595.28, 841.89          # A4 portrait
 MARGIN_L, MARGIN_R = 34.0, 34.0
