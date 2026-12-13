@@ -1015,6 +1015,10 @@
       <div class="live-grid" id="noLogin"></div>
       <button class="more-free" id="noLoginMore" type="button" data-i18n="moreNoLogin" aria-expanded="false"></button>
 
+      <h2 class="section-title" data-i18n="boardTitle">Board games: watch and play</h2>
+      <p class="section-sub" data-i18n="boardSub">Not live telly, but the best board gaming on a screen — British channels that play and review games on YouTube for nothing, and a free table in the browser for a game of your own.</p>
+      <div class="live-grid" id="boardGames"></div>
+
       <h2 class="section-title" data-i18n="freeTitle">Watch free: films, box sets and live telly</h2>
       <p class="section-sub" data-i18n="freeSub">The broadcasters' own apps, Freeview, Freely and Channelbox for the live channels, and Tubi, YouTube, Pluto TV and Plex for films and box sets, plus 90sTV for 1990s clips — no subscription, no card. You pay in adverts, plus a TV licence for live channels and anything on iPlayer.</p>
       <div class="live-grid" id="freebies"></div>
@@ -1146,7 +1150,7 @@
 
   <footer>
     <span data-i18n="footerLine">Legal streaming only · UK availability and prices change often — check the service's own page before you commit.</span><br>
-    <span data-i18n="footerUpdated">Site&nbsp;updated 4&nbsp;December&nbsp;2026.</span><br>
+    <span data-i18n="footerUpdated">Site&nbsp;updated 13&nbsp;December&nbsp;2026.</span><br>
     <span data-i18n="footerGuides">Printable guides:</span>
     <span class="gl"><span style="white-space:nowrap"><a href="guides/live-tv-guide.pdf">English (PDF)</a></span>
     <span style="white-space:nowrap"> ·&nbsp;<a href="guides/live-tv-guide-es.pdf">Español (PDF)</a></span></span><br>
@@ -1765,6 +1769,20 @@ const NO_LOGIN = [
   {n:"Late Fee TV", u:"https://latefeetv.com/",
    s:{en:"Retro cable-style channels of public-domain films, cartoons and shorts — free, no account.",
       es:"Canales de cable retro con películas, dibujos y cortos de dominio público: gratis y sin cuenta."}},
+];
+
+// Board games on a screen: British channels that play and review games, and a
+// free browser table to play at. Not live telly, so the heading says so.
+const BOARD_GAMES = [
+  {n:"No Rolls Barred", u:"https://www.youtube.com/@NoRollsBarred",
+   s:{en:"British board-game club on YouTube: full plays of new games and twisted classics, live streams, and long Blood on the Clocktower sessions. Free, no account.",
+      es:"Club brit\u00e1nico de juegos de mesa en YouTube: partidas completas de novedades y cl\u00e1sicos retorcidos, directos y largas sesiones de Blood on the Clocktower. Gratis y sin cuenta."}},
+  {n:"Shut Up & Sit Down", u:"https://www.youtube.com/@shutupandsitdown",
+   s:{en:"British reviews with jokes, playthroughs and a long countdown of the best games: how a game really plays with friends. Free on YouTube, no account.",
+      es:"Rese\u00f1as brit\u00e1nicas con humor, partidas y una larga lista de los mejores juegos: c\u00f3mo se juega de verdad con amigos. Gratis en YouTube y sin cuenta."}},
+  {n:"Board Game Arena", u:"https://boardgamearena.com/",
+   s:{en:"Play more than 1,000 official board games in a browser, live or turn by turn. A free account can join any table, premium games included; only opening a table for the big titles needs the paid plan.",
+      es:"M\u00e1s de 1.000 juegos de mesa oficiales en el navegador, en directo o por turnos. Con una cuenta gratis entras en cualquier mesa, tambi\u00e9n de los juegos premium; solo abrir mesa de los t\u00edtulos grandes pide el plan de pago."}}
 ];
 
 const MUSIC = [
@@ -2693,6 +2711,8 @@ const LANG = {
     noAppCable: 'Satellite and cable only — no app',
     seePrice: 'See current price ↗', watchFree: 'Watch free ↗', open: 'Open ↗', free: 'Free',
     noLoginTag: 'No login',
+    boardTitle: 'Board games: watch and play',
+    boardSub: 'Not live telly, but the best board gaming on a screen — British channels that play and review games on YouTube for nothing, and a free table in the browser for a game of your own.',
     nlTitle: 'No sign-up: just press play',
     nlSub: 'The ones that genuinely want nothing from you — open the link and the film or channel starts, no account and no card. All are legal, licensed services: some run adverts, some are public-domain archives, and none of them are mirror sites or pirate streams.',
     moreNoLogin: 'More no-sign-up sites',
@@ -2738,7 +2758,7 @@ const LANG = {
     note4: '<strong>Casting to the telly:</strong> most of the apps on this page can throw the picture from your phone to the set. Open the app, tap the cast icon — a little screen with a wi-fi wave, usually top right — and pick your TV. The phone and the TV have to be on the same Wi-Fi.<ul><li><b>Chromecast built-in</b> — a Google TV Streamer, or any TV that lists Chromecast: iPlayer, ITVX, Channel 4, 5, Netflix, Prime Video, Disney+, HBO Max and NOW all cast.</li><li><b>AirPlay</b> — an Apple TV box, or a TV with AirPlay 2: the same apps, sent from an iPhone or iPad.</li><li><b>Sky boxes, Fire TV and Roku</b> — no standard cast button, so install the app on the box itself and sign in there.</li></ul>',
     note5: '<strong>Casting boxes and sticks:</strong> if your set can\'t cast and you are not buying a new TV, one of these plugs into an HDMI port and does the same&nbsp;job. <ul> <li><b>Google TV Streamer</b> — £99 at Argos, £149 from Google and Currys. The box that replaced the Chromecast, which Google stopped making in 2024. BBC iPlayer and Channel 4 both name the Streamer on their own lists; ITVX, 5, HBO Max and NOW still list only the older Chromecast with Google TV, so check before you buy this one. Netflix, Prime Video and Disney+ are on its store, and it casts from an Android&nbsp;phone.</li> <li><b>Fire TV Stick</b> — £59.99 for the HD one and £99.99 for the 4K Max, though Amazon cuts them hard in its sales: at the start of December 2026 the HD stick was £17.99 and the 4K Max £46.99. All four broadcasters list Fire TV, and so do HBO Max and NOW. Alexa sits in the remote; there is no Google Cast, so an iPhone can\'t throw to&nbsp;it.</li> <li><b>Roku Streaming Stick</b> — £29.99 for HD and £49.99 for 4K, with Currys taking £5 to £10 off in its sales. All four broadcasters list Roku, and HBO Max and NOW do too. The plainest menu of the&nbsp;four.</li> <li><b>Apple TV 4K</b> — £299 for the 128GB fourth-generation box Apple sells now; the older third-generation ones go for £150 to £170 while stock lasts. All four broadcasters list Apple TV, and HBO Max and NOW do too, and it takes AirPlay from an iPhone or&nbsp;iPad.</li> </ul> Prices checked on 2 December 2026; the app lists come from each broadcaster\'s and service\'s own supported-device pages, so check the box before you&nbsp;buy.',
     footerLine: "Legal streaming only · UK availability and prices change often — check the service's own page before you commit.",
-    footerUpdated: 'Site\u00A0updated 4\u00A0December\u00A02026.',
+    footerUpdated: 'Site\u00A0updated 13\u00A0December\u00A02026.',
     footerGuides: 'Printable guides:',
     footerGuidesPhone: 'For a phone:',
     footerGuidesWeb: 'In the browser:',
@@ -2813,6 +2833,8 @@ const LANG = {
     noAppCable: 'Solo en satélite y cable — sin app',
     seePrice: 'Ver precio actual ↗', watchFree: 'Ver gratis ↗', open: 'Abrir ↗', free: 'Gratis',
     noLoginTag: 'Sin cuenta',
+    boardTitle: 'Juegos de mesa: ver y jugar',
+    boardSub: 'No es tele en directo, pero es lo mejor de los juegos de mesa en pantalla: canales británicos que juegan y reseñan gratis en YouTube, y una mesa gratis en el navegador para jugar tú.',
     nlTitle: 'Sin registrarse: darle al play',
     nlSub: 'Los que de verdad no piden nada: abres el enlace y empieza la película o el canal, sin cuenta y sin tarjeta. Todos son servicios legales y con licencia: unos llevan anuncios, otros son archivos de dominio público, y ninguno es una web espejo ni una emisión pirata.',
     moreNoLogin: 'Más sitios sin registrarse',
@@ -2858,7 +2880,7 @@ const LANG = {
     note4: '<strong>Enviar a la tele (cast):</strong> casi todas las apps de esta página mandan la imagen del móvil a la tele. Abre la app, toca el icono de emitir —una pantallita con una onda de wifi, normalmente arriba a la derecha— y elige la tele. El móvil y la tele tienen que estar en la misma wifi.<ul><li><b>Chromecast integrado</b> — un Google TV Streamer o cualquier tele que lo lleve: iPlayer, ITVX, Channel 4, 5, Netflix, Prime Video, Disney+, HBO Max y NOW emiten sin problema.</li><li><b>AirPlay</b> — un Apple TV o una tele con AirPlay 2: las mismas apps, desde iPhone o iPad.</li><li><b>Decos de Sky, Fire TV y Roku</b> — no tienen botón de emitir estándar, así que instala la app en el aparato y entra allí.</li></ul>',
     note5: '<strong>Aparatos para emitir:</strong> si tu tele no emite y no vas a comprar otra, cualquiera de estos se enchufa al HDMI y hace lo&nbsp;mismo. <ul> <li><b>Google TV Streamer</b> — £99 en Argos y £149 en Google y Currys. Es el aparato que sustituyó al Chromecast, que Google dejó de fabricar en 2024. BBC iPlayer y Channel 4 lo nombran en sus propias listas; ITVX, 5, HBO Max y NOW todavía solo incluyen el Chromecast con Google TV anterior, así que compruébalo antes de comprar este. Netflix, Prime Video y Disney+ están en su tienda, y emite desde un móvil&nbsp;Android.</li> <li><b>Fire TV Stick</b> — £59.99 el HD y £99.99 el 4K Max, aunque Amazon los baja mucho en sus rebajas: a principios de diciembre de 2026 el HD estaba a £17.99 y el 4K Max a £46.99. Las cuatro cadenas incluyen Fire TV, y HBO Max y NOW también. Alexa está en el mando; no tiene Google Cast, así que un iPhone no puede emitir a&nbsp;él.</li> <li><b>Roku Streaming Stick</b> — £29.99 el HD y £49.99 el 4K, y Currys quita entre £5 y £10 en sus rebajas. Las cuatro cadenas incluyen Roku, y HBO Max y NOW también. El menú más sencillo de los&nbsp;cuatro.</li> <li><b>Apple TV 4K</b> — £299 el de 128 GB de cuarta generación que vende Apple ahora; los de tercera generación van por £150 a £170 mientras queden. Las cuatro cadenas incluyen Apple TV, y HBO Max y NOW también, y acepta AirPlay desde iPhone o&nbsp;iPad.</li> </ul> Precios comprobados el 2 de diciembre de 2026; las listas de apps salen de las páginas de dispositivos compatibles de cada cadena y servicio, así que mira el aparato antes de&nbsp;comprarlo.',
     footerLine: 'Solo streaming legal · La disponibilidad y los precios en el Reino Unido cambian a menudo — consulta la página del propio servicio antes de contratar.',
-    footerUpdated: 'Sitio actualizado el\u00A04\u00A0de\u00A0diciembre\u00A0de\u00A02026.',
+    footerUpdated: 'Sitio actualizado el\u00A013\u00A0de\u00A0diciembre\u00A0de\u00A02026.',
     footerGuides: 'Guías para imprimir:',
     footerGuidesPhone: 'Para el móvil:',
     footerGuidesWeb: 'En el navegador:',
@@ -3232,6 +3254,7 @@ function renderLive(){
     </div>`;
   document.getElementById('freebies').innerHTML = FREEBIES.map((f, i) => freeCard(f, i >= FREE_SHORT, t('free'))).join('');
   document.getElementById('noLogin').innerHTML = NO_LOGIN.map((f, i) => freeCard(f, i >= NOLOGIN_SHORT, t('noLoginTag'))).join('');
+  document.getElementById('boardGames').innerHTML = BOARD_GAMES.map(f => freeCard(f, false, t('free'))).join('');
   syncFreeMore();
   syncNoLoginMore();
   syncPayMore();

@@ -177,6 +177,11 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The Live TV tab has a new section, “Board games: watch and play”, with three
+  free places to watch or play: No Rolls Barred and Shut Up & Sit Down on
+  YouTube (both British, no account) and Board Game Arena, where a free
+  account joins any table and only opening a table for the premium titles
+  needs the paid plan. Checked 13 December 2026.
 - The catalogue now has a one-tap “Led by women” filter, next to “Free to
   watch only”, and a “Free and led by women” switch for the 18 titles
   that are both. The genre counts follow whichever filters are on.

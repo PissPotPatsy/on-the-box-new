@@ -193,6 +193,11 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- La pestaña de TV en directo tiene una sección nueva, «Juegos de mesa: ver y
+  jugar», con tres sitios gratis para ver o jugar: No Rolls Barred y Shut Up
+  & Sit Down en YouTube (británicos, sin cuenta) y Board Game Arena, donde una
+  cuenta gratis entra en cualquier mesa y solo abrir mesa de los títulos
+  premium pide el plan de pago. Comprobado el 13 de diciembre de 2026.
 - El catálogo tiene ahora un filtro de un toque, «Protagonizadas por mujeres»,
   junto a «Solo gratis», y otro, «Gratis y protagonizadas por mujeres»,
   para los 18 títulos que cumplen las dos cosas.
