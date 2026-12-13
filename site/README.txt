@@ -25,6 +25,7 @@ on-the-box/             the same page as a folder, for putting the site online
   icon-192.png
   icon-512.png
   icon-maskable-512.png
+  guides/               the six guides again, so the folder works on its own
 README.txt              this file
 install-android.png     the Android install steps as a picture for your phone
 install-android-es.png  the same picture in Spanish
@@ -846,3 +847,9 @@ December 2026
 - New live row: Scholastic TV (227 channels). A free app, not a live channel:
   Clifford, The Magic School Bus, the original Goosebumps and more, on Roku,
   Fire TV, Apple TV and Android, with adverts.
+
+- The page in the zip's on-the-box/ folder now carries the guides inside it
+  too, in on-the-box/guides/. Before, its six guide links pointed at a guides
+  folder that was not in that folder, so they ended in a page-not-found
+  error. That copy is the one this readme tells you to upload to a static
+  host, so its guide links now work on their own, in both languages.

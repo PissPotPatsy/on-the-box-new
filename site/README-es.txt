@@ -27,6 +27,8 @@ on-the-box/             la misma página como carpeta, para publicarla online
   icon-192.png
   icon-512.png
   icon-maskable-512.png
+  guides/               las seis guías otra vez, para que la carpeta
+                        funcione por sí sola
 README.txt              la versión en inglés de este archivo
 install-android.png     los pasos de instalación en Android, en una imagen
 install-android-es.png  la misma imagen en español
@@ -881,3 +883,10 @@ Diciembre de 2026
 - Nueva fila en Directo: Scholastic TV (227 canales). Una app gratis, no un
   canal en directo: Clifford, The Magic School Bus, la serie original de
   Goosebumps y más, en Roku, Fire TV, Apple TV y Android, con anuncios.
+
+- La página de la carpeta on-the-box/ del zip lleva ahora también las guías
+  dentro, en on-the-box/guides/. Antes sus seis enlaces a las guías apuntaban
+  a una carpeta guides que no estaba ahí, así que daban un error de página no
+  encontrada. Esa copia es la que este archivo dice que subas a un
+  alojamiento estático, así que sus enlaces a las guías ya funcionan solos,
+  en los dos idiomas.
