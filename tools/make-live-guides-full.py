@@ -14,6 +14,21 @@ import pymupdf
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
 PRINTED = {"en": "12 December 2026", "es": "12 de diciembre de 2026"}
 
+# The board games group from the site. Not a channel and not live telly, so it
+# closes the sheet as its own short section.
+BOARD = {
+    "en": [
+        ("No Rolls Barred", "YouTube - free, no account: full plays, live streams, Blood on the Clocktower"),
+        ("Shut Up & Sit Down", "YouTube - free, no account: British reviews and playthroughs"),
+        ("Board Game Arena", "boardgamearena.com - browser games; free account, paid plan for the top titles"),
+    ],
+    "es": [
+        ("No Rolls Barred", "YouTube - gratis y sin cuenta: partidas completas, directos, Blood on the Clocktower"),
+        ("Shut Up & Sit Down", "YouTube - gratis y sin cuenta: reseñas y partidas británicas"),
+        ("Board Game Arena", "boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes"),
+    ],
+}
+
 PAGE_W, PAGE_H = 595.28, 841.89          # A4 portrait
 MARGIN_L, MARGIN_R = 34.0, 34.0
 TOP, BOTTOM = 42.0, 40.0
@@ -26,7 +41,9 @@ RED = (0.702, 0.0706, 0.1725)
 INK = (0.0784, 0.0863, 0.102)
 GREY = (0.361, 0.392, 0.439)
 
-ROW = 11.3
+# The sheet also carries the three board games rows now; a slightly tighter row
+# rhythm keeps both languages on the same number of pages.
+ROW = 10.85
 HEAD_GAP = 17.0
 HEAD_TO_ROWS = 14.0
 
@@ -89,6 +106,7 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
                 f"comprobados el {PRINTED[lang]}")
     chan_head = "Channels and where to find them" if en else "Canales y dónde encontrarlos"
     music_head = "Music channels" if en else "Canales de música"
+    board_head = "Board games: watch and play" if en else "Juegos de mesa: ver y jugar"
     lead = (f"Where to watch films and telly: {SITE}" if en
             else f"Dónde ver cine y series: {SITE}")
     vizio = ("Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV."
@@ -196,6 +214,10 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
     heading(music_head)
     for i, m in enumerate(music):
         row(m[0], m[1] if en else music_es[i])
+
+    heading(board_head)
+    for name, where in BOARD[lang]:
+        row(name, where)
 
     total = len(doc)
     for n, page in enumerate(doc, start=1):

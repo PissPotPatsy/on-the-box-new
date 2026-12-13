@@ -17,6 +17,7 @@ TEXT = {
         lead=(f"Where to watch films and telly: {SITE}<br>Vizio: the set has no browser, "
               "so open this guide in Chrome and cast it to the TV."),
         channels="Channels and where to find them", music="Music channels",
+        board="Board games: watch and play",
         note="Channel numbers change; check the site for the current list.",
     ),
     "es": dict(
@@ -26,8 +27,24 @@ TEXT = {
         lead=(f"Dónde ver cine y series: {SITE}<br>Vizio: la tele no tiene navegador, "
               "así que abre esta guía en Chrome y envíala a la tele."),
         channels="Canales y dónde encontrarlos", music="Canales de música",
+        board="Juegos de mesa: ver y jugar",
         note="Los números de canal cambian; consulta la web para la lista actual.",
     ),
+}
+
+# The board games group from the site: not a channel, so it gets its own last
+# section, with a line saying what each one is.
+BOARD = {
+    "en": [
+        ("No Rolls Barred", "YouTube - free, no account: full plays, live streams, Blood on the Clocktower"),
+        ("Shut Up & Sit Down", "YouTube - free, no account: British reviews and playthroughs"),
+        ("Board Game Arena", "boardgamearena.com - browser games; free account, paid plan for the top titles"),
+    ],
+    "es": [
+        ("No Rolls Barred", "YouTube - gratis y sin cuenta: partidas completas, directos, Blood on the Clocktower"),
+        ("Shut Up & Sit Down", "YouTube - gratis y sin cuenta: reseñas y partidas británicas"),
+        ("Board Game Arena", "boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes"),
+    ],
 }
 
 CSS = """
@@ -80,13 +97,13 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
     es = lang == "es"
     names_es = names_es or {}
 
-    def rows(items, es_items):
+    def rows(items, es_items, rename=True):
         out = []
         for i, item in enumerate(items):
             name, where = item[0], item[1]
             # each list has its own Spanish lines: channels and music do not share them
             w = es_items[i] if es else where
-            if es and names_es.get(str(i)):
+            if es and rename and names_es.get(str(i)):
                 name = names_es[str(i)]
             out.append(
                 '<li><span class="name">%s</span>'
@@ -114,6 +131,11 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
   <h2>{t['music']}</h2>
   <ul class="list">
 {rows(music, music_es)}
+  </ul>
+
+  <h2>{t['board']}</h2>
+  <ul class="list">
+{rows(BOARD['en'], [w for _, w in BOARD['es']], rename=False)}
   </ul>
 
   <footer>On the Box — {SITE} · {t['note']}</footer>

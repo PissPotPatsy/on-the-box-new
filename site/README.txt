@@ -177,6 +177,10 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The printable guides now end with the same board games group, in both
+  languages: the two web pages, the two print PDFs and the two phone PDFs.
+  The print rows sit a little closer together, so each language still prints
+  as five A4 pages.
 - The Live TV tab has a new section, “Board games: watch and play”, with three
   free places to watch or play: No Rolls Barred and Shut Up & Sit Down on
   YouTube (both British, no account) and Board Game Arena, where a free

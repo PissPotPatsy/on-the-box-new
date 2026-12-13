@@ -193,6 +193,10 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las guías imprimibles terminan ahora con el mismo grupo de juegos de mesa, en
+  los dos idiomas: las dos webs, los dos PDF de imprenta y los dos PDF para el
+  móvil. Las filas van un poco más juntas, así que cada idioma sigue saliendo
+  en cinco páginas A4.
 - La pestaña de TV en directo tiene una sección nueva, «Juegos de mesa: ver y
   jugar», con tres sitios gratis para ver o jugar: No Rolls Barred y Shut Up
   & Sit Down en YouTube (británicos, sin cuenta) y Board Game Arena, donde una
