@@ -193,6 +193,11 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se quitó la fila CNN International de la lista en directo, en los dos idiomas.
+  La fila decía que CNN International era gratis en cnn.com, pero ahora cnn.com
+  lleva a una página de vídeo que pide un operador de televisión, así que lo de
+  gratis ya no era cierto. Comprobado el 14 de diciembre de 2026. Las cuatro
+  guías tienen ahora 228 canales, 5 páginas para imprimir y 12 para el móvil.
 - Botones de Google Play arreglados. Trece filas ya no muestran botón, porque la
   búsqueda devolvía otra app o nada útil: Anime-Planet, GINX TV, B4U Movies,
   B4U Music, That's TV, TRT World, Television X, Xpanded TV, Babestation,

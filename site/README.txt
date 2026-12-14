@@ -177,6 +177,11 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Removed the CNN International row from the live list, in both languages. The
+  row said CNN International was free on cnn.com, but cnn.com now sends viewers
+  to a watch page that asks for a TV provider, so the free claim no longer
+  held. Checked on 14 December 2026. The four guides are now 228 channels,
+  5 pages for print and 12 for a phone.
 - Google Play buttons cleaned up. Thirteen rows no longer show one, because the
   search turned up a different app or nothing usable: Anime-Planet, GINX TV,
   B4U Movies, B4U Music, That's TV, TRT World, Television X, Xpanded TV,
