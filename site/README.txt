@@ -177,6 +177,9 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The two web guides name Android TV and Google TV at the top as well: those
+  sets have no browser either, so the line sends the reader to the Google
+  Play Store first. The printed PDFs are unchanged.
 - The "On your TV" steps now cover Android TV and Google TV sets: they have
   no browser of their own, so the steps open the Google Play Store from the
   apps row, get a browser from it, then type the site address.

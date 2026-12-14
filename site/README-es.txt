@@ -193,6 +193,9 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías web nombran también Android TV y Google TV arriba: esas
+  teles tampoco traen navegador, así que la línea manda primero a Google
+  Play Store. Los PDF para imprimir no cambian.
 - Los pasos «En tu tele» incluyen ahora las teles Android TV y Google TV: no
   traen navegador propio, así que los pasos abren Google Play Store desde la
   fila de apps, instalan un navegador desde ahí y escriben la dirección de la
