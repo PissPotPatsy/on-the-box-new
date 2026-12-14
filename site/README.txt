@@ -177,6 +177,14 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The Pokémon TV row's Watch live button now opens the UK Pluto TV address for
+  the channel (pluto.tv/uk/live-tv/6683cd71a1d7ad000866ec6a) instead of the
+  US one (6675c7868768aa0008d7f1c7). Pluto TV keeps a separate station ID for
+  each country, and the US one sent UK visitors to the American copy of the
+  page. Where the facts come from: the channel lists the EPG project keeps
+  for Pluto TV (pluto.tv_uk and pluto.tv_us), and the same channel logo under
+  both IDs, checked on 14 December 2026. The guides and PDFs carry no links,
+  so only the page and the zip changed.
 - New live row: VHS Vault, the retro video shop from BackWhen TV. It gives
   1980–2005 films and series on 3D video-tape shelves you flip with the
   remote, in an app for Android TV, Google TV, Fire TV, phones and tablets.

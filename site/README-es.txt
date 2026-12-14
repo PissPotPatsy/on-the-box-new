@@ -193,6 +193,16 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- El botón Ver en directo de la fila Pokémon TV abre ahora la dirección
+  británica del canal en Pluto TV
+  (pluto.tv/uk/live-tv/6683cd71a1d7ad000866ec6a) en lugar de la de EE. UU.
+  (6675c7868768aa0008d7f1c7). Pluto TV usa un identificador distinto en cada
+  país, y el de EE. UU. llevaba a los visitantes británicos a la copia
+  estadounidense de la página. De dónde salen los datos: las listas de
+  canales que mantiene el proyecto EPG para Pluto TV (pluto.tv_uk y
+  pluto.tv_us), y el mismo logo del canal con los dos identificadores,
+  comprobado el 14 de diciembre de 2026. Las guías y los PDF no llevan
+  enlaces, así que solo cambiaron la página y el zip.
 - Nueva fila en Directo: VHS Vault, la tienda de vídeo retro de BackWhen TV.
   Da películas y series de 1980 a 2005 en estanterías de cintas en 3D que se
   recorren con el mando, en una app para Android TV, Google TV, Fire TV,
