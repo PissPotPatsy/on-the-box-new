@@ -177,6 +177,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The Animation and Zombie buttons under the tabs were removed, because the
+  Family tab lists the Animation shelf and the Horror tab lists the Zombie
+  shelf. The Kids button is back, so the Kids shelf can still be picked inside
+  any tab. Both languages, 14 December 2026. No channel row changed, so the
+  live list is still 242 rows and the guides and their PDFs are the same as
+  before.
 - The Kids button under the tabs was removed too, because the Kids tab does the
   same job. Both languages, 14 December 2026. No channel row changed, so the
   live list is still 242 rows and the guides and their PDFs are the same as

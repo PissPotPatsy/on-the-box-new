@@ -193,6 +193,12 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se quitaron los botones Animación y Zombis de debajo de las pestañas, porque
+  la pestaña Familiar lista el estante Animación y la pestaña Terror lista el
+  estante Zombis. El botón Infantil vuelve, para poder elegir el estante
+  Infantil dentro de cualquier pestaña. En los dos idiomas, 14 de diciembre de
+  2026. No cambió ninguna fila de canales, así que la lista sigue con 242 filas
+  y las guías y sus PDF son los mismos de antes.
 - También se quitó el botón Infantil de debajo de las pestañas, porque la
   pestaña Infantil hace lo mismo. En los dos idiomas, 14 de diciembre de 2026.
   No cambió ninguna fila de canales, así que la lista sigue con 242 filas y las
