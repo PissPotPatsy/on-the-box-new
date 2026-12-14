@@ -177,6 +177,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 older titles were added: 20 films and 15 series, all first shown before
+  1990. The VCR movies tab now lists 51 films. Eight of the new films are only
+  to rent or buy; the others are free or on a subscription. Where each one
+  plays in the UK was checked on JustWatch UK on 14 December 2026. Both
+  languages. The catalogue now holds 440 titles. No channel row changed, so
+  the live list is still 242 rows and the guides and their PDFs are the same
+  as before.
 - The Animation and Zombie buttons under the tabs were removed, because the
   Family tab lists the Animation shelf and the Horror tab lists the Zombie
   shelf. The Kids button is back, so the Kids shelf can still be picked inside

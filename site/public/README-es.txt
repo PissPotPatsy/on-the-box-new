@@ -193,6 +193,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron 35 títulos antiguos: 20 películas y 15 series, todas emitidas por
+  primera vez antes de 1990. La pestaña Cine VHS ya lista 51 películas. Ocho de
+  las películas nuevas solo se pueden alquilar o comprar; las demás son gratis
+  o están en un servicio de suscripción. Dónde se ve cada una en el Reino Unido
+  se comprobó en JustWatch UK el 14 de diciembre de 2026. En los dos idiomas. El
+  catálogo ya tiene 440 títulos. No cambió ninguna fila de canales, así que la
+  lista sigue con 242 filas y las guías y sus PDF son los mismos de antes.
 - Se quitaron los botones Animación y Zombis de debajo de las pestañas, porque
   la pestaña Familiar lista el estante Animación y la pestaña Terror lista el
   estante Zombis. El botón Infantil vuelve, para poder elegir el estante
