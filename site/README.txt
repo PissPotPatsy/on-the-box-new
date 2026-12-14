@@ -177,6 +177,9 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The "On your TV" steps now cover Android TV and Google TV sets: they have
+  no browser of their own, so the steps open the Google Play Store from the
+  apps row, get a browser from it, then type the site address.
 - Big text keeps the sheet the same width, so the page no longer jumps
   sideways when the size changes, and the switch buttons are bigger for a remote.
 - Both web guides have a small text size switch: Normal or Big text, chosen

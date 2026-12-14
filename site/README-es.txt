@@ -193,6 +193,10 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Los pasos «En tu tele» incluyen ahora las teles Android TV y Google TV: no
+  traen navegador propio, así que los pasos abren Google Play Store desde la
+  fila de apps, instalan un navegador desde ahí y escriben la dirección de la
+  web.
 - El texto Grande mantiene el ancho de la hoja, así la página ya no salta de
   lado al cambiar el tamaño, y los botones del selector son más grandes para el mando.
 - Las dos guías web tienen un selector de tamaño de texto: Normal o texto
