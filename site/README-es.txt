@@ -193,6 +193,14 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Botones de Google Play arreglados. Trece filas ya no muestran botón, porque la
+  búsqueda devolvía otra app o nada útil: Anime-Planet, GINX TV, B4U Movies,
+  B4U Music, That's TV, TRT World, Television X, Xpanded TV, Babestation,
+  XVideos, Pornhub, XNXX y YouPorn. MUTV y LFCTV abren ahora su propia página
+  de la app en vez de una búsqueda: Manchester United TV - MUTV, y ALL RED
+  Video, la app que antes se llamaba LFCTV GO. Comprobado en Google Play el
+  14 de diciembre de 2026. Las guías y los PDF no llevan enlaces, así que solo
+  cambiaron la página y el zip.
 - El botón Ver en directo de la fila Pokémon TV abre ahora la dirección
   británica del canal en Pluto TV
   (pluto.tv/uk/live-tv/6683cd71a1d7ad000866ec6a) en lugar de la de EE. UU.

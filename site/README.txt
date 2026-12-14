@@ -177,6 +177,14 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Google Play buttons cleaned up. Thirteen rows no longer show one, because the
+  search turned up a different app or nothing usable: Anime-Planet, GINX TV,
+  B4U Movies, B4U Music, That's TV, TRT World, Television X, Xpanded TV,
+  Babestation, XVideos, Pornhub, XNXX and YouPorn. MUTV and LFCTV now open
+  their own app pages instead of a search: Manchester United TV - MUTV, and
+  ALL RED Video, the app that used to be called LFCTV GO. Checked on Google
+  Play on 14 December 2026. The guides and PDFs carry no links, so only the
+  page and the zip changed.
 - The Pokémon TV row's Watch live button now opens the UK Pluto TV address for
   the channel (pluto.tv/uk/live-tv/6683cd71a1d7ad000866ec6a) instead of the
   US one (6675c7868768aa0008d7f1c7). Pluto TV keeps a separate station ID for

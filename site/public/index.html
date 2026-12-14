@@ -2050,8 +2050,8 @@ const WATCH = {
   tg4:     ['https://www.tg4.ie/',                   'TG4'],
   cula4:   ['https://cula4.com/',                    'Cúla4'],
   racingtv:['https://www.racingtv.com/',             'Racing TV'],
-  mutv:    ['https://www.manutd.com/en/mutv',        'MUTV'],
-  lfctv:   ['https://www.liverpoolfc.com/watch',     'LFCTV'],
+  mutv:    ['https://www.manutd.com/en/mutv',        'https://play.google.com/store/apps/details?id=com.mutv.manutd'],
+  lfctv:   ['https://www.liverpoolfc.com/watch',     'https://play.google.com/store/apps/details?id=com.liverpoolfc.goapp'],
   travelxp:['https://www.travelxp.com/en',           'Travelxp'],
   ginx:    ['https://www.ginx.tv/en',                'GINX TV'],
   redbull: ['https://www.redbull.tv/',                'Red Bull TV'],
@@ -2118,9 +2118,11 @@ const LIVE_KEYS = new Set(['bbcone','bbcthree','cbbc','parl','alba','bbcscot','b
   'itv1','itv2','itv3','itv4','c5','c5star','c5action','c5drama','c5usa',
   'pokemon']);
 // apps whose Android lookup name is null but whose button still needs a name
-const APP_NAMES = {stvp: 'Samsung TV Plus'};
+const APP_NAMES = {stvp: 'Samsung TV Plus', mutv: 'MUTV', lfctv: 'LFCTV'};
 // apps that live on one kind of box only, so a Play Store search finds nothing
-const NO_ANDROID = new Set(['playlet', 'bcvhs', 'movy', 'vhsvault']);
+const NO_ANDROID = new Set(['playlet', 'bcvhs', 'movy', 'vhsvault',
+  'animeplanet', 'ginx', 'b4umovies', 'b4umusic', 'thatstv', 'trtworld',
+  'tvx', 'xpanded', 'babe', 'xvideos', 'pornhub', 'xnxx', 'youporn']);
 
 const CHANNELS = [
   ["BBC One", "BBC iPlayer (free) · Freeview 1 · Freely 1 · Sky · Virgin — free", 'bbcone'],
@@ -3200,14 +3202,14 @@ function chanRow([n, w, key, note, label], i, esWheres, esNames){
   const name = (lang === 'es' && esNames && esNames[i]) ? esNames[i] : n;
   const where = (lang === 'es' && esWheres && esWheres[i]) ? esWheres[i] : w;
   const app = key ? WATCH[key] : null;
-  const appName = app ? (app[1] || APP_NAMES[key]) : null;
+  const appName = app ? (APP_NAMES[key] || (app[1] && !app[1].startsWith('http') ? app[1] : null)) : null;
   // a WATCH entry can carry its own translated button wording in third place
   const ownLabel = app && app[2] ? t(app[2]) : label;
   const acts = app
     ? `<span class="acts">` +
       `<a class="live" href="${app[0]}" target="_blank" rel="noopener">${esc(ownLabel ? ownLabel + ' ↗' : (key && LIVE_KEYS.has(key)) ? t('watchLive') : appName ? appName + ' ↗' : t('watchLive'))}</a>` +
       (app[1] && !NO_ANDROID.has(key)
-        ? `<a href="https://play.google.com/store/search?q=${encodeURIComponent(app[1])}&c=apps&amp;hl=en_GB&amp;gl=GB" target="_blank" rel="noopener">${esc(t('androidApp'))}</a>`
+        ? `<a href="${app[1].startsWith('http') ? app[1] : `https://play.google.com/store/search?q=${encodeURIComponent(app[1])}&c=apps&amp;hl=en_GB&amp;gl=GB`}" target="_blank" rel="noopener">${esc(t('androidApp'))}</a>`
         : '') +
       `</span>`
     : note ? `<span class="noapp">${esc(t(note))}</span>`
