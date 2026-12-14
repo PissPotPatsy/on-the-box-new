@@ -688,11 +688,13 @@
       position:absolute;width:1px;height:1px;padding:0;margin:-1px;
       overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
     }
-    /* phones: the labels shrink to short words, so all five tabs sit on one row
-       without sliding; the scroll and snap stay as a safety net on a tiny screen */
+    /* phones: the labels shrink to short words and the nine tabs slide sideways;
+       the fade on the right says there are more of them */
     .tabs{
       gap:6px;margin:6px -16px 0;padding:0 16px;
-      justify-content:center;scroll-snap-type:x proximity;
+      justify-content:flex-start;scroll-snap-type:x proximity;
+      -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 24px),transparent 100%);
+      mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 24px),transparent 100%);
     }
     .tabs button{
       font-size:12px;padding:0 7px;min-height:44px;min-width:46px;flex:0 0 auto;
@@ -979,6 +981,10 @@
       <button data-filter="movie" data-i18n="tabMovie" data-i18n-short="tabMovieS">Films</button>
       <button data-filter="tv" data-i18n="tabTv" data-i18n-short="tabTvS">Telly</button>
       <button data-filter="kids" data-i18n="tabKids" data-i18n-short="tabKidsS">Kids</button>
+      <button data-filter="vcr" data-i18n="tabVcr" data-i18n-short="tabVcrS">VCR movies</button>
+      <button data-filter="family" data-i18n="tabFamily" data-i18n-short="tabFamilyS">Family</button>
+      <button data-filter="horror" data-i18n="tabHorror" data-i18n-short="tabHorrorS">Horror</button>
+      <button data-filter="comedy" data-i18n="tabComedy" data-i18n-short="tabComedyS">Comedy</button>
       <button data-filter="live" data-i18n="tabLive" data-i18n-short="tabLiveS">Live TV &amp; channels</button>
     </div>
   </div>
@@ -2706,9 +2712,11 @@ const LANG = {
     searchPh: 'Search a film, show or channel… e.g. Slow Horses, Dune, Bake Off',
     searchPhShort: 'Search a film, show or channel… e.g. Dune',
     chanHits: 'Channels that match',
-    tabAll: 'Everything', tabMovie: 'Films', tabTv: 'Telly', tabKids: 'Kids', tabLive: 'Live TV & channels',
-    // short forms, used on a phone so all five tabs fit across the screen
-    tabAllS: 'All', tabMovieS: 'Films', tabTvS: 'Telly', tabKidsS: 'Kids', tabLiveS: 'Live TV',
+    tabAll: 'Everything', tabMovie: 'Films', tabTv: 'Telly', tabKids: 'Kids',
+    tabVcr: 'VCR movies', tabFamily: 'Family', tabHorror: 'Horror', tabComedy: 'Comedy', tabLive: 'Live TV & channels',
+    // short forms, used on a phone where the tab row slides sideways
+    tabAllS: 'All', tabMovieS: 'Films', tabTvS: 'Telly', tabKidsS: 'Kids',
+    tabVcrS: 'VCR', tabFamilyS: 'Family', tabHorrorS: 'Horror', tabComedyS: 'Comedy', tabLiveS: 'Live TV',
     freeOnly: '✦ Free to watch only',
     womenOnly: '♀ Led by women',
     freeWomen: '✦♀ Free and led by women',
@@ -2832,8 +2840,10 @@ const LANG = {
     searchPh: 'Busca una película, serie o canal… p. ej. Slow Horses, Dune, Bake Off',
     searchPhShort: 'Busca una película, serie o canal… p. ej. Dune',
     chanHits: 'Canales que coinciden',
-    tabAll: 'Todo', tabMovie: 'Películas', tabTv: 'Series', tabKids: 'Infantil', tabLive: 'TV en directo y canales',
-    tabAllS: 'Todo', tabMovieS: 'Películas', tabTvS: 'Series', tabKidsS: 'Infantil', tabLiveS: 'Directo',
+    tabAll: 'Todo', tabMovie: 'Películas', tabTv: 'Series', tabKids: 'Infantil',
+    tabVcr: 'Cine VHS', tabFamily: 'Familiar', tabHorror: 'Terror', tabComedy: 'Comedia', tabLive: 'TV en directo y canales',
+    tabAllS: 'Todo', tabMovieS: 'Películas', tabTvS: 'Series', tabKidsS: 'Infantil',
+    tabVcrS: 'VHS', tabFamilyS: 'Familiar', tabHorrorS: 'Terror', tabComedyS: 'Comedia', tabLiveS: 'Directo',
     freeOnly: '✦ Solo gratis',
     womenOnly: '♀ Protagonizadas por mujeres',
     freeWomen: '✦♀ Gratis y protagonizadas por mujeres',
@@ -3163,6 +3173,11 @@ function renderCatalog(){
     if (filter === 'movie' && it.k !== 'movie') return false;
     if (filter === 'tv' && it.k !== 'tv' && !notice(it)) return false;
     if (filter === 'kids' && it.g !== 'Kids') return false;
+    // the four genre tabs are shortcuts to the shelves people ask for by name
+    if (filter === 'vcr' && !(it.k === 'movie' && it.y < 1990)) return false;
+    if (filter === 'family' && it.g !== 'Kids' && it.g !== 'Animation') return false;
+    if (filter === 'horror' && it.g !== 'Horror' && it.g !== 'Zombie') return false;
+    if (filter === 'comedy' && it.g !== 'Comedy') return false;
     if (grownOnly && !isGrown(it)) return false;
     if (womenOnly && !it.w) return false;
     if (genre === 'classics' && it.y >= 1990) return false;
@@ -3183,7 +3198,9 @@ function renderCatalog(){
   }
 
   shown = items;
-  const chanHits = q && filter !== 'movie' ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {
+  // channel results belong to the tabs that list telly: a genre shelf shows films
+  const wideTab = filter === 'all' || filter === 'tv' || filter === 'kids';
+  const chanHits = q && wideTab ? CHANNELS.map((r, i) => [r, i]).filter(([r, i]) => {
     if (filter === 'kids' && !KIDS_CHANNELS.has(r[0])) return false;
     const nm = (lang === 'es' && CH_NAME_ES[i]) ? CH_NAME_ES[i] : r[0];
     const wh = (lang === 'es' && CH_ES[i]) ? CH_ES[i] : r[1];
@@ -3428,7 +3445,12 @@ function genreCounts(){
 // the open tab decides which titles a tally counts
 function inTab(it){
   return filter === 'kids' ? it.g === 'Kids'
-    : filter === 'movie' ? it.k === 'movie' : filter === 'tv' ? it.k === 'tv' : true;
+    : filter === 'movie' ? it.k === 'movie'
+    : filter === 'tv' ? it.k === 'tv'
+    : filter === 'vcr' ? (it.k === 'movie' && it.y < 1990)
+    : filter === 'family' ? (it.g === 'Kids' || it.g === 'Animation')
+    : filter === 'horror' ? (it.g === 'Horror' || it.g === 'Zombie')
+    : filter === 'comedy' ? it.g === 'Comedy' : true;
 }
 
 // each switch shows how many titles in this tab it would leave you with
@@ -3572,6 +3594,10 @@ function dlName(){
   if (filter === 'movie') parts.push(es ? 'peliculas' : 'films');
   else if (filter === 'tv') parts.push(es ? 'series' : 'series');
   else if (filter === 'kids') parts.push(es ? 'infantil' : 'kids');
+  else if (filter === 'vcr') parts.push(es ? 'cine-vhs' : 'vcr-movies');
+  else if (filter === 'family') parts.push(es ? 'familiar' : 'family');
+  else if (filter === 'horror') parts.push(es ? 'terror' : 'horror');
+  else if (filter === 'comedy') parts.push(es ? 'comedia' : 'comedy');
   if (genre !== 'all') parts.push(plain(gname(genre)));
   if (freeOnly) parts.push(es ? 'gratis' : 'free');
   if (womenOnly) parts.push(es ? 'mujeres' : 'women');

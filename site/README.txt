@@ -177,6 +177,14 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Four tabs were added to the top of the page: VCR movies, Family, Horror and
+  Comedy. VCR movies lists the films made before 1990. Family lists the films
+  and series for the whole family, from the Kids and Animation shelves. Horror
+  lists horror and zombie titles, and Comedy lists the comedy shelf. On a phone
+  the tab row now slides sideways and the tab you tap comes into view, and the
+  CSV download is named after the open tab. Both languages, 14 December 2026.
+  No channel row changed, so the live list is still 242 rows and the guides and
+  their PDFs are the same as before.
 - The Freeview numbers for CBBC and CBeebies were wrong: both rows said
   "Freeview 201–204". CBBC is on Freeview 201 and CBBC HD on 203. CBeebies is
   on 202 and CBeebies HD on 204. The rows now say that, and the CBBC / CBeebies

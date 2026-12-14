@@ -193,6 +193,15 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron cuatro pestañas arriba: Cine VHS, Familiar, Terror y Comedia.
+  Cine VHS lista las películas hechas antes de 1990. Familiar lista las
+  películas y series para toda la familia, de los estantes Infantil y Animación.
+  Terror lista los títulos de terror y zombis, y Comedia lista el estante de
+  comedia. En el móvil la fila de pestañas se desliza de lado y la pestaña que
+  tocas se pone a la vista, y la descarga CSV lleva el nombre de la pestaña
+  abierta. En los dos idiomas, 14 de diciembre de 2026. No cambió ninguna fila
+  de canales, así que la lista sigue con 242 filas y las guías y sus PDF son
+  los mismos de antes.
 - Los números de Freeview de CBBC y CBeebies estaban mal: las dos filas ponían
   «Freeview 201–204». CBBC está en Freeview 201 y CBBC HD en el 203. CBeebies
   está en el 202 y CBeebies HD en el 204. Las filas ya ponen eso, y la tarjeta
