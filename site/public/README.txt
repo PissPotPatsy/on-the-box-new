@@ -177,17 +177,24 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
-- Four rows brought up to date after opening each site again. HibingeTV now
-  lists 1,096 free public-domain films and early TV, so the old genre counts are
-  gone from the row. Public Movie Tube now says "about 270 titles", which is
-  what its own pages list, instead of 273. Classix now also sells a one-off
+- Three film counts corrected after counting the sites themselves. Archive
+  Watch now says 39,852 titles, the total its own Browse page gives, instead of
+  42,848. BnW Movies now says "about 506" films, the number on its 21-page film
+  list, instead of over 530; the site still advertises 530+ in its title. Retro
+  Drive-In now names its 455 free features, plus vintage cartoons and serials,
+  instead of "hundreds". Both languages, checked on 14 December 2026. The live
+  list is still 239 rows and the guides 239 channels: 6 pages for print in
+  English and 6 in Spanish, 13 on a phone in English and 14 in Spanish.
+- Four rows brought up to date after opening each site again. HibingeTV then
+  listed 1,096 free public-domain films and early TV, so the old genre counts
+  were gone from the row. Public Movie Tube then said "about 270 titles", which
+  is what its own pages list, instead of 273. Classix then also sold a one-off
   lifetime plan at $49.99, next to $4.99 a month and $29.99 a year; its free
-  part is still free and needs no card. OldieFlix now offers an optional free
+  part stayed free and needed no card. OldieFlix then offered an optional free
   account that syncs your list and Continue Watching across devices and adds
-  profiles; every film still plays without one. Both languages, checked on
-  14 December 2026. The live list is still 239 rows and the guides 239 channels:
-  6 pages for print in English and 6 in Spanish, 13 on a phone in English and
-  14 in Spanish.
+  profiles; every film still played without one. Both languages, checked on
+  14 December 2026. The live list was then 239 rows and the guides 239
+  channels.
 - New row: Feed Your VCR, feedyourvcr.com. Hundreds of strange VHS tapes, bad
   films and other people's home videos, put online as they get digitised: awful
   instructional videos, odd informational clips and a whole film that is just an

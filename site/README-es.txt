@@ -193,17 +193,24 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Tres recuentos de películas corregidos después de contar las webs. Archive
+  Watch pone ahora 39.852 títulos, el total de su propia página Browse, en vez
+  de 42.848. BnW Movies pone ahora "unas 506" películas, la cifra de su lista de
+  21 páginas, en vez de más de 530; la web sigue anunciando 530+ en su título.
+  Retro Drive-In nombra ahora sus 455 películas, más dibujos antiguos y seriales,
+  en vez de "cientos". En los dos idiomas, comprobado el 14 de diciembre de 2026.
+  La lista sigue con 239 filas y las guías con 239 canales: 6 páginas para
+  imprimir en inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
 - Cuatro filas puestas al día después de abrir otra vez cada web. HibingeTV ya
-  lista 1.096 películas gratis de dominio público y tele antigua, así que los
-  recuentos por género salen de la fila. Public Movie Tube pone ahora "unas 270
-  películas", que es lo que listan sus páginas, en vez de 273. Classix vende
-  ahora también un plan de por vida de 49,99 $, junto a 4,99 $/mes y 29,99 $/año;
-  su parte gratis sigue siendo gratis y no pide tarjeta. OldieFlix ofrece ahora
-  una cuenta gratis y opcional que sincroniza tu lista y lo que estás viendo
-  entre aparatos y añade perfiles; todas las películas se siguen viendo sin
-  cuenta. En los dos idiomas, comprobado el 14 de diciembre de 2026. La lista
-  sigue con 239 filas y las guías con 239 canales: 6 páginas para imprimir en
-  inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
+  listaba 1.096 películas gratis de dominio público y tele antigua, así que los
+  recuentos por género salieron de la fila. Public Movie Tube ponía entonces
+  "unas 270 películas", que es lo que listan sus páginas, en vez de 273. Classix
+  vendía entonces también un plan de por vida de 49,99 $, junto a 4,99 $/mes y
+  29,99 $/año; su parte gratis seguía siendo gratis y no pedía tarjeta. OldieFlix
+  ofrecía entonces una cuenta gratis y opcional que sincroniza tu lista y lo
+  que estás viendo entre aparatos y añade perfiles; todas las películas seguían
+  viéndose sin cuenta. En los dos idiomas, comprobado el 14 de diciembre de 2026.
+  La lista tenía entonces 239 filas y las guías 239 canales.
 - Nueva fila: Feed Your VCR, feedyourvcr.com. Cientos de cintas VHS raras,
   películas malas y vídeos caseros de otras personas, que suben a internet según
   se digitalizan: vídeos de instrucciones malísimos, clips informativos raros y
