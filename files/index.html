@@ -2042,6 +2042,7 @@ const WATCH = {
   animeplanet: ['https://www.anime-planet.com/anime/watch-online', 'Anime-Planet'],
   bcvhs:   ['https://bcvhs.tv/', 'BCVHS TV'],
   scholastic: ['https://www.scholastic.com/site/ScholasticTV.html', 'Scholastic TV'],
+  pokemon: ['https://pluto.tv/uk/live-tv/6675c7868768aa0008d7f1c7', 'Pluto TV'],
   movy:    ['https://movy.sx/', 'Movy'],
   crunchyroll: ['https://www.crunchyroll.com/', 'Crunchyroll'],
   rte:     ['https://www.rte.ie/player/',            'RTÉ Player'],
@@ -2113,7 +2114,8 @@ const WATCH = {
 // links that open an actual live stream; every other app opens its own hub or guide
 const LIVE_KEYS = new Set(['bbcone','bbcthree','cbbc','parl','alba','bbcscot','bbcnews',
   'skynews','gbnews','aj','s4c','cnn','c4','cnbc','tbn','godtv','daystar',
-  'itv1','itv2','itv3','itv4','c5','c5star','c5action','c5drama','c5usa']);
+  'itv1','itv2','itv3','itv4','c5','c5star','c5action','c5drama','c5usa',
+  'pokemon']);
 // apps whose Android lookup name is null but whose button still needs a name
 const APP_NAMES = {stvp: 'Samsung TV Plus'};
 // apps that live on one kind of box only, so a Play Store search finds nothing
@@ -2183,6 +2185,7 @@ const CHANNELS = [
   ["Anime-Planet (anime streaming)", "anime-planet.com · a free, ad-supported anime site and app run by fans, with legal, licensed episodes · not a live channel, so it has no Freeview or Sky number", 'animeplanet'],
   ["BCVHS TV", "bcvhs.tv · 56 free channels of old American TV taped off air, adverts and all, played from the Internet Archive · times are US Pacific · a website and a Fire TV app, not a broadcast channel, so it has no Freeview or Sky number", 'bcvhs'],
   ["Scholastic TV (shows from Scholastic books)", "Scholastic TV app on Roku, Fire TV, Apple TV, iPhone, iPad and Android · over 400 hours of free shows with adverts — Clifford the Big Red Dog, The Magic School Bus, the original Goosebumps, The Baby-Sitters Club, Animorphs, Garfield and Barney & Friends · on demand, not a live channel, so it has no Freeview or Sky number", 'scholastic'],
+  ["Pokémon TV", "Pluto TV · Samsung TV Plus · the free Pokémon channel from WildBrain and The Pokémon Company: 25 seasons of the original Ash and Pikachu series, on a schedule and with adverts · the old Pokémon TV app closed in March 2024, and full episodes now also run on the official Pokémon TV YouTube channel · not a broadcast channel, so it has no Freeview or Sky number", 'pokemon'],
   ["Movy (movy.sx)", "movy.sx · an unlicensed streaming site: films, TV and anime, free and with no account, but the rights holders have not agreed to it and some films are still in the cinema · a website only, so it has no Freeview or Sky number · use it at your own risk", 'movy'],
   ["Crunchyroll (anime, paid)", "Crunchyroll app · Sky Glass and Sky Stream · phones, tablets and smart TVs · from £5.99/mo, and no free tier since 31 December 2025 · not a broadcast channel, so it has no Freeview or Sky number", 'crunchyroll'],
   ["Apple TV (Apple Originals)", "Apple TV app · Android, Apple devices, smart TVs and Sky · no adverts", 'apple'],
@@ -2418,6 +2421,7 @@ const CH_ES = [
   "anime-planet.com · web y app de anime gratis con anuncios, hecha por fans, con episodios legales y con licencia · no es un canal en directo, así que no tiene número en Freeview ni en Sky",
   "bcvhs.tv · 56 canales gratis de tele antigua de EE. UU. grabada de la emisión, con sus anuncios, desde Internet Archive · horario del Pacífico de EE. UU. · web y app para Fire TV; no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "App Scholastic TV en Roku, Fire TV, Apple TV, iPhone, iPad y Android · más de 400 horas de series gratis con anuncios — Clifford, The Magic School Bus, la serie original de Goosebumps, The Baby-Sitters Club, Animorphs, Garfield y Barney & Friends · es a la carta, no es un canal en directo, así que no tiene número en Freeview ni en Sky",
+  "Pluto TV · Samsung TV Plus · el canal gratis de Pokémon de WildBrain: 25 temporadas de Ash y Pikachu, con horario fijo y anuncios · la app Pokémon TV cerró en marzo de 2024 y los episodios están ahora en el canal oficial Pokémon TV de YouTube · sin número en Freeview ni en Sky",
   "movy.sx · una web de emisión sin licencia: películas, series y anime gratis y sin cuenta, pero sin el permiso de los titulares de los derechos y con películas que aún están en el cine · solo web, así que no tiene número en Freeview ni en Sky · úsala bajo tu responsabilidad",
   "App de Crunchyroll · Sky Glass y Sky Stream · móviles, tabletas y teles inteligentes · desde 5,99 £/mes, y sin plan gratis desde el 31 de diciembre de 2025 · no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "App de Apple TV · Android, dispositivos Apple, teles inteligentes y Sky · sin anuncios",
@@ -2594,18 +2598,18 @@ const CH_NAME_ES = {
   57: "Warhammer TV (animaciones e historias de Warhammer)",
   58: "Playlet (YouTube sin anuncios)",
   62: "Scholastic TV (series de los libros de Scholastic)",
-  64: "Crunchyroll (anime, de pago)",
-  65: "Apple TV (originales de Apple)",
-  70: "Netflix (originales y películas)",
-  71: "Prime Video (originales y películas de Amazon)",
-  89: "Christmas 24 (antes Movies 24)",
-  97: "Great! Christmas (antes Great! Romance)",
-  178: "Noticias locales",
-  180: "CNBC (el canal de negocios de NBC)",
-  197: "NBC 6 (Miami)",
-  200: "Radio y pódcast",
-  201: "EWTN católico",
-  219: "Babestation (Babenation en Sky)"
+  65: "Crunchyroll (anime, de pago)",
+  66: "Apple TV (originales de Apple)",
+  71: "Netflix (originales y películas)",
+  72: "Prime Video (originales y películas de Amazon)",
+  90: "Christmas 24 (antes Movies 24)",
+  98: "Great! Christmas (antes Great! Romance)",
+  179: "Noticias locales",
+  181: "CNBC (el canal de negocios de NBC)",
+  198: "NBC 6 (Miami)",
+  201: "Radio y pódcast",
+  202: "EWTN católico",
+  220: "Babestation (Babenation en Sky)"
 };
 
 const MUSIC_NAME_ES = {};

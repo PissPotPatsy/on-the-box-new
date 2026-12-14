@@ -193,6 +193,16 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila en Directo: Pokémon TV. Da el canal gratuito de Pokémon de
+  WildBrain: Pluto TV y Samsung TV Plus, 25 temporadas de la serie original
+  de Ash y Pikachu, con horario fijo y anuncios. Dice que la antigua app
+  Pokémon TV cerró en marzo de 2024 y que los episodios completos están
+  ahora también en el canal oficial Pokémon TV de YouTube, y que no tiene
+  número en Freeview ni en Sky. De dónde salen los datos: la página oficial
+  de Pokémon en el Reino Unido incluye el canal en directo de Pluto TV y el
+  canal de YouTube, y la nota de WildBrain de febrero de 2026 nombra Pluto
+  TV y Samsung TV Plus en el Reino Unido. Las cuatro guías se han rehecho
+  con la fila: 228 canales, 5 páginas para imprimir y 12 para el móvil.
 - Las dos guías en PDF para el móvil llevan la misma nota de Android TV y
   Google TV, bajo la línea de Vizio, y siguen teniendo 12 páginas cada una.
 - Las dos guías en PDF para imprimir llevan también la nota de Android TV y

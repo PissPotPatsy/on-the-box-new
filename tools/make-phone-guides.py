@@ -59,6 +59,8 @@ NAME = ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=10.5, leading=
                       textColor=INK)
 WHERE = ParagraphStyle("where", fontName="Helvetica", fontSize=9.5, leading=12.2,
                        textColor=GREY, spaceBefore=1)
+NOTE = ParagraphStyle("note", fontName="Helvetica", fontSize=9.5, leading=11.5,
+                      textColor=GREY)
 
 
 def rows_from(html_path):
@@ -140,9 +142,9 @@ def build(lang, source, target):
     # the note travels as one block and follows the last row closely, so a longer
     # list cannot strand it alone on a page of its own
     story.append(KeepTogether([
-        Spacer(1, 6),
-        HRFlowable(width="100%", thickness=0.6, color=HAIR, spaceAfter=3),
-        Paragraph(html.escape(NOTES[lang]), SUB),
+        Spacer(1, 1),
+        HRFlowable(width="100%", thickness=0.6, color=HAIR, spaceAfter=2),
+        Paragraph(html.escape(NOTES[lang]), NOTE),
     ]))
 
     def make_canvas(*args, **kwargs):
