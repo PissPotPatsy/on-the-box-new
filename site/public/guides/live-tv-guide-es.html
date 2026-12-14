@@ -49,7 +49,28 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   ul.list .where { font-size:14px; }
   footer { font-size:13px; padding-top:10px; }
 }
+/* Text size switch: a reader on a wide screen picks normal or big text. */
+.tz { display:none; align-items:center; gap:8px; margin:0 0 14px; }
+.tz span { color:var(--grey); font-size:13px; }
+.tz button { font:inherit; font-size:13px; font-weight:600; padding:9px 16px; min-height:40px;
+  border:1px solid var(--hair); border-radius:6px; background:#fff; color:var(--grey); cursor:pointer; }
+.tz button[aria-pressed="true"] { background:var(--red); border-color:var(--red); color:#fff; }
+.tz button:focus-visible { outline:3px solid #7aa7ff; outline-offset:2px; }
+@media screen and (min-width:700px) { .tz { display:flex; } }
+/* Big text: the same sheet, one clear step larger at every size. */
+@media screen and (min-width:700px) {
+  body.big { font-size:18px; }
+  body.big .wrap { max-width:1400px; }
+  body.big h1 { font-size:36px; }
+  body.big p.sub { font-size:17px; }
+  body.big p.lead { font-size:16px; }
+  body.big h2 { font-size:22px; }
+  body.big ul.list .name { font-size:17px; flex:0 0 190px; }
+  body.big ul.list .where { font-size:16px; }
+  body.big footer { font-size:15px; }
+}
 @media print {
+  .tz { display:none !important; }
   @page { size:A4; margin:12mm; }
   body { background:#fff; padding:0; font-size:10pt; }
   .wrap { box-shadow:none; padding:0; border-top:3px solid var(--red); }
@@ -64,6 +85,11 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 </style>
 <div class="wrap">
   <h1>On the Box — TV en directo</h1>
+  <div class="tz" role="group" aria-label="Tamaño del texto">
+    <span>Tamaño del texto</span>
+    <button type="button" data-size="normal" aria-pressed="true">Normal</button>
+    <button type="button" data-size="big" aria-pressed="false">Grande</button>
+  </div>
   <p class="sub">Reino Unido — todos los canales de la lista de TV en directo, comprobados el 12 de diciembre de 2026</p>
   <p class="lead">Dónde ver cine y series: kitty-tickle-transport-78g9fv.freebuff.site<br>Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele.</p>
 
@@ -319,4 +345,23 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 
   <footer>On the Box — kitty-tickle-transport-78g9fv.freebuff.site · Los números de canal cambian; consulta la web para la lista actual.</footer>
 </div>
+<script>
+(function () {
+  var key = 'otb-guide-big';
+  var buttons = document.querySelectorAll('.tz button');
+  function apply(big) {
+    document.body.classList.toggle('big', big);
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', String((buttons[i].getAttribute('data-size') === 'big') === big));
+    }
+    try { localStorage.setItem(key, big ? '1' : '0'); } catch (e) {}
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () { apply(this.getAttribute('data-size') === 'big'); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  apply(saved === '1');
+})();
+</script>
 </html>

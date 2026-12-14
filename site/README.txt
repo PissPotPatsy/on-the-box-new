@@ -177,6 +177,8 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Both web guides have a small text size switch: Normal or Big text, chosen
+  with a click, kept for next time and hidden on a phone and in the printout.
 - The wide-screen guide text drops one more step, as asked: 15px names, 14px
   details and a 1300px sheet.
 - The wide-screen guide text now steps up by a smaller amount: 17px names,

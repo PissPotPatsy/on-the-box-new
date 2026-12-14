@@ -17,7 +17,7 @@ TEXT = {
         lead=(f"Where to watch films and telly: {SITE}<br>Vizio: the set has no browser, "
               "so open this guide in Chrome and cast it to the TV."),
         channels="Channels and where to find them", music="Music channels",
-        board="Board games: watch and play",
+        board="Board games: watch and play", tz="Text size", tzNormal="Normal", tzBig="Big",
         note="Channel numbers change; check the site for the current list.",
     ),
     "es": dict(
@@ -27,7 +27,7 @@ TEXT = {
         lead=(f"Dónde ver cine y series: {SITE}<br>Vizio: la tele no tiene navegador, "
               "así que abre esta guía en Chrome y envíala a la tele."),
         channels="Canales y dónde encontrarlos", music="Canales de música",
-        board="Juegos de mesa: ver y jugar",
+        board="Juegos de mesa: ver y jugar", tz="Tamaño del texto", tzNormal="Normal", tzBig="Grande",
         note="Los números de canal cambian; consulta la web para la lista actual.",
     ),
 }
@@ -46,6 +46,28 @@ BOARD = {
         ("Board Game Arena", "boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes"),
     ],
 }
+
+SCRIPT = """<script>
+(function () {
+  var key = 'otb-guide-big';
+  var buttons = document.querySelectorAll('.tz button');
+  function apply(big) {
+    document.body.classList.toggle('big', big);
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', String((buttons[i].getAttribute('data-size') === 'big') === big));
+    }
+    try { localStorage.setItem(key, big ? '1' : '0'); } catch (e) {}
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () { apply(this.getAttribute('data-size') === 'big'); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  apply(saved === '1');
+})();
+</script>
+"""
+
 
 CSS = """
 :root { --red:#b3122c; --ink:#14161a; --grey:#5c646f; --hair:#d8d3c6; }
@@ -92,7 +114,28 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   ul.list .where { font-size:14px; }
   footer { font-size:13px; padding-top:10px; }
 }
+/* Text size switch: a reader on a wide screen picks normal or big text. */
+.tz { display:none; align-items:center; gap:8px; margin:0 0 14px; }
+.tz span { color:var(--grey); font-size:13px; }
+.tz button { font:inherit; font-size:13px; font-weight:600; padding:9px 16px; min-height:40px;
+  border:1px solid var(--hair); border-radius:6px; background:#fff; color:var(--grey); cursor:pointer; }
+.tz button[aria-pressed="true"] { background:var(--red); border-color:var(--red); color:#fff; }
+.tz button:focus-visible { outline:3px solid #7aa7ff; outline-offset:2px; }
+@media screen and (min-width:700px) { .tz { display:flex; } }
+/* Big text: the same sheet, one clear step larger at every size. */
+@media screen and (min-width:700px) {
+  body.big { font-size:18px; }
+  body.big .wrap { max-width:1400px; }
+  body.big h1 { font-size:36px; }
+  body.big p.sub { font-size:17px; }
+  body.big p.lead { font-size:16px; }
+  body.big h2 { font-size:22px; }
+  body.big ul.list .name { font-size:17px; flex:0 0 190px; }
+  body.big ul.list .where { font-size:16px; }
+  body.big footer { font-size:15px; }
+}
 @media print {
+  .tz { display:none !important; }
   @page { size:A4; margin:12mm; }
   body { background:#fff; padding:0; font-size:10pt; }
   .wrap { box-shadow:none; padding:0; border-top:3px solid var(--red); }
@@ -136,6 +179,11 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
 <style>{CSS}</style>
 <div class="wrap">
   <h1>{t['title']}</h1>
+  <div class="tz" role="group" aria-label="{t['tz']}">
+    <span>{t['tz']}</span>
+    <button type="button" data-size="normal" aria-pressed="true">{t['tzNormal']}</button>
+    <button type="button" data-size="big" aria-pressed="false">{t['tzBig']}</button>
+  </div>
   <p class="sub">{t['subtitle']}</p>
   <p class="lead">{t['lead']}</p>
 
@@ -156,6 +204,7 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
 
   <footer>On the Box — {SITE} · {t['note']}</footer>
 </div>
+{SCRIPT}
 </html>
 """
 

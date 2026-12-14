@@ -193,6 +193,8 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías web tienen un selector de tamaño de texto: Normal o texto
+  Grande, se elige con un clic, se recuerda y no aparece en el móvil ni al imprimir.
 - El texto de las guías en pantallas anchas baja otro paso, como se pidió:
   nombres a 15px, detalles a 14px y hoja de 1300px.
 - El texto de las guías en pantallas anchas sube ahora un poco menos: nombres
