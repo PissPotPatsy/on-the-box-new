@@ -177,6 +177,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The U rows (U&Dave, U&Drama, U&W, U&Yesterday, U&Eden) now say the U app
+  asks for a free account. The discovery+ rows (Quest, Really, TLC, Quest Red,
+  DMAX, Food Network) now say discovery+ needs a paid plan: its only UK plan is
+  £3.99 a month. Sky Arts no longer opens NOW, which asks for money; it opens
+  the free Freeview page and says there is no free web stream. Quest opens its
+  free Freeview page. Both languages. Checked on 14 December 2026.
 - GB News now says its website asks for a free account, because the stream on
   gbnews.com is behind a sign-up. Sky News Arabia now opens the Arabic channel's
   own live page, skynewsarabia.com/web/livestream, instead of the English Sky
@@ -185,7 +191,7 @@ December 2026
   row said CNN International was free on cnn.com, but cnn.com now sends viewers
   to a watch page that asks for a TV provider, so the free claim no longer
   held. Checked on 14 December 2026. The four guides are now 228 channels,
-  5 pages for print and 12 for a phone.
+  5 pages for print, 12 on a phone in English and 13 in Spanish.
 - Google Play buttons cleaned up. Thirteen rows no longer show one, because the
   search turned up a different app or nothing usable: Anime-Planet, GINX TV,
   B4U Movies, B4U Music, That's TV, TRT World, Television X, Xpanded TV,

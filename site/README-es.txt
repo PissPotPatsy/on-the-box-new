@@ -193,6 +193,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las filas de U (U&Dave, U&Drama, U&W, U&Yesterday, U&Eden) ahora dicen que la
+  app U pide una cuenta gratuita. Las filas de discovery+ (Quest, Really, TLC,
+  Quest Red, DMAX, Food Network) ahora dicen que discovery+ pide un plan de
+  pago: su único plan en el Reino Unido cuesta 3,99 £ al mes. Sky Arts ya no
+  abre NOW, que pide dinero; abre la página gratis de Freeview y avisa de que no
+  hay emisión gratis en la web. Quest abre su página gratis de Freeview. En los
+  dos idiomas. Comprobado el 14 de diciembre de 2026.
 - GB News ahora dice que su web pide una cuenta gratuita, porque el directo de
   gbnews.com está detrás de un registro. Sky News Arabia ahora abre la página de
   directo del canal árabe, skynewsarabia.com/web/livestream, y no la de Sky News
@@ -201,8 +208,7 @@ Diciembre de 2026
 - Se quitó la fila CNN International de la lista en directo, en los dos idiomas.
   La fila decía que CNN International era gratis en cnn.com, pero ahora cnn.com
   lleva a una página de vídeo que pide un operador de televisión, así que lo de
-  gratis ya no era cierto. Comprobado el 14 de diciembre de 2026. Las cuatro
-  guías tienen ahora 228 canales, 5 páginas para imprimir y 12 para el móvil.
+  gratis ya no era cierto. Comprobado el 14 de diciembre de 2026. Las cuatro guías tienen ahora 228 canales, 5 páginas para imprimir, 12 en el móvil en inglés y 13 en español.
 - Botones de Google Play arreglados. Trece filas ya no muestran botón, porque la
   búsqueda devolvía otra app o nada útil: Anime-Planet, GINX TV, B4U Movies,
   B4U Music, That's TV, TRT World, Television X, Xpanded TV, Babestation,
