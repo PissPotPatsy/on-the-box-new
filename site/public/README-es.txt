@@ -193,6 +193,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadió Cold Storage (2026) a la lista de películas. No es gratis en el
+  Reino Unido: JustWatch UK no mostraba ninguna opción gratis el 14 de
+  diciembre de 2026. Está en NOW (Sky Cinema) con suscripción, y se puede
+  alquilar o comprar. Así que no aparece con el filtro «Solo gratis». En los dos
+  idiomas. El catálogo ya tiene 441 títulos. No cambió ninguna fila de canales,
+  así que la lista sigue con 242 filas y las guías y sus PDF son los mismos de
+  antes.
 - Se añadieron 35 títulos antiguos: 20 películas y 15 series, todas emitidas por
   primera vez antes de 1990. La pestaña Cine VHS ya lista 51 películas. Ocho de
   las películas nuevas solo se pueden alquilar o comprar; las demás son gratis

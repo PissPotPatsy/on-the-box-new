@@ -177,6 +177,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Cold Storage (2026) was added to the film list. It is not free in the UK:
+  JustWatch UK showed no free option on 14 December 2026. It is on NOW (Sky
+  Cinema) with a subscription, and it can be rented or bought. So it does not
+  appear under "Free to watch only". Both languages. The catalogue now holds
+  441 titles. No channel row changed, so the live list is still 242 rows and
+  the guides and their PDFs are the same as before.
 - 35 older titles were added: 20 films and 15 series, all first shown before
   1990. The VCR movies tab now lists 51 films. Eight of the new films are only
   to rent or buy; the others are free or on a subscription. Where each one
