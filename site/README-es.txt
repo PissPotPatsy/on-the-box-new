@@ -193,6 +193,15 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Sky One ha vuelto. Sky cerró Sky Showcase y Sky Max el 24 de febrero de 2026 y
+  devolvió Sky One al mismo número, así que la fila que decía «Sky Showcase (was
+  Sky One)» ahora dice Sky One, con la fecha del cambio. Sus números no cambian:
+  Sky 106, Sky Glass/Stream 106 y Virgin 109. Sky Atlantic también está ya en
+  Virgin: llegó el 1 de abril de 2026 al 111 de Virgin, así que esa fila ya no
+  dice que no está en Virgin. Las dos filas en los dos idiomas. Comprobado el 14
+  de diciembre de 2026 en el anuncio de Sky y en la guía de canales de Virgin.
+  Las cuatro guías están rehechas: 228 canales, 5 páginas para imprimir, 12 en
+  el móvil en inglés y 13 en español.
 - Travelxp ahora dice que es gratis en Sky, pero la web y la app piden un plan de
   pago. Su página «dónde verlo» dice que sus canales lineales son gratis y que
   el servicio 4K no lo es, y su página de suscripción vende Red HD por 49,99 $
