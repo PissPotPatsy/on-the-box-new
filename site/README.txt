@@ -177,6 +177,11 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Travelxp now says it is free on Sky, but the website and app need a paid plan.
+  The channel's own "where to watch" page says its linear channels are free
+  and the 4K service is not, and its subscription page sells Red HD at $49.99 a
+  year and Red 4K at $59.99 a year, with no free trial. Both languages. Checked
+  on 14 December 2026.
 - The U rows (U&Dave, U&Drama, U&W, U&Yesterday, U&Eden) now say the U app
   asks for a free account. The discovery+ rows (Quest, Really, TLC, Quest Red,
   DMAX, Food Network) now say discovery+ needs a paid plan: its only UK plan is

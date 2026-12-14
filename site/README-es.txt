@@ -193,6 +193,11 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Travelxp ahora dice que es gratis en Sky, pero la web y la app piden un plan de
+  pago. Su página «dónde verlo» dice que sus canales lineales son gratis y que
+  el servicio 4K no lo es, y su página de suscripción vende Red HD por 49,99 $
+  al año y Red 4K por 59,99 $ al año, sin prueba gratis. En los dos idiomas.
+  Comprobado el 14 de diciembre de 2026.
 - Las filas de U (U&Dave, U&Drama, U&W, U&Yesterday, U&Eden) ahora dicen que la
   app U pide una cuenta gratuita. Las filas de discovery+ (Quest, Really, TLC,
   Quest Red, DMAX, Food Network) ahora dicen que discovery+ pide un plan de
