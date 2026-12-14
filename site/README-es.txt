@@ -193,6 +193,14 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron 35 títulos de los años 80: 25 películas y 10 series. Catorce son
+  gratis con anuncios, en BBC iPlayer, ITVX, Channel 4, U, Tubi o Plex. Las
+  demás están en un servicio de suscripción, o para alquilar o comprar. Dónde
+  se ve cada una en el Reino Unido se comprobó en JustWatch UK el 14 de
+  diciembre de 2026. En los dos idiomas. La pestaña Cine VHS ya lista 99
+  películas y el catálogo 616 títulos. No cambió ninguna fila de canales, así
+  que la lista sigue con 242 filas y las guías y sus PDF son los mismos de
+  antes.
 - Se añadieron otros 35 títulos de los años 2000: 18 películas y 17 series. Once
   son gratis con anuncios, en BBC iPlayer, ITVX, Channel 4 o Tubi. Las demás
   están en un servicio de suscripción, o para alquilar o comprar. Dónde se ve

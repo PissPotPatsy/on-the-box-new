@@ -177,6 +177,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 titles from the 1980s were added: 25 films and 10 series. Fourteen of them
+  are free to watch with adverts, on BBC iPlayer, ITVX, Channel 4, U, Tubi or
+  Plex. The rest are on a subscription, or to rent or buy. Where each one plays
+  in the UK was checked on JustWatch UK on 14 December 2026. Both languages.
+  The VCR movies tab now lists 99 films, and the catalogue 616 titles. No
+  channel row changed, so the live list is still 242 rows and the guides and
+  their PDFs are the same as before.
 - Another 35 titles from the 2000s were added: 18 films and 17 series. Eleven of
   them are free to watch with adverts, on BBC iPlayer, ITVX, Channel 4 or Tubi.
   The rest are on a subscription, or to rent or buy. Where each one plays in the
