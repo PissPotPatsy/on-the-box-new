@@ -193,6 +193,9 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías web muestran ahora en la pestaña del navegador el mismo icono
+  rojo con el triángulo que la web principal, así que las tres páginas
+  coinciden.
 - Los pasos de instalación terminan ahora con una nota corta: si ya tienes el
   icono antiguo, quítalo y vuelve a añadir la app, para que salga el rojo. Los
   pasos de la tele llevan la misma nota para el marcador guardado.

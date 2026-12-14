@@ -177,6 +177,8 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The two web guides now show the same red play icon in the browser tab as
+  the main site, so all three pages match.
 - The install steps now end with a short note: if you already have the old
   icon, remove it and add the app again, so the red one shows. The TV steps
   carry the same note for a saved bookmark.
