@@ -1,7 +1,7 @@
 // On the Box — offline shell for the installed app.
 // Pages go network-first so a deploy is never masked by a stale cache;
 // everything else falls back to the cached copy when there is no connection.
-const CACHE = 'on-the-box-v5';
+const CACHE = 'on-the-box-v6';
 const SHELL = ['./', 'index.html', 'app-manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', event => {

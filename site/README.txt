@@ -177,6 +177,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The small icon in the browser tab is now the red play tile that phones and
+  televisions show for the app, instead of a dark square with a gold mark.
+  At 16 pixels the old tab icon read as black and white. The page, the
+  manifest and the offline cache now carry a new version of the icon, so a
+  device picks up the colour one. An icon already sitting on a home screen
+  stays until the app is removed and added again.
 - The printable guides now end with the same board games group, in both
   languages: the two web pages, the two print PDFs and the two phone PDFs.
   The print rows sit a little closer together, so each language still prints

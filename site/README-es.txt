@@ -193,6 +193,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- El icono pequeño de la pestaña del navegador es ahora el cuadro rojo con el
+  triángulo que muestran los móviles y las teles al instalar la app, en lugar
+  de un cuadro oscuro con una marca dorada. A 16 píxeles, el icono anterior
+  parecía blanco y negro. La página, el manifiesto y la caché sin conexión
+  llevan ahora una versión nueva del icono, así que el aparato coge el de
+  color. El icono que ya está en la pantalla de inicio sigue igual hasta que
+  quites la app y la vuelvas a poner.
 - Las guías imprimibles terminan ahora con el mismo grupo de juegos de mesa, en
   los dos idiomas: las dos webs, los dos PDF de imprenta y los dos PDF para el
   móvil. Las filas van un poco más juntas, así que cada idioma sigue saliendo
