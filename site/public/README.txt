@@ -177,11 +177,19 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
-- Three film counts corrected after counting the sites themselves. Archive
-  Watch now says 39,852 titles, the total its own Browse page gives, instead of
-  42,848. BnW Movies now says "about 506" films, the number on its 21-page film
+- Two rows corrected after reading the sites again. Feed Your VCR sells its DVD
+  through a waitlist and only shows one signed tape from its own collection, so
+  the row no longer says it sells a signed tape. Classix runs 25 live channels
+  of its own as well as films on demand, and works on iPhone and iPad too, so
+  the "not a live channel" line is gone. Both languages, checked on 14 December
+  2026. The live list is still 239 rows and the guides 239 channels: 6 pages for
+  print in English and 6 in Spanish, 13 on a phone in English and 14 in
+  Spanish.
+- Three film counts were corrected in this release. Archive Watch then said
+  39,852 titles, the total its own Browse page gives, instead of
+  42,848. BnW Movies then said "about 506" films, the number on its 21-page film
   list, instead of over 530; the site still advertises 530+ in its title. Retro
-  Drive-In now names its 455 free features, plus vintage cartoons and serials,
+  Drive-In then named its 455 free features, plus vintage cartoons and serials,
   instead of "hundreds". Both languages, checked on 14 December 2026. The live
   list is still 239 rows and the guides 239 channels: 6 pages for print in
   English and 6 in Spanish, 13 on a phone in English and 14 in Spanish.

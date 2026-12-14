@@ -193,11 +193,19 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
-- Tres recuentos de películas corregidos después de contar las webs. Archive
-  Watch pone ahora 39.852 títulos, el total de su propia página Browse, en vez
-  de 42.848. BnW Movies pone ahora "unas 506" películas, la cifra de su lista de
+- Dos filas corregidas después de leer otra vez las webs. Feed Your VCR vende su
+  DVD por lista de espera y solo enseña una cinta firmada de su propia colección,
+  así que la fila ya no dice que venda una cinta firmada. Classix tiene 25
+  canales en directo propios además de películas a la carta, y funciona también
+  en iPhone y iPad, así que ya no pone que no sea un canal en directo. En los dos
+  idiomas, comprobado el 14 de diciembre de 2026. La lista sigue con 239 filas y
+  las guías con 239 canales: 6 páginas para imprimir en inglés y 6 en español, 13
+  en el móvil en inglés y 14 en español.
+- Tres recuentos de películas se corrigieron en esta entrega. Archive Watch
+  ponía entonces 39.852 títulos, el total de su propia página Browse, en vez
+  de 42.848. BnW Movies ponía entonces "unas 506" películas, la cifra de su lista de
   21 páginas, en vez de más de 530; la web sigue anunciando 530+ en su título.
-  Retro Drive-In nombra ahora sus 455 películas, más dibujos antiguos y seriales,
+  Retro Drive-In nombraba entonces sus 455 películas, más dibujos antiguos y seriales,
   en vez de "cientos". En los dos idiomas, comprobado el 14 de diciembre de 2026.
   La lista sigue con 239 filas y las guías con 239 canales: 6 páginas para
   imprimir en inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
