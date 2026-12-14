@@ -193,12 +193,27 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Tres webs gratis de cine de dominio público entraron en la lista, para
+  películas antiguas de todo tipo: jungla y Tarzán, cine familiar, comedia,
+  ciencia ficción, romanos de espada y sandalia, acción y suspense. Archive
+  Watch, archivewatch.org: 42.848 películas y series del Internet Archive, con
+  búsqueda por género, década y orden alfabético, gratis, sin cuenta y sin
+  anuncios, en la web y en Apple TV, iPhone, iPad, Mac, Android, Google TV, Fire
+  TV y Roku. HibingeTV, hibingetv.com: películas de dominio público y tele
+  antigua ordenadas por género, con 437 películas de comedia, 110 de terror, 103
+  de aventuras, 82 de suspense, 61 del oeste y 49 para toda la familia, gratis y
+  sin pago. Public Movie Tube, publicmovietube.com: 273 películas de dominio
+  público por género, desde películas de Tarzán hasta El chico, gratis. Las tres
+  son webs o apps, no canales en directo, así que ninguna tiene número en
+  Freeview ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026.
+  La lista tiene ahora 237 filas y las guías 237 canales: 6 páginas para imprimir
+  en inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Nueva fila: RetroFlix, retroflix.org. Un archivo gratis de películas y dibujos
   animados de dominio público con más de 3.000 títulos — cine mudo, dibujos de
   los años 30, documentales antiguos y anime — y los vídeos se ven desde
   Internet Archive. No tiene anuncios, no pide cuenta, no tiene suscripción, es
   solo web y no tiene número en Freeview ni en Sky. En los dos idiomas,
-  comprobado el 14 de diciembre de 2026. La lista tiene ahora 234 filas y las
+  comprobado el 14 de diciembre de 2026. La lista tenía entonces 234 filas y las
   guías 234 canales: 5 páginas para imprimir en inglés y 6 en español, 13 en el
   móvil en los dos idiomas.
 - Cuatro webs gratis de cine retro entraron en la lista en directo: BnW Movies

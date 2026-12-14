@@ -177,13 +177,27 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Three free public-domain film sites joined the live list, for old films of
+  every kind — jungle and Tarzan pictures, family films, comedy, science
+  fiction, sword-and-sandal Romans, action and thrillers. Archive Watch,
+  archivewatch.org: 42,848 films and TV shows from the Internet Archive, with
+  browse by genre, decade and A to Z, free with no account and no adverts, on
+  the web and on Apple TV, iPhone, iPad, Mac, Android, Google TV, Fire TV and
+  Roku. HibingeTV, hibingetv.com: public-domain films and early TV sorted by
+  genre, with 437 comedy films, 110 horror, 103 adventure, 82 thrillers, 61
+  westerns and 49 family titles, free with no paywall. Public Movie Tube,
+  publicmovietube.com: 273 public-domain films by genre, from Tarzan pictures to
+  The Kid, free to stream. All three are websites or apps, not live channels, so
+  none has a Freeview or Sky number. Both languages, checked on 14 December
+  2026. The live list is now 237 rows and the guides 237 channels: 6 pages for
+  print in English and 6 in Spanish, 13 on a phone in both.
 - New row: RetroFlix, retroflix.org. A free archive of public domain films and
   cartoons with over 3,000 items — silent pictures, 1930s cartoons, old
   documentaries and anime — and the videos play from the Internet Archive. It
   has no adverts and needs no account, has no subscription, is a website only,
   and has no Freeview or Sky number. Both languages, checked on 14 December
-  2026. The live list is now 234 rows and the guides 234 channels: 5 pages for
-  print in English and 6 in Spanish, 13 on a phone in both.
+  2026. The live list was then 234 rows and the guides 234 channels: 5 pages
+  for print in English and 6 in Spanish, 13 on a phone in both.
 - Four free retro film sites joined the live list: BnW Movies (over 530
   public-domain black-and-white films), OldieFlix (old horror, film noir,
   cartoons and old TV), Retro Drive-In (hundreds of B-movies, cult films and
