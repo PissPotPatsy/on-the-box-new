@@ -177,6 +177,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 titles from the 2000s were added: 18 films and 17 series. Eighteen of them
+  are free to watch with adverts, on BBC iPlayer, ITVX, Channel 4, 5, U, Tubi or
+  YouTube. The rest are on a subscription, or to rent or buy. Where each one
+  plays in the UK was checked on JustWatch UK on 14 December 2026. Both
+  languages. The catalogue now holds 546 titles. No channel row changed, so the
+  live list is still 242 rows and the guides and their PDFs are the same as
+  before.
 - 35 titles from the 1990s were added: 17 films and 18 series. Nine of them are
   free to watch with adverts, on BBC iPlayer, ITVX, Channel 4, 5 or U. The rest
   are on a subscription, or to rent or buy. Where each one plays in the UK was
