@@ -193,6 +193,8 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- El texto de las guías en pantallas anchas sube ahora un poco menos: nombres
+  a 17px, detalles a 15px y hoja de 1400px, en vez de 17/16px en 1500px.
 - Las dos guías web usan texto más grande en pantallas anchas, desde 1200px,
   igual que la web principal: nombres a 17px, detalles a 16px y una hoja más
   ancha, para leer desde el sofá en una tele. El móvil y el PDF no cambian.
