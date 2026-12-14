@@ -193,14 +193,23 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
-- Dos filas corregidas después de leer otra vez las webs. Feed Your VCR vende su
-  DVD por lista de espera y solo enseña una cinta firmada de su propia colección,
-  así que la fila ya no dice que venda una cinta firmada. Classix tiene 25
-  canales en directo propios además de películas a la carta, y funciona también
-  en iPhone y iPad, así que ya no pone que no sea un canal en directo. En los dos
-  idiomas, comprobado el 14 de diciembre de 2026. La lista sigue con 239 filas y
-  las guías con 239 canales: 6 páginas para imprimir en inglés y 6 en español, 13
-  en el móvil en inglés y 14 en español.
+- Cinco filas actualizadas con lo que se pudo comprobar el 14 de diciembre de
+  2026. Warhammer TV queda marcada como CAÍDA: warhammertv.com dio un error SSL
+  (código 525), así que sus precios de 6,99 £/mes y 61,99 £/año no están
+  comprobados y puede que la app tampoco funcione. Crunchyroll ya no pone "desde
+  5,99 £/mes": su propia página mostraba 9,99, 13,99 y 17,99 $ al mes desde fuera
+  del Reino Unido, y ofrece 7 días de prueba gratis de MEGA FAN. Los precios de
+  MysteryX (4,99 £), Hallmark (4,49 £) y Sky Kids (8 £) quedan marcados como no
+  comprobados, porque Amazon y Sky no nos los mostraron. La nota de anime de la
+  página ya no repite la cifra de 5,99 £. En los dos idiomas. La lista sigue con
+  239 filas y las guías con 239 canales: 6 páginas para imprimir en inglés y 6 en
+  español, 13 en el móvil en inglés y 14 en español.
+- Dos filas se corrigieron en esta entrega. Feed Your VCR vendía su DVD por
+  lista de espera y solo enseñaba una cinta firmada de su propia colección, así que
+  la fila ya no decía que vendiera una cinta firmada. Classix tenía 25 canales en
+  directo propios además de películas a la carta, y funcionaba también en iPhone y
+  iPad, así que ya no ponía que no fuera un canal en directo. En los dos idiomas,
+  comprobado el 14 de diciembre de 2026.
 - Tres recuentos de películas se corrigieron en esta entrega. Archive Watch
   ponía entonces 39.852 títulos, el total de su propia página Browse, en vez
   de 42.848. BnW Movies ponía entonces "unas 506" películas, la cifra de su lista de

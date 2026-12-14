@@ -177,14 +177,22 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
-- Two rows corrected after reading the sites again. Feed Your VCR sells its DVD
-  through a waitlist and only shows one signed tape from its own collection, so
-  the row no longer says it sells a signed tape. Classix runs 25 live channels
-  of its own as well as films on demand, and works on iPhone and iPad too, so
-  the "not a live channel" line is gone. Both languages, checked on 14 December
-  2026. The live list is still 239 rows and the guides 239 channels: 6 pages for
-  print in English and 6 in Spanish, 13 on a phone in English and 14 in
-  Spanish.
+- Five rows updated with what could be checked on 14 December 2026. Warhammer
+  TV is marked DOWN: warhammertv.com gave an SSL error (code 525), so its
+  £6.99/mo and £61.99/yr prices are unchecked and the app may fail too.
+  Crunchyroll no longer says "from £5.99/mo"; its own page showed $9.99, $13.99
+  and $17.99 a month from outside the UK, and it offers a 7-day free trial of
+  MEGA FAN. The MysteryX £4.99, Hallmark £4.49 and Sky Kids £8 prices are now
+  marked as unchecked, because Amazon and Sky would not show them to us. The
+  anime note on the page no longer repeats the £5.99 figure. Both languages.
+  The live list is still 239 rows and the guides 239 channels: 6 pages for print
+  in English and 6 in Spanish, 13 on a phone in English and 14 in Spanish.
+- Two rows were corrected in this release. Feed Your VCR then sold its DVD
+  through a waitlist and only showed one signed tape from its own collection, so
+  the row no longer said it sold a signed tape. Classix had 25 live channels of
+  its own as well as films on demand, and worked on iPhone and iPad too, so the
+  "not a live channel" line was gone. Both languages, checked on 14 December
+  2026.
 - Three film counts were corrected in this release. Archive Watch then said
   39,852 titles, the total its own Browse page gives, instead of
   42,848. BnW Movies then said "about 506" films, the number on its 21-page film
