@@ -193,6 +193,16 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila en Directo: VHS Vault, la tienda de vídeo retro de BackWhen TV.
+  Da películas y series de 1980 a 2005 en estanterías de cintas en 3D que se
+  recorren con el mando, en una app para Android TV, Google TV, Fire TV,
+  móviles y tabletas. La app se instala con la app gratis Downloader (código
+  9638119) o con el archivo de backwhentv.com; en Roku es una instalación
+  manual mientras espera entrar en la tienda de Roku. La fila dice que es a
+  la carta, no un canal en directo, así que no tiene número en Freeview ni en
+  Sky. De dónde salen los datos: las páginas de BackWhen TV, comprobadas el
+  14 de diciembre de 2026. Las cuatro guías se rehicieron con la fila:
+  229 canales, 5 páginas para imprimir, 12 para el móvil.
 - Nueva fila en Directo: Pokémon TV. Da el canal gratuito de Pokémon de
   WildBrain: Pluto TV y Samsung TV Plus, 25 temporadas de la serie original
   de Ash y Pikachu, con horario fijo y anuncios. Dice que la antigua app

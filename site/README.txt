@@ -177,6 +177,15 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- New live row: VHS Vault, the retro video shop from BackWhen TV. It gives
+  1980–2005 films and series on 3D video-tape shelves you flip with the
+  remote, in an app for Android TV, Google TV, Fire TV, phones and tablets.
+  The app goes on with the free Downloader app (code 9638119) or the file
+  from backwhentv.com; on Roku it is a manual install while it waits for the
+  Roku store. The row says it is on demand, not a live channel, so it has no
+  Freeview or Sky number. Where the facts come from: BackWhen TV's own pages,
+  checked on 14 December 2026. The four guides were rebuilt with the row:
+  229 channels, 5 pages for print, 12 for a phone.
 - New live row: Pokémon TV. It gives the free Pokémon channel from WildBrain:
   Pluto TV and Samsung TV Plus, 25 seasons of the original Ash and Pikachu
   series, on a schedule and with adverts. It says the old Pokémon TV app
