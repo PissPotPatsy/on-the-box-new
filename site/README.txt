@@ -177,6 +177,9 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The two printable PDF guides carry the Android TV and Google TV note as
+  well, under the Vizio line, so the printout says where to get a browser.
+  They are still 5 pages.
 - The two web guides name Android TV and Google TV at the top as well: those
   sets have no browser either, so the line sends the reader to the Google
   Play Store first. The printed PDFs are unchanged.

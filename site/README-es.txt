@@ -193,6 +193,9 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías en PDF para imprimir llevan también la nota de Android TV y
+  Google TV, bajo la línea de Vizio, así la hoja impresa dice dónde conseguir
+  un navegador. Siguen teniendo 5 páginas.
 - Las dos guías web nombran también Android TV y Google TV arriba: esas
   teles tampoco traen navegador, así que la línea manda primero a Google
   Play Store. Los PDF para imprimir no cambian.
