@@ -193,6 +193,8 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías en PDF para el móvil llevan la misma nota de Android TV y
+  Google TV, bajo la línea de Vizio, y siguen teniendo 12 páginas cada una.
 - Las dos guías en PDF para imprimir llevan también la nota de Android TV y
   Google TV, bajo la línea de Vizio, así la hoja impresa dice dónde conseguir
   un navegador. Siguen teniendo 5 páginas.

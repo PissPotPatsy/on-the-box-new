@@ -177,6 +177,8 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The two phone PDF guides carry the same Android TV and Google TV note,
+  under the Vizio line, and are still 12 pages each.
 - The two printable PDF guides carry the Android TV and Google TV note as
   well, under the Vizio line, so the printout says where to get a browser.
   They are still 5 pages.

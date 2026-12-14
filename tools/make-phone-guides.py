@@ -29,9 +29,13 @@ SUBS = {
 }
 LEADS = {
     "en": (f"Where to watch films and telly: {SITE} · one column, for reading on a phone<br/>"
-           "Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV."),
+           "Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV.<br/>"
+           "Android TV and Google TV: no browser either, so get one from the Google Play "
+           "Store, then open this guide."),
     "es": (f"Dónde ver cine y series: {SITE} · una columna, para leer en el móvil<br/>"
-           "Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele."),
+           "Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele.<br/>"
+           "Android TV y Google TV: tampoco traen navegador, así que instala uno desde "
+           "Google Play Store y abre esta guía."),
 }
 NOTES = {
     "en": "Channel numbers change; check the site for the current list.",
