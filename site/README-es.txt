@@ -193,6 +193,10 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- También se quitó el botón Infantil de debajo de las pestañas, porque la
+  pestaña Infantil hace lo mismo. En los dos idiomas, 14 de diciembre de 2026.
+  No cambió ninguna fila de canales, así que la lista sigue con 242 filas y las
+  guías y sus PDF son los mismos de antes.
 - Se quitaron los botones Terror y Comedia de debajo de las pestañas, porque las
   pestañas nuevas hacen lo mismo, y también el botón «Clásicos (antes de 1990)»,
   porque Cine VHS lo cubre. Los demás botones de género se quedan. En los dos

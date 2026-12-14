@@ -177,6 +177,10 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The Kids button under the tabs was removed too, because the Kids tab does the
+  same job. Both languages, 14 December 2026. No channel row changed, so the
+  live list is still 242 rows and the guides and their PDFs are the same as
+  before.
 - The Horror and Comedy buttons under the tabs were removed, because the new
   tabs do the same job, and so was the "Classics (pre-1990)" button, because
   VCR movies covers it. The other genre buttons stay. Both languages,
