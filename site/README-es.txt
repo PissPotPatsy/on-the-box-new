@@ -193,6 +193,14 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila: Classix, classixapp.com. Una web de cine clásico con más de 1.000
+  películas de los años 20 a los 80, además de series clásicas y 25 canales en
+  directo. Es gratis y sin anuncios; Classix+ es el plan de pago, unos 4,99 $
+  al mes o 29,99 $ al año. La fila abre la web, y el botón de Android abre la
+  app Classix en Google Play. En los dos idiomas, comprobado el 14 de diciembre
+  de 2026. La lista en directo tiene ahora 229 filas, y las guías tienen 229
+  canales: 5 páginas para imprimir en inglés y 6 en español, 13 en el móvil en
+  los dos idiomas.
 - Sky One ha vuelto. Sky cerró Sky Showcase y Sky Max el 24 de febrero de 2026 y
   devolvió Sky One al mismo número, así que la fila que decía «Sky Showcase (was
   Sky One)» ahora dice Sky One, con la fecha del cambio. Sus números no cambian:

@@ -177,6 +177,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- New row: Classix, classixapp.com. A classic-film site with over 1,000 films
+  from the 1920s to the 1980s, plus classic TV and 25 live channels. It is free
+  and has no adverts; Classix+ is the paid plan, about $4.99 a month or $29.99 a
+  year. The row opens the site, and the Android button opens the Classix app on
+  Google Play. Both languages, checked on 14 December 2026. The live list is now
+  229 rows, and the guides are 229 channels: 5 pages for print in English and 6
+  in Spanish, 13 on a phone in both.
 - Sky One is back. Sky closed Sky Showcase and Sky Max on 24 February 2026 and
   put Sky One back on the same number, so the row that said "Sky Showcase (was
   Sky One)" now says Sky One, with the date of the change. Its numbers are the
