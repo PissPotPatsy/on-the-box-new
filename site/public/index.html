@@ -2721,7 +2721,6 @@ const LANG = {
     womenOnly: '♀ Led by women',
     freeWomen: '✦♀ Free and led by women',
     allGenres: 'All genres',
-    gClassics: 'Classics (pre-1990)',
     dlClassics: '⤓ Download this list (CSV)',
     dlList: '⤓ Download this list (CSV)',
     clearFilters: 'Clear all filters',
@@ -2848,7 +2847,6 @@ const LANG = {
     womenOnly: '♀ Protagonizadas por mujeres',
     freeWomen: '✦♀ Gratis y protagonizadas por mujeres',
     allGenres: 'Todos los géneros',
-    gClassics: 'Clásicos (antes de 1990)',
     dlClassics: '⤓ Descargar esta lista (CSV)',
     dlList: '⤓ Descargar esta lista (CSV)',
     clearFilters: 'Borrar filtros',
@@ -2987,7 +2985,7 @@ let lang = 'en';
 try { const saved = localStorage.getItem('otb-lang'); if (saved === 'en' || saved === 'es') lang = saved; } catch (e) {}
 
 function t(key){ const d = LANG[lang] || LANG.en; return d[key] !== undefined ? d[key] : LANG.en[key]; }
-const gname = g => g === 'classics' ? t('gClassics') : (lang === 'es' ? (GENRE_ES[g] || g) : g);
+const gname = g => lang === 'es' ? (GENRE_ES[g] || g) : g;
 
 /* the field is narrow on phones, so pick the longest placeholder that actually
    fits instead of letting the example get sliced off mid-word */
@@ -3180,8 +3178,7 @@ function renderCatalog(){
     if (filter === 'comedy' && it.g !== 'Comedy') return false;
     if (grownOnly && !isGrown(it)) return false;
     if (womenOnly && !it.w) return false;
-    if (genre === 'classics' && it.y >= 1990) return false;
-    if (genre !== 'all' && genre !== 'classics' && it.g !== genre && !notice(it)) return false;
+    if (genre !== 'all' && it.g !== genre && !notice(it)) return false;
     if (freeOnly && !isFree(it)) return false;
     if (!q) return true;
     return (it.t + ' ' + it.g + ' ' + it.y + ' ' + it.s.join(' ')).toLowerCase().includes(q);
@@ -3424,6 +3421,9 @@ function renderSim(){
   };
 }
 
+// the tabs do this job now, so these genres do not need a chip as well
+const COVERED_BY_TABS = new Set(['Horror', 'Comedy']);
+
 function genreCounts(){
   const pool = TITLES.filter(it =>
     (womenOnly ? !!it.w : true) && (freeOnly ? isFree(it) : true) && inTab(it));
@@ -3437,9 +3437,8 @@ function genreCounts(){
     const hi = rows.findIndex(r => r[0] === 'Horror');
     rows.splice(hi > -1 ? hi + 1 : rows.length, 0, z);
   }
-  // one extra chip for anything from before 1990, so the old stuff is one tap away
-  const classics = pool.filter(it => it.y < 1990).length;
-  return classics ? [['classics', classics], ...rows] : rows;
+  // Horror and Comedy have their own tabs now, so they are no longer chips
+  return rows.filter(([g]) => !COVERED_BY_TABS.has(g));
 }
 
 // the open tab decides which titles a tally counts

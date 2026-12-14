@@ -177,6 +177,11 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The Horror and Comedy buttons under the tabs were removed, because the new
+  tabs do the same job, and so was the "Classics (pre-1990)" button, because
+  VCR movies covers it. The other genre buttons stay. Both languages,
+  14 December 2026. No channel row changed, so the live list is still 242 rows
+  and the guides and their PDFs are the same as before.
 - Four tabs were added to the top of the page: VCR movies, Family, Horror and
   Comedy. VCR movies lists the films made before 1990. Family lists the films
   and series for the whole family, from the Kids and Animation shelves. Horror
