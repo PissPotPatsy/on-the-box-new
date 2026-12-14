@@ -193,6 +193,9 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las dos guías web usan texto más grande en pantallas anchas, desde 1200px,
+  igual que la web principal: nombres a 17px, detalles a 16px y una hoja más
+  ancha, para leer desde el sofá en una tele. El móvil y el PDF no cambian.
 - Las dos guías web muestran ahora en la pestaña del navegador el mismo icono
   rojo con el triángulo que la web principal, así que las tres páginas
   coinciden.

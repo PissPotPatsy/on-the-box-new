@@ -177,6 +177,9 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The two web guides use bigger text on wide screens, from 1200px, the same
+  way the main site does: 17px names, 16px details and a wider sheet, so the
+  guide reads from a sofa on a TV. Phones and the printed PDF are unchanged.
 - The two web guides now show the same red play icon in the browser tab as
   the main site, so all three pages match.
 - The install steps now end with a short note: if you already have the old
