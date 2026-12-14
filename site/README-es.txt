@@ -193,6 +193,14 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila: RetroFlix, retroflix.org. Un archivo gratis de películas y dibujos
+  animados de dominio público con más de 3.000 títulos — cine mudo, dibujos de
+  los años 30, documentales antiguos y anime — y los vídeos se ven desde
+  Internet Archive. No tiene anuncios, no pide cuenta, no tiene suscripción, es
+  solo web y no tiene número en Freeview ni en Sky. En los dos idiomas,
+  comprobado el 14 de diciembre de 2026. La lista tiene ahora 234 filas y las
+  guías 234 canales: 5 páginas para imprimir en inglés y 6 en español, 13 en el
+  móvil en los dos idiomas.
 - Cuatro webs gratis de cine retro entraron en la lista en directo: BnW Movies
   (más de 530 películas en blanco y negro de dominio público), OldieFlix (terror
   antiguo, cine negro, dibujos y tele antigua), Retro Drive-In (cientos de
@@ -200,7 +208,7 @@ Diciembre de 2026
   películas de dominio público, del cine mudo a los años 60). Las cuatro son
   gratis, sin cuenta y sin suscripción, solo web, y no tienen número en Freeview
   ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026. La lista
-  tiene ahora 233 filas y las guías 233 canales: 5 páginas para imprimir en
+  tenía entonces 233 filas y las guías 233 canales: 5 páginas para imprimir en
   inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Nueva fila: Classix, classixapp.com. Una web de cine clásico con más de 1.000
   películas de los años 20 a los 80, además de series clásicas y 25 canales en
