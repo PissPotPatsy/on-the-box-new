@@ -177,15 +177,25 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Four rows brought up to date after opening each site again. HibingeTV now
+  lists 1,096 free public-domain films and early TV, so the old genre counts are
+  gone from the row. Public Movie Tube now says "about 270 titles", which is
+  what its own pages list, instead of 273. Classix now also sells a one-off
+  lifetime plan at $49.99, next to $4.99 a month and $29.99 a year; its free
+  part is still free and needs no card. OldieFlix now offers an optional free
+  account that syncs your list and Continue Watching across devices and adds
+  profiles; every film still plays without one. Both languages, checked on
+  14 December 2026. The live list is still 239 rows and the guides 239 channels:
+  6 pages for print in English and 6 in Spanish, 13 on a phone in English and
+  14 in Spanish.
 - New row: Feed Your VCR, feedyourvcr.com. Hundreds of strange VHS tapes, bad
   films and other people's home videos, put online as they get digitised: awful
   instructional videos, odd informational clips and a whole film that is just an
   aquarium for an hour. The tapes and clips are free to watch, with no
   subscription. The site also has browser games made from the videos, and sells
   its own DVD and a signed tape. It is a website only, so it has no Freeview or
-  Sky number. Both languages, checked on 14 December 2026. The live list is now
-  239 rows and the guides 239 channels: 6 pages for print in English and 6 in
-  Spanish, 13 on a phone in both.
+  Sky number. Both languages, checked on 14 December 2026. The live list was then
+  239 rows and the guides 239 channels.
 - New row: Online VCR OS, onlinevcr.ca. A pretend VCR sitting on a computer
   desktop in the browser: live VHS tapes on Twitch on Tuesday, Friday and
   Sunday, a second Twitch channel called HESHFLIX, and a video art archive of

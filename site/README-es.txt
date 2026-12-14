@@ -193,6 +193,17 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Cuatro filas puestas al día después de abrir otra vez cada web. HibingeTV ya
+  lista 1.096 películas gratis de dominio público y tele antigua, así que los
+  recuentos por género salen de la fila. Public Movie Tube pone ahora "unas 270
+  películas", que es lo que listan sus páginas, en vez de 273. Classix vende
+  ahora también un plan de por vida de 49,99 $, junto a 4,99 $/mes y 29,99 $/año;
+  su parte gratis sigue siendo gratis y no pide tarjeta. OldieFlix ofrece ahora
+  una cuenta gratis y opcional que sincroniza tu lista y lo que estás viendo
+  entre aparatos y añade perfiles; todas las películas se siguen viendo sin
+  cuenta. En los dos idiomas, comprobado el 14 de diciembre de 2026. La lista
+  sigue con 239 filas y las guías con 239 canales: 6 páginas para imprimir en
+  inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
 - Nueva fila: Feed Your VCR, feedyourvcr.com. Cientos de cintas VHS raras,
   películas malas y vídeos caseros de otras personas, que suben a internet según
   se digitalizan: vídeos de instrucciones malísimos, clips informativos raros y
@@ -200,9 +211,7 @@ Diciembre de 2026
   son gratis de ver y no hay suscripción. La web también tiene juegos de
   navegador hechos con los vídeos y vende su propio DVD y una cinta firmada. Es
   solo web, así que no tiene número en Freeview ni en Sky. En los dos idiomas,
-  comprobado el 14 de diciembre de 2026. La lista tiene ahora 239 filas y las
-  guías 239 canales: 6 páginas para imprimir en inglés y 6 en español, 13 en el
-  móvil en los dos idiomas.
+  comprobado el 14 de diciembre de 2026. La lista tenía entonces 239 filas y las guías 239 canales.
 - Nueva fila: Online VCR OS, onlinevcr.ca. Un vídeo VHS falso en el escritorio
   del navegador: cintas VHS en directo por Twitch los martes, viernes y
   domingos, un segundo canal de Twitch llamado HESHFLIX y un archivo de vídeo
