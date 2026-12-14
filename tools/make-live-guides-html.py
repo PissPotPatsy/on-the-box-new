@@ -80,17 +80,17 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 /* A TV three metres away: from 1200px the text steps up, as the main page
    does, so the guide reads from a sofa. */
 @media screen and (min-width:1200px) {
-  body { padding:30px 32px 50px; font-size:17px; }
-  .wrap { max-width:1400px; padding:30px 34px 40px; border-top-width:6px; }
-  h1 { font-size:34px; }
-  p.sub { font-size:16px; }
-  p.lead { font-size:15px; }
-  h2 { font-size:20px; margin:30px 0 9px; padding-bottom:6px; }
-  ul.list { column-gap:42px; }
-  ul.list li { padding:8px 0 9px; gap:13px; }
-  ul.list .name { font-size:16px; flex:0 0 176px; }
-  ul.list .where { font-size:15px; }
-  footer { font-size:14px; padding-top:11px; }
+  body { padding:26px 28px 44px; font-size:16px; }
+  .wrap { max-width:1300px; padding:26px 30px 36px; border-top-width:6px; }
+  h1 { font-size:31px; }
+  p.sub { font-size:15px; }
+  p.lead { font-size:14px; }
+  h2 { font-size:19px; margin:26px 0 8px; padding-bottom:5px; }
+  ul.list { column-gap:38px; }
+  ul.list li { padding:7px 0 8px; gap:12px; }
+  ul.list .name { font-size:15px; flex:0 0 164px; }
+  ul.list .where { font-size:14px; }
+  footer { font-size:13px; padding-top:10px; }
 }
 @media print {
   @page { size:A4; margin:12mm; }
