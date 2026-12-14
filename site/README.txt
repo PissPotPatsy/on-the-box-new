@@ -177,6 +177,8 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Big text keeps the sheet the same width, so the page no longer jumps
+  sideways when the size changes, and the switch buttons are bigger for a remote.
 - Both web guides have a small text size switch: Normal or Big text, chosen
   with a click, kept for next time and hidden on a phone and in the printout.
 - The wide-screen guide text drops one more step, as asked: 15px names, 14px

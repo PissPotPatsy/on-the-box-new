@@ -193,6 +193,8 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- El texto Grande mantiene el ancho de la hoja, así la página ya no salta de
+  lado al cambiar el tamaño, y los botones del selector son más grandes para el mando.
 - Las dos guías web tienen un selector de tamaño de texto: Normal o texto
   Grande, se elige con un clic, se recuerda y no aparece en el móvil ni al imprimir.
 - El texto de las guías en pantallas anchas baja otro paso, como se pidió:

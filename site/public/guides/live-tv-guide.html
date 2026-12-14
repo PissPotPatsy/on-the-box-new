@@ -51,16 +51,16 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 }
 /* Text size switch: a reader on a wide screen picks normal or big text. */
 .tz { display:none; align-items:center; gap:8px; margin:0 0 14px; }
-.tz span { color:var(--grey); font-size:13px; }
-.tz button { font:inherit; font-size:13px; font-weight:600; padding:9px 16px; min-height:40px;
+.tz span { color:var(--grey); font-size:14px; }
+.tz button { font:inherit; font-size:14px; font-weight:600; padding:10px 18px; min-height:44px;
   border:1px solid var(--hair); border-radius:6px; background:#fff; color:var(--grey); cursor:pointer; }
 .tz button[aria-pressed="true"] { background:var(--red); border-color:var(--red); color:#fff; }
 .tz button:focus-visible { outline:3px solid #7aa7ff; outline-offset:2px; }
 @media screen and (min-width:700px) { .tz { display:flex; } }
-/* Big text: the same sheet, one clear step larger at every size. */
+/* Big text: the same sheet, one clear step larger at every size. The sheet
+   keeps its width, so the page does not jump sideways when the size changes. */
 @media screen and (min-width:700px) {
   body.big { font-size:18px; }
-  body.big .wrap { max-width:1400px; }
   body.big h1 { font-size:36px; }
   body.big p.sub { font-size:17px; }
   body.big p.lead { font-size:16px; }
