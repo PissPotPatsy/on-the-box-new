@@ -20,7 +20,7 @@ from reportlab.platypus import (
 )
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "12 December 2026", "es": "12 de diciembre de 2026"}
+PRINTED = {"en": "14 December 2026", "es": "14 de diciembre de 2026"}
 TITLES = {"en": "On the Box — Live TV", "es": "On the Box — TV en directo"}
 SUBS = {
     "en": f"United Kingdom — every channel on the live TV list, checked {PRINTED['en']}",

@@ -193,6 +193,15 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila: Online VCR OS, onlinevcr.ca. Un vídeo VHS falso en el escritorio
+  del navegador: cintas VHS en directo por Twitch los martes, viernes y
+  domingos, un segundo canal de Twitch llamado HESHFLIX y un archivo de vídeo
+  arte con siete clips del Internet Archive y YouTube. Es gratis de ver y no
+  tiene suscripción. Es el proyecto de arte de una sola persona, así que tiene
+  cintas y clips, no una filmoteca. Es solo web, así que no tiene número en
+  Freeview ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026.
+  La lista tiene ahora 238 filas y las guías 238 canales: 6 páginas para imprimir
+  en inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Tres webs gratis de cine de dominio público entraron en la lista, para
   películas antiguas de todo tipo: jungla y Tarzán, cine familiar, comedia,
   ciencia ficción, romanos de espada y sandalia, acción y suspense. Archive
@@ -206,7 +215,7 @@ Diciembre de 2026
   público por género, desde películas de Tarzán hasta El chico, gratis. Las tres
   son webs o apps, no canales en directo, así que ninguna tiene número en
   Freeview ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026.
-  La lista tiene ahora 237 filas y las guías 237 canales: 6 páginas para imprimir
+  La lista tenía entonces 237 filas y las guías 237 canales: 6 páginas para imprimir
   en inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Nueva fila: RetroFlix, retroflix.org. Un archivo gratis de películas y dibujos
   animados de dominio público con más de 3.000 títulos — cine mudo, dibujos de

@@ -177,6 +177,15 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- New row: Online VCR OS, onlinevcr.ca. A pretend VCR sitting on a computer
+  desktop in the browser: live VHS tapes on Twitch on Tuesday, Friday and
+  Sunday, a second Twitch channel called HESHFLIX, and a video art archive of
+  seven clips from the Internet Archive and YouTube. It is free to watch and
+  has no subscription. It is a one-person art project, so it holds tapes and
+  clips, not a film library. It is a website only, so it has no Freeview or Sky
+  number. Both languages, checked on 14 December 2026. The live list is now 238
+  rows and the guides 238 channels: 6 pages for print in English and 6 in
+  Spanish, 13 on a phone in both.
 - Three free public-domain film sites joined the live list, for old films of
   every kind — jungle and Tarzan pictures, family films, comedy, science
   fiction, sword-and-sandal Romans, action and thrillers. Archive Watch,
@@ -189,7 +198,7 @@ December 2026
   publicmovietube.com: 273 public-domain films by genre, from Tarzan pictures to
   The Kid, free to stream. All three are websites or apps, not live channels, so
   none has a Freeview or Sky number. Both languages, checked on 14 December
-  2026. The live list is now 237 rows and the guides 237 channels: 6 pages for
+  2026. The live list was then 237 rows and the guides 237 channels: 6 pages for
   print in English and 6 in Spanish, 13 on a phone in both.
 - New row: RetroFlix, retroflix.org. A free archive of public domain films and
   cartoons with over 3,000 items — silent pictures, 1930s cartoons, old
