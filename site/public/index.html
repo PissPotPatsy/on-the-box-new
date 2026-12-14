@@ -2009,6 +2009,7 @@ const WATCH = {
   cbbc:    ['https://www.bbc.co.uk/iplayer/live/cbbc',      'BBC iPlayer'],
   bbcnews: ['https://www.bbc.co.uk/iplayer/live/bbcnews',   'BBC iPlayer'],
   skynews: ['https://news.sky.com/watch-live',             'Sky News'],
+  skyarabia: ['https://www.skynewsarabia.com/web/livestream', null],
   itv1:    ['https://www.itv.com/watch?channel=itv', 'ITVX'],
   itv2:    ['https://www.itv.com/watch?channel=itv2', 'ITVX'],
   itv3:    ['https://www.itv.com/watch?channel=itv3', 'ITVX'],
@@ -2114,7 +2115,7 @@ const WATCH = {
 
 // links that open an actual live stream; every other app opens its own hub or guide
 const LIVE_KEYS = new Set(['bbcone','bbcthree','cbbc','parl','alba','bbcscot','bbcnews',
-  'skynews','gbnews','aj','s4c','cnn','c4','cnbc','tbn','godtv','daystar',
+  'skynews','skyarabia','gbnews','aj','s4c','cnn','c4','cnbc','tbn','godtv','daystar',
   'itv1','itv2','itv3','itv4','c5','c5star','c5action','c5drama','c5usa',
   'pokemon']);
 // apps whose Android lookup name is null but whose button still needs a name
@@ -2303,8 +2304,8 @@ const CHANNELS = [
   ["BBC Parliament", "Freeview 232 · Freely 302 · Sky 504 · Sky Glass/Stream 503 · Virgin 605 · Freesat 201 — free", 'parl'],
   ["BBC Red Button", "Freeview 250 & 601 · Freely 551 (aerial) · Sky 970 · extra BBC streams and live events — free", 'parl'],
   ["Sky News", "Freeview 233 · Freely 303 (aerial) · Freesat 202 · Sky 501 · Sky Glass/Stream 501 · Virgin 602 · free on YouTube", 'skynews'],
-  ["Sky News Arabia", "Sky 788 · Sky Glass/Stream 750 — free", 'skynews'],
-  ["GB News", "Freeview 236 · Freely 304 · Sky 512 · Sky Glass/Stream 509 · Virgin 604 · Freesat 216 — free", 'gbnews'],
+  ["Sky News Arabia", "Sky 788 · Sky Glass/Stream 750 — free", 'skyarabia'],
+  ["GB News", "Freeview 236 · Freely 304 · Sky 512 · Sky Glass/Stream 509 · Virgin 604 · Freesat 216 — free, but the website asks for a free account", 'gbnews'],
   ["Local news", "ITVX · BBC iPlayer · Freeview", 'itvx'],
   ["NBC News Now", "free on YouTube — no UK TV channel", 'yt'],
   ["CNBC (NBC's business channel)", "Sky 505 · Sky Glass/Stream 504 · Virgin 613 · Freesat 210", 'cnbc'],
@@ -2540,7 +2541,7 @@ const CH_ES = [
   "Freeview 250 y 601 · Freely 551 (solo por antena) · Sky 970 · emisiones extra de la BBC y eventos en directo — gratis",
   "Freeview 233 · Freely 303 (solo por antena) · Freesat 202 · Sky 501 · Sky Glass/Stream 501 · Virgin 602 · gratis en YouTube",
   "Sky 788 · Sky Glass/Stream 750 — gratis",
-  "Freeview 236 · Freely 304 · Sky 512 · Sky Glass/Stream 509 · Virgin 604 · Freesat 216 — gratis",
+  "Freeview 236 · Freely 304 · Sky 512 · Sky Glass/Stream 509 · Virgin 604 · Freesat 216 — gratis, pero la web pide una cuenta gratuita",
   "ITVX · BBC iPlayer · Freeview",
   "gratis en YouTube: no tiene canal de tele en el Reino Unido",
   "Sky 505 · Sky Glass/Stream 504 · Virgin 613 · Freesat 210",

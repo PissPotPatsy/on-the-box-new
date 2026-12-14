@@ -193,6 +193,11 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- GB News ahora dice que su web pide una cuenta gratuita, porque el directo de
+  gbnews.com está detrás de un registro. Sky News Arabia ahora abre la página de
+  directo del canal árabe, skynewsarabia.com/web/livestream, y no la de Sky News
+  en inglés. Los dos cambios en los dos idiomas. Comprobado el 14 de diciembre
+  de 2026.
 - Se quitó la fila CNN International de la lista en directo, en los dos idiomas.
   La fila decía que CNN International era gratis en cnn.com, pero ahora cnn.com
   lleva a una página de vídeo que pide un operador de televisión, así que lo de

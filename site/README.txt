@@ -177,6 +177,10 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- GB News now says its website asks for a free account, because the stream on
+  gbnews.com is behind a sign-up. Sky News Arabia now opens the Arabic channel's
+  own live page, skynewsarabia.com/web/livestream, instead of the English Sky
+  News. Both changes in both languages. Checked on 14 December 2026.
 - Removed the CNN International row from the live list, in both languages. The
   row said CNN International was free on cnn.com, but cnn.com now sends viewers
   to a watch page that asks for a TV provider, so the free claim no longer
