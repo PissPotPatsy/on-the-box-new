@@ -193,6 +193,16 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nueva fila: Feed Your VCR, feedyourvcr.com. Cientos de cintas VHS raras,
+  películas malas y vídeos caseros de otras personas, que suben a internet según
+  se digitalizan: vídeos de instrucciones malísimos, clips informativos raros y
+  una película entera que es una pecera durante una hora. Las cintas y los clips
+  son gratis de ver y no hay suscripción. La web también tiene juegos de
+  navegador hechos con los vídeos y vende su propio DVD y una cinta firmada. Es
+  solo web, así que no tiene número en Freeview ni en Sky. En los dos idiomas,
+  comprobado el 14 de diciembre de 2026. La lista tiene ahora 239 filas y las
+  guías 239 canales: 6 páginas para imprimir en inglés y 6 en español, 13 en el
+  móvil en los dos idiomas.
 - Nueva fila: Online VCR OS, onlinevcr.ca. Un vídeo VHS falso en el escritorio
   del navegador: cintas VHS en directo por Twitch los martes, viernes y
   domingos, un segundo canal de Twitch llamado HESHFLIX y un archivo de vídeo
@@ -200,7 +210,7 @@ Diciembre de 2026
   tiene suscripción. Es el proyecto de arte de una sola persona, así que tiene
   cintas y clips, no una filmoteca. Es solo web, así que no tiene número en
   Freeview ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026.
-  La lista tiene ahora 238 filas y las guías 238 canales: 6 páginas para imprimir
+  La lista tenía entonces 238 filas y las guías 238 canales: 6 páginas para imprimir
   en inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Tres webs gratis de cine de dominio público entraron en la lista, para
   películas antiguas de todo tipo: jungla y Tarzán, cine familiar, comedia,

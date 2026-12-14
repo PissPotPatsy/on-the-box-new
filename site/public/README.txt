@@ -177,13 +177,22 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- New row: Feed Your VCR, feedyourvcr.com. Hundreds of strange VHS tapes, bad
+  films and other people's home videos, put online as they get digitised: awful
+  instructional videos, odd informational clips and a whole film that is just an
+  aquarium for an hour. The tapes and clips are free to watch, with no
+  subscription. The site also has browser games made from the videos, and sells
+  its own DVD and a signed tape. It is a website only, so it has no Freeview or
+  Sky number. Both languages, checked on 14 December 2026. The live list is now
+  239 rows and the guides 239 channels: 6 pages for print in English and 6 in
+  Spanish, 13 on a phone in both.
 - New row: Online VCR OS, onlinevcr.ca. A pretend VCR sitting on a computer
   desktop in the browser: live VHS tapes on Twitch on Tuesday, Friday and
   Sunday, a second Twitch channel called HESHFLIX, and a video art archive of
   seven clips from the Internet Archive and YouTube. It is free to watch and
   has no subscription. It is a one-person art project, so it holds tapes and
   clips, not a film library. It is a website only, so it has no Freeview or Sky
-  number. Both languages, checked on 14 December 2026. The live list is now 238
+  number. Both languages, checked on 14 December 2026. The live list was then 238
   rows and the guides 238 channels: 6 pages for print in English and 6 in
   Spanish, 13 on a phone in both.
 - Three free public-domain film sites joined the live list, for old films of
