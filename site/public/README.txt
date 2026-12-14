@@ -177,6 +177,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 titles from the 1990s were added: 17 films and 18 series. Nine of them are
+  free to watch with adverts, on BBC iPlayer, ITVX, Channel 4, 5 or U. The rest
+  are on a subscription, or to rent or buy. Where each one plays in the UK was
+  checked on JustWatch UK on 14 December 2026. Both languages. The catalogue
+  now holds 511 titles. No channel row changed, so the live list is still 242
+  rows and the guides and their PDFs are the same as before.
 - 35 more older titles were added: 23 films and 12 series, all first shown
   before 1990. The VCR movies tab now lists 74 films. Four of the new films and
   eleven of the new series are free to watch with adverts. The rest are on a

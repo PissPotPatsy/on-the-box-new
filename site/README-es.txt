@@ -193,6 +193,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron 35 títulos de los años 90: 17 películas y 18 series. Nueve son
+  gratis con anuncios, en BBC iPlayer, ITVX, Channel 4, 5 o U. Las demás están
+  en un servicio de suscripción, o para alquilar o comprar. Dónde se ve cada
+  una en el Reino Unido se comprobó en JustWatch UK el 14 de diciembre de 2026.
+  En los dos idiomas. El catálogo ya tiene 511 títulos. No cambió ninguna fila
+  de canales, así que la lista sigue con 242 filas y las guías y sus PDF son los
+  mismos de antes.
 - Se añadieron 35 títulos antiguos más: 23 películas y 12 series, todas emitidas
   por primera vez antes de 1990. La pestaña Cine VHS ya lista 74 películas.
   Cuatro de las películas nuevas y once de las series nuevas son gratis con
