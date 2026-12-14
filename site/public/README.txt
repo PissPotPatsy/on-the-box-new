@@ -177,15 +177,24 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
-- Five rows updated with what could be checked on 14 December 2026. Warhammer
-  TV is marked DOWN: warhammertv.com gave an SSL error (code 525), so its
+- Three Freeview rows added after the list changed on 9 December 2026. Inside
+  Crime now sits on Freeview 92, where Blaze +1 used to be, and carries true
+  crime such as Crimes That Shook Britain; BLAZE itself stays on 64. wedoTV
+  Big Stories started on Freeview 140, and Love World Television Network on
+  Freeview 293. All three are free. Both languages. Some Spanish channel names
+  were also one row out of step, so a few rows showed the name of the row
+  above them; they now show the right name. The list is now 242 rows and the
+  guides 242 channels: 6 pages for print in English and 6 in Spanish, 13 on a
+  phone in English and 14 in Spanish.
+- Five rows were updated in this release with what could be checked on 14
+  December 2026. Warhammer TV is marked DOWN: warhammertv.com gave an SSL error (code 525), so its
   £6.99/mo and £61.99/yr prices are unchecked and the app may fail too.
   Crunchyroll no longer says "from £5.99/mo"; its own page showed $9.99, $13.99
   and $17.99 a month from outside the UK, and it offers a 7-day free trial of
   MEGA FAN. The MysteryX £4.99, Hallmark £4.49 and Sky Kids £8 prices are now
   marked as unchecked, because Amazon and Sky would not show them to us. The
   anime note on the page no longer repeats the £5.99 figure. Both languages.
-  The live list is still 239 rows and the guides 239 channels: 6 pages for print
+  The list then held 239 rows and the guides 239 channels: 6 pages for print
   in English and 6 in Spanish, 13 on a phone in English and 14 in Spanish.
 - Two rows were corrected in this release. Feed Your VCR then sold its DVD
   through a waitlist and only showed one signed tape from its own collection, so

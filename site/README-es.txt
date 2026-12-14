@@ -193,8 +193,17 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
-- Cinco filas actualizadas con lo que se pudo comprobar el 14 de diciembre de
-  2026. Warhammer TV queda marcada como CAÍDA: warhammertv.com dio un error SSL
+- Tres filas nuevas de Freeview, porque la lista cambió el 9 de diciembre de
+  2026. Inside Crime está ahora en Freeview 92, donde estaba Blaze +1, y emite
+  crimen real como Crimes That Shook Britain; BLAZE sigue en el 64. wedoTV Big
+  Stories empezó en Freeview 140, y Love World Television Network en Freeview
+  293. Las tres son gratis. En los dos idiomas. Además, algunos nombres de
+  canal en español estaban una fila desplazados, así que unas filas mostraban
+  el nombre de la fila de arriba; ahora muestran el nombre correcto. La lista
+  ya tiene 242 filas y las guías 242 canales: 6 páginas para imprimir en
+  inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
+- Cinco filas se actualizaron en esta entrega con lo que se pudo comprobar el
+  14 de diciembre de 2026. Warhammer TV queda marcada como CAÍDA: warhammertv.com dio un error SSL
   (código 525), así que sus precios de 6,99 £/mes y 61,99 £/año no están
   comprobados y puede que la app tampoco funcione. Crunchyroll ya no pone "desde
   5,99 £/mes": su propia página mostraba 9,99, 13,99 y 17,99 $ al mes desde fuera
@@ -216,7 +225,7 @@ Diciembre de 2026
   21 páginas, en vez de más de 530; la web sigue anunciando 530+ en su título.
   Retro Drive-In nombraba entonces sus 455 películas, más dibujos antiguos y seriales,
   en vez de "cientos". En los dos idiomas, comprobado el 14 de diciembre de 2026.
-  La lista sigue con 239 filas y las guías con 239 canales: 6 páginas para
+  La lista tenía entonces 239 filas y las guías 239 canales: 6 páginas para
   imprimir en inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
 - Cuatro filas puestas al día después de abrir otra vez cada web. HibingeTV ya
   listaba 1.096 películas gratis de dominio público y tele antigua, así que los
