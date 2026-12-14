@@ -193,6 +193,9 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Los pasos de instalación terminan ahora con una nota corta: si ya tienes el
+  icono antiguo, quítalo y vuelve a añadir la app, para que salga el rojo. Los
+  pasos de la tele llevan la misma nota para el marcador guardado.
 - El icono pequeño de la pestaña del navegador es ahora el cuadro rojo con el
   triángulo que muestran los móviles y las teles al instalar la app, en lugar
   de un cuadro oscuro con una marca dorada. A 16 píxeles, el icono anterior

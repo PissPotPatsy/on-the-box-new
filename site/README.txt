@@ -177,6 +177,9 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The install steps now end with a short note: if you already have the old
+  icon, remove it and add the app again, so the red one shows. The TV steps
+  carry the same note for a saved bookmark.
 - The small icon in the browser tab is now the red play tile that phones and
   televisions show for the app, instead of a dark square with a gold mark.
   At 16 pixels the old tab icon read as black and white. The page, the

@@ -934,6 +934,7 @@
       <p data-i18n="installStepsIOS"><b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.</p>
       <p data-i18n="installStepsChrome"><b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.</p>
       <p data-i18n="installStepsSamsung"><b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.</p>
+      <p data-i18n="iconRefresh">If you already have the old icon, remove it and add the app again, so the red one shows.</p>
     </div>
     <p class="tv-note" data-i18n="tvWatch"><b>Watch on your TV</b> — open <code>kitty-tickle-transport-78g9fv.freebuff.site</code> in your TV’s browser. Or cast this page from Chrome on your phone: the three dots (⋮), then “Cast…”. The phone and the TV must use the same wifi.</p>
     <details class="tv-steps" id="tvSteps">
@@ -944,6 +945,7 @@
       <p data-i18n="tvVizio"><b>Vizio</b> — SmartCast and VIZIO OS have no web browser and none in the app store, so send the page from another device: on a computer open it in Chrome, then ⋮, “Cast, save, and share”, “Cast”, and pick the Vizio TV. From an Android phone use the Google Home app, then “Cast my screen”.</p>
       <p data-i18n="tvType"><b>Faster typing</b> — connect the TV to the SmartThings app (Samsung) or LG ThinQ (LG) and type the address on your phone instead of the remote.</p>
       <p data-i18n="tvMirror"><b>No browser, or it will not load?</b> Mirror from your phone instead: Smart View on a Samsung, Screen Share on an LG.</p>
+      <p data-i18n="tvIconRefresh">If you already have the old picture, delete the bookmark and add the site again, so the red one shows.</p>
     </details>
     <p class="install-zip"><a id="zipBtn" href="on-the-box-site.zip" download data-i18n="installZip">⤓ Download the whole page as a zip</a></p>
     <p class="install-zip-hint" data-i18n="installZipHint">Unzip it, then open on-the-box.html — the whole guide works without a connection, on a phone, tablet or TV browser.</p>
@@ -2699,6 +2701,7 @@ const LANG = {
     installStepsIOS: '<b>iPhone or iPad</b> — open this page in Safari, tap Share (the square with an arrow), then “Add to Home Screen”, then “Add”.',
     installStepsChrome: '<b>Android, in Chrome</b> — tap the three dots (⋮), then “Install app”, then “Install”.',
     installStepsSamsung: '<b>Android, in Samsung Internet</b> — tap the three lines (≡), then “Add page to”, then “Home screen”. It opens inside the browser; for the full-screen app use Chrome.',
+    iconRefresh: 'If you already have the old icon, remove it and add the app again, so the red one shows.',
     tvTitle: 'On your TV',
     tvSub: 'Samsung and LG sets cannot install a website as an app, but their own browser opens <code>kitty-tickle-transport-78g9fv.freebuff.site</code> and keeps it as a bookmark, one click from the home bar.',
     tvSamsung: '<b>Samsung</b> — open the Internet app (free from Apps if it is not there), type that address, then press ≡ and choose “Add to bookmarks” (newer sets: “Add to Home”).',
@@ -2706,6 +2709,7 @@ const LANG = {
     tvVizio: '<b>Vizio</b> — SmartCast and VIZIO OS have no web browser and none in the app store, so send the page from another device: on a computer open it in Chrome, then ⋮, “Cast, save, and share”, “Cast”, and pick the Vizio TV. From an Android phone use the Google Home app, then “Cast my screen”.',
     tvType: '<b>Faster typing</b> — connect the TV to the SmartThings app (Samsung) or LG ThinQ (LG) and type the address on your phone instead of the remote.',
     tvMirror: '<b>No browser, or it will not load?</b> Mirror from your phone instead: Smart View on a Samsung, Screen Share on an LG.',
+    tvIconRefresh: 'If you already have the old picture, delete the bookmark and add the site again, so the red one shows.',
     noUkStore: 'US only — no UK app',
     noAppTv: 'On your TV only — no app',
     noAppNotUk: 'Not carried in the UK — no app',
@@ -2821,6 +2825,7 @@ const LANG = {
     installStepsIOS: '<b>iPhone o iPad</b> — abre esta página en Safari, toca Compartir (el cuadrado con la flecha), luego «Añadir a pantalla de inicio» y «Añadir».',
     installStepsChrome: '<b>Android, en Chrome</b> — toca los tres puntos (⋮), luego «Instalar app» y «Instalar».',
     installStepsSamsung: '<b>Android, en Samsung Internet</b> — toca las tres rayas (≡), luego «Añadir página a» y «Pantalla de inicio». Se abre dentro del navegador; para tener la app a pantalla completa, usa Chrome.',
+    iconRefresh: 'Si ya tienes el icono antiguo, quítalo y vuelve a añadir la app, para que salga el rojo.',
     tvTitle: 'En la tele',
     tvSub: 'Las teles Samsung y LG no instalan una web como app, pero su navegador abre <code>kitty-tickle-transport-78g9fv.freebuff.site</code> y la guarda como marcador, a un clic de la barra de inicio.',
     tvSamsung: '<b>Samsung</b> — abre la app Internet (gratis en Apps si no está), escribe la dirección y pulsa ≡ para elegir «Añadir a marcadores» (en teles nuevas, «Añadir a inicio»).',
@@ -2828,6 +2833,7 @@ const LANG = {
     tvVizio: '<b>Vizio</b> — SmartCast y VIZIO OS no tienen navegador ni lo ofrecen en su tienda, así que envía la página desde otro aparato: en un ordenador, ábrela en Chrome, pulsa ⋮, «Transmitir, guardar y compartir» y «Transmitir», y elige la tele Vizio. Desde un móvil Android, usa la app Google Home y «Transmitir mi pantalla».',
     tvType: '<b>Escribir más rápido</b> — conecta la tele a la app SmartThings (Samsung) o LG ThinQ (LG) y escribe la dirección desde el móvil, sin el mando.',
     tvMirror: '<b>¿Sin navegador o no carga?</b> Comparte la pantalla del móvil: Smart View en Samsung o Screen Share en LG.',
+    tvIconRefresh: 'Si ya tienes la imagen antigua, borra el marcador y vuelve a añadir el sitio, para que salga el rojo.',
     noUkStore: 'Solo en EE. UU. — sin app británica',
     noAppTv: 'Solo en la tele — sin app',
     noAppNotUk: 'No se emite en el Reino Unido — sin app',
