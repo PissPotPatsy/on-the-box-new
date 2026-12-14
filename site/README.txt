@@ -181,8 +181,9 @@ December 2026
   asks for a free account. The discovery+ rows (Quest, Really, TLC, Quest Red,
   DMAX, Food Network) now say discovery+ needs a paid plan: its only UK plan is
   £3.99 a month. Sky Arts no longer opens NOW, which asks for money; it opens
-  the free Freeview page and says there is no free web stream. Quest opens its
-  free Freeview page. Both languages. Checked on 14 December 2026.
+  the free Freeview page and says there is no free web stream. All six rows
+  (Quest, Really, TLC, Quest Red, DMAX, Food Network) open their free Freeview
+  page. Both languages. Checked on 14 December 2026.
 - GB News now says its website asks for a free account, because the stream on
   gbnews.com is behind a sign-up. Sky News Arabia now opens the Arabic channel's
   own live page, skynewsarabia.com/web/livestream, instead of the English Sky

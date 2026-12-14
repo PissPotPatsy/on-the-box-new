@@ -198,8 +198,9 @@ Diciembre de 2026
   Quest Red, DMAX, Food Network) ahora dicen que discovery+ pide un plan de
   pago: su único plan en el Reino Unido cuesta 3,99 £ al mes. Sky Arts ya no
   abre NOW, que pide dinero; abre la página gratis de Freeview y avisa de que no
-  hay emisión gratis en la web. Quest abre su página gratis de Freeview. En los
-  dos idiomas. Comprobado el 14 de diciembre de 2026.
+  hay emisión gratis en la web. Las seis filas (Quest, Really, TLC, Quest Red,
+  DMAX, Food Network) abren su página gratis de Freeview. En los dos idiomas.
+  Comprobado el 14 de diciembre de 2026.
 - GB News ahora dice que su web pide una cuenta gratuita, porque el directo de
   gbnews.com está detrás de un registro. Sky News Arabia ahora abre la página de
   directo del canal árabe, skynewsarabia.com/web/livestream, y no la de Sky News
