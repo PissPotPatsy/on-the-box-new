@@ -193,6 +193,15 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Cuatro webs gratis de cine retro entraron en la lista en directo: BnW Movies
+  (más de 530 películas en blanco y negro de dominio público), OldieFlix (terror
+  antiguo, cine negro, dibujos y tele antigua), Retro Drive-In (cientos de
+  películas de serie B, cine de culto y dibujos antiguos) y YTB.my (4.697
+  películas de dominio público, del cine mudo a los años 60). Las cuatro son
+  gratis, sin cuenta y sin suscripción, solo web, y no tienen número en Freeview
+  ni en Sky. En los dos idiomas, comprobado el 14 de diciembre de 2026. La lista
+  tiene ahora 233 filas y las guías 233 canales: 5 páginas para imprimir en
+  inglés y 6 en español, 13 en el móvil en los dos idiomas.
 - Nueva fila: Classix, classixapp.com. Una web de cine clásico con más de 1.000
   películas de los años 20 a los 80, además de series clásicas y 25 canales en
   directo. Es gratis y sin anuncios; Classix+ es el plan de pago, unos 4,99 $
