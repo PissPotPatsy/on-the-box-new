@@ -193,15 +193,22 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
-- Tres filas nuevas de Freeview, porque la lista cambió el 9 de diciembre de
-  2026. Inside Crime está ahora en Freeview 92, donde estaba Blaze +1, y emite
+- Los números de Freeview de CBBC y CBeebies estaban mal: las dos filas ponían
+  «Freeview 201–204». CBBC está en Freeview 201 y CBBC HD en el 203. CBeebies
+  está en el 202 y CBeebies HD en el 204. Las filas ya ponen eso, y la tarjeta
+  de CBBC / CBeebies también. En los dos idiomas, comprobado el 14 de diciembre
+  de 2026 en las páginas de canales de Freeview. La lista sigue con 242 filas y
+  las guías con 242 canales: 6 páginas para imprimir en inglés y 6 en español,
+  13 en el móvil en inglés y 14 en español.
+- Se añadieron tres filas de Freeview, porque la lista cambió el 9 de diciembre
+  de 2026. Inside Crime se puso en Freeview 92, donde estaba Blaze +1, y emite
   crimen real como Crimes That Shook Britain; BLAZE sigue en el 64. wedoTV Big
   Stories empezó en Freeview 140, y Love World Television Network en Freeview
   293. Las tres son gratis. En los dos idiomas. Además, algunos nombres de
   canal en español estaban una fila desplazados, así que unas filas mostraban
-  el nombre de la fila de arriba; ahora muestran el nombre correcto. La lista
-  ya tiene 242 filas y las guías 242 canales: 6 páginas para imprimir en
-  inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
+  el nombre de la fila de arriba; después mostraron el nombre correcto. La
+  lista tenía entonces 242 filas y las guías 242 canales: 6 páginas para
+  imprimir en inglés y 6 en español, 13 en el móvil en inglés y 14 en español.
 - Cinco filas se actualizaron en esta entrega con lo que se pudo comprobar el
   14 de diciembre de 2026. Warhammer TV queda marcada como CAÍDA: warhammertv.com dio un error SSL
   (código 525), así que sus precios de 6,99 £/mes y 61,99 £/año no están

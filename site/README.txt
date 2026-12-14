@@ -177,15 +177,22 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
-- Three Freeview rows added after the list changed on 9 December 2026. Inside
-  Crime now sits on Freeview 92, where Blaze +1 used to be, and carries true
-  crime such as Crimes That Shook Britain; BLAZE itself stays on 64. wedoTV
-  Big Stories started on Freeview 140, and Love World Television Network on
-  Freeview 293. All three are free. Both languages. Some Spanish channel names
-  were also one row out of step, so a few rows showed the name of the row
-  above them; they now show the right name. The list is now 242 rows and the
-  guides 242 channels: 6 pages for print in English and 6 in Spanish, 13 on a
-  phone in English and 14 in Spanish.
+- The Freeview numbers for CBBC and CBeebies were wrong: both rows said
+  "Freeview 201–204". CBBC is on Freeview 201 and CBBC HD on 203. CBeebies is
+  on 202 and CBeebies HD on 204. The rows now say that, and the CBBC / CBeebies
+  card says the same. Both languages, checked on 14 December 2026 against
+  Freeview's own channel pages. The list still has 242 rows and the guides 242
+  channels: 6 pages for print in English and 6 in Spanish, 13 on a phone in
+  English and 14 in Spanish.
+- Three Freeview rows were added after the list changed on 9 December 2026.
+  Inside Crime was put on Freeview 92, where Blaze +1 used to be, and carries
+  true crime such as Crimes That Shook Britain; BLAZE itself stays on 64.
+  wedoTV Big Stories started on Freeview 140, and Love World Television Network
+  on Freeview 293. All three are free. Both languages. Some Spanish channel
+  names were also one row out of step, so a few rows showed the name of the row
+  above them; they then showed the right name. The list then held 242 rows and
+  the guides 242 channels: 6 pages for print in English and 6 in Spanish, 13 on
+  a phone in English and 14 in Spanish.
 - Five rows were updated in this release with what could be checked on 14
   December 2026. Warhammer TV is marked DOWN: warhammertv.com gave an SSL error (code 525), so its
   £6.99/mo and £61.99/yr prices are unchecked and the app may fail too.
