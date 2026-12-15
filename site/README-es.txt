@@ -194,6 +194,20 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron otros 35 títulos gratis: 4 películas y 31 series. Cada servicio
+  gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
+  son The Colditz Story (BBC iPlayer), Carry On Sergeant (ITVX), Carry On Cleo
+  (Tubi) y Dracula (Plex). Las series son Grace, Angela Black, The Sister, A
+  Confession, Professor T, The Larkins, Archie, Joan, Douglas Is Cancelled,
+  Nolly, Tom Jones (ITVX); White House Farm (Channel 4, ITVX); Manhunt (ITVX, 5);
+  The Reckoning, Boat Story, Ludwig (BBC iPlayer); Steeltown Murders (BBC iPlayer,
+  Channel 4, U); Home, The Windsors, Year of the Rabbit, This Way Up, Big Mood,
+  Don't Hug Me I'm Scared (Channel 4); Goodnight Sweetheart, George and Mildred,
+  Dempsey and Makepeace, Boon (ITVX); Lovejoy, Bergerac (Channel 4, U); Topsy and
+  Tim y Baby Jake (BBC iPlayer). En los dos idiomas. El catálogo ya tiene 931
+  títulos, 475 de ellos gratis: 120 películas y 355 series.
+- Raa Raa the Noisy Lion no mostraba servicio y ahora muestra BBC iPlayer.
+  Comprobado en JustWatch UK el 15 de diciembre de 2026.
 - Se añadieron otros 35 títulos gratis: 5 películas y 30 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   son The Last Emperor (Tubi), The Dark Crystal (Prime Video Free, ITVX, Plex,
