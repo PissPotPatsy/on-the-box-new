@@ -194,6 +194,21 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron otros 35 títulos gratis: 2 películas y 33 series. Cada servicio
+  gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
+  son The Fallen Idol y The Family Way (Plex). Las series son The Hour, The
+  Mallorca Files, The Other One (Prime Video Free); Shakespeare & Hathaway, The
+  Chelsea Detective, Mock the Week, Alma's Not Normal (U); Hope Street, Beyond
+  Paradise, The Gold, Three Girls, Guilt, King Gary, Starstruck, Escape to the
+  Country, Twirlywoos, Justin's House, Gigglebiz, Timmy Time, The Dumping Ground,
+  So Awkward, Jamie Johnson, The Beaker Girls, Odd Squad, Art Ninja y The Next
+  Step (BBC iPlayer); Des, The Pembrokeshire Murders, Little Boy Blue, Tipping
+  Point (ITVX); 24 Hours in A&E, 8 Out of 10 Cats Does Countdown y Dead Pixels
+  (Channel 4). En los dos idiomas. El catálogo ya tiene 861 títulos, 404 de ellos
+  gratis: 111 películas y 293 series.
+- Dos películas que no mostraban servicio gratis ahora lo muestran: Alfie en
+  YouTube y Jaws en BBC iPlayer. Las dos comprobadas en JustWatch UK el 15 de
+  diciembre de 2026.
 - Se añadieron 35 títulos gratis más: 5 películas y 30 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   nuevas son Prisoners, Capote, The Railway Children, Attack the Block y
