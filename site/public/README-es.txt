@@ -194,6 +194,19 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron otros 35 títulos gratis: 5 películas y 30 series. Cada servicio
+  gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
+  son The Last Emperor (Tubi), The Dark Crystal (Prime Video Free, ITVX, Plex,
+  Pluto TV, YouTube), Willow (ITVX), Erik the Viking (Prime Video Free) y Red Road
+  (Plex). Las series son Prime Suspect, The Street, Remember Me, The Tower, The
+  Ipcress File, Stonehouse, Litvinenko, Malpractice, Payback, DI Ray, Ridley,
+  McDonald & Dodds (ITVX); Ashes to Ashes, The Fall (BBC iPlayer, Prime Video
+  Free); The Pact, Such Brave Girls (BBC iPlayer); Hotel Portofino, The Gathering,
+  Queenie, Alice & Jack, Truelove, The Change, Everyone Else Burns (Channel 4);
+  Victoria (ITVX, 5); All Creatures Great and Small, Our Yorkshire Farm, The
+  Hotel Inspector (5); Waiting for God, Birds of a Feather (Channel 4, U); The
+  Thin Blue Line (Prime Video Free, BBC iPlayer). En los dos idiomas. El catálogo
+  ya tiene 896 títulos, 439 de ellos gratis: 116 películas y 323 series.
 - Se añadieron otros 35 títulos gratis: 2 películas y 33 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   son The Fallen Idol y The Family Way (Plex). Las series son The Hour, The
