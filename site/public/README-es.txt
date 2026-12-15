@@ -16,7 +16,8 @@ app-manifest.json       la copia que busca el propio archivo on-the-box.html
 guides/                 las guías imprimibles de TV: live-tv-guide.pdf y
                         live-tv-guide-es.pdf, las mismas dos como webs, y
                         live-tv-guide-phone.pdf / -es.pdf: una columna,
-                        para leer en el móvil
+                        para leer en el móvil; además free-to-watch.html y
+                        -es.html, la lista de gratis para imprimir
 on-the-box/             la misma página como carpeta, para publicarla online
   index.html            toda la página: estructura, estilos y datos
                         en un archivo
@@ -27,8 +28,8 @@ on-the-box/             la misma página como carpeta, para publicarla online
   icon-192.png
   icon-512.png
   icon-maskable-512.png
-  guides/               las seis guías otra vez, para que la carpeta
-                        funcione por sí sola
+  guides/               las mismas guías y la lista de gratis otra vez,
+                        para que la carpeta funcione por sí sola
 README.txt              la versión en inglés de este archivo
 install-android.png     los pasos de instalación en Android, en una imagen
 install-android-es.png  la misma imagen en español
@@ -193,6 +194,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- La lista de gratis ya se puede imprimir desde la propia web. Hay dos archivos
+  nuevos en guides/: free-to-watch.html en inglés y free-to-watch-es.html en
+  español. Cada uno lista los 315 títulos gratis, 97 películas y 218 series, con
+  el servicio gratis de cada uno, y está hecho para imprimir en A4. La parte
+  «Enlaces de descarga para compartir» de la página enlaza los dos archivos, en
+  los dos idiomas, así que cualquiera los puede bajar de la web o del zip. El
+  zip ya tiene 34 archivos.
 - Se añadieron 35 títulos gratis más: 14 películas y 21 series. Todas se ven
   gratis en el Reino Unido, con anuncios o con el canon de la televisión. Los
   servicios gratis son BBC iPlayer, ITVX, Channel 4, 5, U, Plex, Pluto TV,

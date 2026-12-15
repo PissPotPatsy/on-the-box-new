@@ -15,7 +15,8 @@ app-manifest.json       the copy the single on-the-box.html file looks for
 guides/                 the printable live TV guides: live-tv-guide.pdf and
                         live-tv-guide-es.pdf, the same two as web pages, and
                         live-tv-guide-phone.pdf / -es.pdf: one column, for a
-                        phone screen
+                        phone screen; plus free-to-watch.html / -es.html, the
+                        free-to-watch list to print
 on-the-box/             the same page as a folder, for putting the site online
   index.html            the whole page: markup, styles and data in one file
   manifest.json         makes it installable as an app on a phone
@@ -25,7 +26,8 @@ on-the-box/             the same page as a folder, for putting the site online
   icon-192.png
   icon-512.png
   icon-maskable-512.png
-  guides/               the six guides again, so the folder works on its own
+  guides/               the same guides and free list again, so the folder
+                        works on its own
 README.txt              this file
 install-android.png     the Android install steps as a picture for your phone
 install-android-es.png  the same picture in Spanish
@@ -177,6 +179,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The free-to-watch list can now be printed from the site itself. Two new files
+  sit in guides/: free-to-watch.html in English and free-to-watch-es.html in
+  Spanish. Each one lists all 315 free titles, 97 films and 218 series, with the
+  free service for every title, and is made to print on A4. The "Download links
+  to share" part of the page links both files, in both languages, so anyone can
+  get them from the live page or from the zip. The zip now holds 34 files.
 - 35 more free-to-watch titles were added: 14 films and 21 series. Each one
   plays free in the UK, with adverts or with the TV licence. The free services
   are BBC iPlayer, ITVX, Channel 4, 5, U, Plex, Pluto TV, YouTube and Prime
