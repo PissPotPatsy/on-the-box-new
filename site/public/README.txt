@@ -179,6 +179,22 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Checked all 549 entries that showed a free service on JustWatch UK. For 39 of
+  them, JustWatch UK no longer lists that free service, so it was removed. Checked
+  on 15 December 2026. Films: Poor Things, Pearl, Sexy Beast, Scarface, Attack the
+  Block, Django Unchained (Channel 4); The Wolf of Wall Street, Hell or High
+  Water, Scream, The Silence of the Lambs (BBC iPlayer); Harry Potter and the
+  Philosopher's Stone, Harry Potter and the Deathly Hallows: Part 2, The Queen
+  (ITVX); Cloverfield, Spotlight, A Beautiful Mind (YouTube); Dracula (Plex).
+  Series: The Chase, The Wombles (ITVX); First Dates, Countryfile, Newsround,
+  Blue Peter, Planet Earth, The Sixth Commandment, Steeltown Murders (BBC
+  iPlayer; Steeltown Murders still has Channel 4 and U); I'm Alan Partridge (U);
+  Go Jetters (CBeebies; it still has BBC iPlayer); Bluey, Octonauts, Bing, In the
+  Night Garden, Teletubbies, Fireman Sam, Postman Pat: Special Delivery Service,
+  Peter Rabbit, JoJo & Gran Gran, Bob the Builder, Dennis & Gnasher Unleashed!
+  (YouTube; Teletubbies still has Plex and Prime Video Free). Both languages. The
+  catalogue now holds 966 titles, 518 of them free: 147 films and 371 series.
+  Mastermind was left alone because JustWatch UK has no page for the 1972 quiz.
 - Another 35 free-to-watch titles were added: 17 films and 18 series. Each free
   service was checked on JustWatch UK on 15 December 2026. The films are The
   Hunger Games, Catching Fire, Mockingjay - Part 1 and The Ballad of Songbirds &

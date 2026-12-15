@@ -194,6 +194,23 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se revisaron en JustWatch UK las 549 fichas que mostraban un servicio gratis. En
+  39 de ellas JustWatch UK ya no lista ese servicio gratis, así que se quitó.
+  Comprobadas el 15 de diciembre de 2026. Películas: Poor Things, Pearl, Sexy
+  Beast, Scarface, Attack the Block, Django Unchained (Channel 4); The Wolf of
+  Wall Street, Hell or High Water, Scream, The Silence of the Lambs (BBC iPlayer);
+  Harry Potter and the Philosopher's Stone, Harry Potter and the Deathly Hallows:
+  Part 2, The Queen (ITVX); Cloverfield, Spotlight, A Beautiful Mind (YouTube);
+  Dracula (Plex). Series: The Chase, The Wombles (ITVX); First Dates, Countryfile,
+  Newsround, Blue Peter, Planet Earth, The Sixth Commandment, Steeltown Murders
+  (BBC iPlayer; Steeltown Murders sigue en Channel 4 y U); I'm Alan Partridge (U);
+  Go Jetters (CBeebies; sigue en BBC iPlayer); Bluey, Octonauts, Bing, In the
+  Night Garden, Teletubbies, Fireman Sam, Postman Pat: Special Delivery Service,
+  Peter Rabbit, JoJo & Gran Gran, Bob the Builder, Dennis & Gnasher Unleashed!
+  (YouTube; Teletubbies sigue en Plex y Prime Video Free). En los dos idiomas. El
+  catálogo ya tiene 966 títulos, 518 de ellos gratis: 147 películas y 371 series.
+  Mastermind se quedó como estaba porque JustWatch UK no tiene ficha del concurso
+  de 1972.
 - Se añadieron otros 35 títulos gratis: 17 películas y 18 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   son The Hunger Games, Catching Fire, Mockingjay - Part 1 y The Ballad of
