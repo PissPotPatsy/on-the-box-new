@@ -179,6 +179,23 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 more free-to-watch titles were added: 5 films and 30 series. Each free
+  service was checked on JustWatch UK on 15 December 2026. The new films are
+  Prisoners, Capote, The Railway Children, Attack the Block and Scrapper. The new
+  series are The Cleaner, Mum, Him & Her, Rev., Twenty Twelve, W1A, Staged, Not
+  Going Out, Two Doors Down, Still Game, Last Tango in Halifax, Wallander,
+  Hinterland, The Virtues, Father Brown, Sister Boniface Mysteries, Magpie
+  Murders, Annika, The Sixth Commandment, The Long Shadow, Richard Osman's House
+  of Games, Only Connect, The Great Pottery Throw Down, Homes Under the Hammer,
+  The Supervet, The Adventures of Paddington, Supertato, Pip and Posy, Moon and
+  Me and Alphablocks. Both languages. The catalogue now holds 826 titles, 367 of
+  them free: 107 films and 260 series.
+- 17 titles that showed no service now show the free service they have: Heat on
+  Channel 4; Get Out, Brooklyn, Aftersun, The Thick of It, This Country, Happy
+  Valley, Silent Witness, The Repair Shop, The Great British Sewing Bee, Vigil,
+  I May Destroy You, Chuggington, Horrible Histories, The Worst Witch and Hetty
+  Feather on BBC iPlayer; The Queen on ITVX. All checked on JustWatch UK on
+  15 December 2026.
 - The printable free-to-watch lists now fit A4 paper and a phone screen. On A4 the
   rows are a little tighter, so the list runs to 9 sheets instead of 10, and the
   notes at the end sit with the last rows instead of alone on a near-blank sheet.

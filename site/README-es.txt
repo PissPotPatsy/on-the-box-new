@@ -194,6 +194,23 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron 35 títulos gratis más: 5 películas y 30 series. Cada servicio
+  gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
+  nuevas son Prisoners, Capote, The Railway Children, Attack the Block y
+  Scrapper. Las series nuevas son The Cleaner, Mum, Him & Her, Rev., Twenty
+  Twelve, W1A, Staged, Not Going Out, Two Doors Down, Still Game, Last Tango in
+  Halifax, Wallander, Hinterland, The Virtues, Father Brown, Sister Boniface
+  Mysteries, Magpie Murders, Annika, The Sixth Commandment, The Long Shadow,
+  Richard Osman's House of Games, Only Connect, The Great Pottery Throw Down,
+  Homes Under the Hammer, The Supervet, The Adventures of Paddington, Supertato,
+  Pip and Posy, Moon and Me y Alphablocks. En los dos idiomas. El catálogo ya
+  tiene 826 títulos, 367 de ellos gratis: 107 películas y 260 series.
+- 17 títulos que no mostraban ningún servicio ahora muestran el servicio gratis
+  que tienen: Heat en Channel 4; Get Out, Brooklyn, Aftersun, The Thick of It,
+  This Country, Happy Valley, Silent Witness, The Repair Shop, The Great British
+  Sewing Bee, Vigil, I May Destroy You, Chuggington, Horrible Histories, The
+  Worst Witch y Hetty Feather en BBC iPlayer; The Queen en ITVX. Todos
+  comprobados en JustWatch UK el 15 de diciembre de 2026.
 - Las listas de gratis para imprimir ya encajan en un folio A4 y en la pantalla
   del móvil. En A4 las filas son un poco más juntas, así que la lista ocupa 9
   hojas en vez de 10, y las notas del final van con las últimas filas, no solas
