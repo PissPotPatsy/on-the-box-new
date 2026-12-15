@@ -179,6 +179,25 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Added 35 more free titles: 17 films and 18 series. Each free service was
+  checked on JustWatch UK on 15 December 2026. Films: What Women Want (5,
+  YouTube); Meet the Fockers (ITVX); How the Grinch Stole Christmas, Jingle
+  All the Way (Channel 4); A Christmas Carol (Tubi, Plex); The Quiet American
+  (Prime Video Free, Plex); Nativity 2: Danger in the Manger! (BBC iPlayer,
+  Plex, YouTube); Birdman or (The Unexpected Virtue of Ignorance), Incendies
+  (Plex); Margin Call (Tubi, Plex, Pluto TV); Coherence (Tubi, Plex); It
+  Follows (ITVX, Plex); Glengarry Glen Ross (Tubi, Pluto TV, YouTube); The
+  Birdcage (Prime Video Free, YouTube); O Brother, Where Art Thou? (YouTube);
+  WarGames (Prime Video Free, YouTube); Monster (Tubi, ITVX). The series are
+  Law & Order: Special Victims Unit, The Good Wife (5); Halt and Catch Fire
+  (Tubi, ITVX, 5); Humans (Channel 4, Prime Video Free, 5); The Devil's Hour
+  (ITVX, Prime Video Free); Star Trek: Strange New Worlds, Black Sails, The
+  Staircase (ITVX); The Blacklist, Abbott Elementary (Channel 4); Toast of
+  London (Channel 4, U); The Marlow Murder Club (Channel 4, U, BBC iPlayer);
+  Shakespeare & Hathaway - Private Investigators (BBC iPlayer, U); North &
+  South (U); Kim's Convenience (Pluto TV, Plex); Leverage, Rectify, Ash vs
+  Evil Dead (Tubi). Both languages. The catalogue now holds 1001 titles, 559 of
+  them free: 164 films and 395 series.
 - JustWatch UK now lists free services for six more titles, so they are added:
   BBC iPlayer for Bluey, Octonauts, Postman Pat: Special Delivery Service and
   Peter Rabbit; BBC iPlayer and 5 for Fireman Sam; Tubi for Planet Earth. Bing,
