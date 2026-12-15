@@ -179,6 +179,22 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Another 35 free-to-watch titles were added: 17 films and 18 series. Each free
+  service was checked on JustWatch UK on 15 December 2026. The films are The
+  Hunger Games, Catching Fire, Mockingjay - Part 1 and The Ballad of Songbirds &
+  Snakes, Planes, Trains and Automobiles (BBC iPlayer); Home Alone, Home Alone 2:
+  Lost in New York, Arthur Christmas (Channel 4); Elf, Meet the Parents (ITVX);
+  The Grinch (BBC iPlayer, ITVX); The Big Short (Plex); The King of Comedy
+  (Tubi); Paths of Glory, The Night of the Hunter (Tubi, Prime Video Free,
+  YouTube); Local Hero (Plex, Pluto TV); Spaceballs (YouTube). The series are
+  Strike, Industry, Rome, The Trip, What We Do in the Shadows, Colin from
+  Accounts (BBC iPlayer); Merlin (BBC iPlayer, Prime Video Free); The West Wing,
+  Modern Family, The Good Doctor (Channel 4); Parks and Recreation, Elementary
+  (Channel 4, U); Jonathan Creek (Channel 4, BBC iPlayer, U); All Creatures
+  Great & Small, Blue Bloods (5); Mr. Bean (Prime Video Free, ITVX, Plex); Top
+  Gear (BBC iPlayer, U, Tubi, Plex); Farscape (ITVX, Tubi, Plex, Pluto TV, Prime
+  Video Free). Both languages. The catalogue now holds 966 titles, 549 of them
+  free: 164 films and 385 series.
 - The 92 remaining entries on subscription services were checked on JustWatch UK,
   and 4 of them are free, so they now show it. Checked on 15 December 2026. They
   are Red One (ITVX), Battlestar Galactica (ITVX), Better Call Saul (Plex) and
