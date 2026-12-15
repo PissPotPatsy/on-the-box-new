@@ -194,6 +194,23 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- 35 fichas que no mostraban servicio gratis sí lo tienen en JustWatch UK, y ahora
+  lo muestran. Comprobadas el 15 de diciembre de 2026. Películas: Everything
+  Everywhere All at Once (Channel 4); Past Lives, The Holiday, Last Christmas,
+  The Wolf of Wall Street, The Substance, Scream, Shaun the Sheep Movie (BBC
+  iPlayer); The Gruffalo, Room on the Broom, Stick Man, Zog, The Highway Rat,
+  Superworm, Tiddler, The Snail and the Whale (BBC iPlayer); Barbie, Portrait of
+  a Lady on Fire, Love Actually (ITVX); Roman Holiday, Forrest Gump, Cloverfield
+  (YouTube); Unfaithful, Damage (Plex); Cruel Intentions (Tubi); How to Have Sex
+  (Channel 4). Series: The Traitors (UK), Doctor Who (2005), Strictly Come
+  Dancing, Interview with the Vampire, Deadly 60, Dodger (BBC iPlayer); Call the
+  Midwife (BBC iPlayer, U); Gilmore Girls (5); Fallout (Prime Video Free). En los
+  dos idiomas. El catálogo ya tiene 931 títulos, 510 de ellos gratis: 146
+  películas y 364 series.
+- Cómo se hizo la comprobación: se revisaron en JustWatch UK todas las fichas sin
+  ningún servicio (48) y todas las que solo tenían alquiler, compra o Sky Cinema
+  (93). De las 313 fichas en servicios de suscripción se revisaron 221. Las otras
+  92, casi todas en Netflix, HBO Max y Disney+, aún necesitan revisión.
 - Se añadieron otros 35 títulos gratis: 4 películas y 31 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   son The Colditz Story (BBC iPlayer), Carry On Sergeant (ITVX), Carry On Cleo
