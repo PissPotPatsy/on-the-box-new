@@ -177,6 +177,11 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- 35 titles from the 2010s were added: 22 films and 13 series. Where each one
+  plays in the UK was checked on JustWatch UK on 14 December 2026. Both
+  languages. The catalogue now holds 756 titles. No channel row changed, so the
+  live list is still 242 rows and the guides and their PDFs are the same as
+  before.
 - 35 free-to-watch titles were added: 8 films and 27 series. Each one plays free
   in the UK, either with adverts or with the TV licence. The free services are
   BBC iPlayer, ITVX, Channel 4, 5, U, Tubi, Plex and Pluto TV. Each free service

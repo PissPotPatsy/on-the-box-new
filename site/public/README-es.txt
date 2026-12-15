@@ -193,6 +193,11 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se añadieron 35 títulos de los años 2010: 22 películas y 13 series. Dónde se
+  ve cada uno en el Reino Unido se comprobó en JustWatch UK el 14 de diciembre de
+  2026. En los dos idiomas. El catálogo ya tiene 756 títulos. No cambió ninguna
+  fila de canales, así que la lista sigue con 242 filas y las guías y sus PDF son
+  los mismos de antes.
 - Se añadieron 35 títulos gratis: 8 películas y 27 series. Todas se ven gratis
   en el Reino Unido, con anuncios o con el canon de la televisión. Los servicios
   gratis son BBC iPlayer, ITVX, Channel 4, 5, U, Tubi, Plex y Pluto TV. Cada
