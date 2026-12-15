@@ -16,20 +16,32 @@
   .count { margin:14px 0 22px; padding:10px 12px; border-left:3px solid var(--accent); background:#f6f9f7; font-size:15px; }
   h2 { font-size:18px; margin:26px 0 8px; padding-bottom:5px; border-bottom:2px solid var(--ink); }
   ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; justify-content:space-between; gap:12px; padding:4px 0; border-bottom:1px solid var(--line); font-size:14.5px; }
+  li { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:4px 0; border-bottom:1px solid var(--line); font-size:14.5px; }
+  li .t { min-width:0; }
   li .s { color:var(--muted); white-space:nowrap; font-size:13px; }
   .note { margin-top:26px; font-size:13.5px; color:var(--muted); line-height:1.5; }
   .note strong { color:var(--ink); }
   .top { margin:0 0 18px; font-size:13.5px; color:var(--muted); }
   a { color:inherit; }
+  @media (max-width:560px) {
+    body { padding:22px 16px 32px; }
+    h1 { font-size:23px; }
+    h2 { font-size:17px; margin:22px 0 6px; }
+    .count { margin:12px 0 18px; padding:9px 11px; font-size:14px; }
+    li { display:block; padding:6px 0; font-size:15px; }
+    li .t { display:block; }
+    li .s { display:block; white-space:normal; font-size:12.5px; text-align:left; margin-top:1px; }
+    .note { margin-top:22px; }
+  }
   @media print {
-    @page { margin:14mm; }
+    @page { margin:14mm 14mm 13mm; }
     body { max-width:none; padding:0; font-size:11pt; }
     h1 { font-size:19pt; }
-    h2 { font-size:13pt; margin-top:16pt; page-break-after:avoid; }
-    li { padding:2.5pt 0; font-size:10.5pt; page-break-inside:avoid; }
-    .count { margin:8pt 0 12pt; }
-    .note { font-size:9.5pt; }
+    h2 { font-size:13pt; margin-top:14pt; page-break-after:avoid; }
+    li { padding:2pt 0; font-size:10pt; page-break-inside:avoid; }
+    li .s { white-space:normal; text-align:right; }
+    .count { margin:8pt 0 12pt; font-size:10pt; page-break-inside:avoid; }
+    .note { font-size:9pt; margin-top:14pt; page-break-inside:avoid; }
     a { color:inherit; text-decoration:none; }
   }
 </style>

@@ -179,6 +179,12 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The printable free-to-watch lists now fit A4 paper and a phone screen. On A4 the
+  rows are a little tighter, so the list runs to 9 sheets instead of 10, and the
+  notes at the end sit with the last rows instead of alone on a near-blank sheet.
+  The margins are 14 mm on the sides and the top, 13 mm at the foot. On a phone
+  the free service sits under each title, so no title is squeezed or cut off and
+  the page no longer scrolls sideways. Both languages.
 - The free-to-watch list can now be printed from the site itself. Two new files
   sit in guides/: free-to-watch.html in English and free-to-watch-es.html in
   Spanish. Each one lists all 315 free titles, 97 films and 218 series, with the

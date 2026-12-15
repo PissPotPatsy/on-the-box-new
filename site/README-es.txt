@@ -194,6 +194,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Las listas de gratis para imprimir ya encajan en un folio A4 y en la pantalla
+  del móvil. En A4 las filas son un poco más juntas, así que la lista ocupa 9
+  hojas en vez de 10, y las notas del final van con las últimas filas, no solas
+  en una hoja casi vacía. Los márgenes son de 14 mm a los lados y arriba, y de
+  13 mm abajo. En el móvil el servicio gratis va debajo de cada título, así que
+  ningún título se aprieta ni se corta y la página ya no se mueve de lado. En
+  los dos idiomas.
 - La lista de gratis ya se puede imprimir desde la propia web. Hay dos archivos
   nuevos en guides/: free-to-watch.html en inglés y free-to-watch-es.html en
   español. Cada uno lista los 315 títulos gratis, 97 películas y 218 series, con
