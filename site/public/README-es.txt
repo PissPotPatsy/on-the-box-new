@@ -194,6 +194,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- JustWatch UK ya lista servicios gratis para seis títulos más, así que se
+  añaden: BBC iPlayer para Bluey, Octonauts, Postman Pat: Special Delivery
+  Service y Peter Rabbit; BBC iPlayer y 5 para Fireman Sam; Tubi para Planet
+  Earth. Bing, In the Night Garden, JoJo & Gran Gran y Dennis & Gnasher
+  Unleashed! ya mostraban BBC iPlayer, así que no cambian. Comprobados el 15 de
+  diciembre de 2026. En los dos idiomas. El catálogo tiene ahora 966 títulos,
+  524 gratis: 147 películas y 377 series.
 - Se revisaron en JustWatch UK las 549 fichas que mostraban un servicio gratis. En
   39 de ellas JustWatch UK ya no lista ese servicio gratis, así que se quitó.
   Comprobadas el 15 de diciembre de 2026. Películas: Poor Things, Pearl, Sexy

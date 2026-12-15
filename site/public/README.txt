@@ -179,6 +179,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- JustWatch UK now lists free services for six more titles, so they are added:
+  BBC iPlayer for Bluey, Octonauts, Postman Pat: Special Delivery Service and
+  Peter Rabbit; BBC iPlayer and 5 for Fireman Sam; Tubi for Planet Earth. Bing,
+  In the Night Garden, JoJo & Gran Gran and Dennis & Gnasher Unleashed! already
+  showed BBC iPlayer, so they are unchanged. Checked on 15 December 2026. Both
+  languages. The catalogue now holds 966 titles, 524 of them free: 147 films
+  and 377 series.
 - Checked all 549 entries that showed a free service on JustWatch UK. For 39 of
   them, JustWatch UK no longer lists that free service, so it was removed. Checked
   on 15 December 2026. Films: Poor Things, Pearl, Sexy Beast, Scarface, Attack the
