@@ -194,6 +194,13 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Se revisaron en JustWatch UK las 92 fichas que faltaban en servicios de
+  suscripción. 4 son gratis y ahora lo muestran. Comprobadas el 15 de diciembre
+  de 2026: Red One (ITVX), Battlestar Galactica (ITVX), Better Call Saul (Plex)
+  y Seinfeld (Plex). JustWatch pone las dos últimas como Plex Live TV, los canales
+  gratis en directo de Plex. En los dos idiomas. El catálogo ya tiene 931 títulos,
+  514 de ellos gratis: 147 películas y 367 series. Ya se han revisado en
+  JustWatch UK todas las fichas que no mostraban servicio gratis.
 - 35 fichas que no mostraban servicio gratis sí lo tienen en JustWatch UK, y ahora
   lo muestran. Comprobadas el 15 de diciembre de 2026. Películas: Everything
   Everywhere All at Once (Channel 4); Past Lives, The Holiday, Last Christmas,

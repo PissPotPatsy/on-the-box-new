@@ -179,6 +179,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- The 92 remaining entries on subscription services were checked on JustWatch UK,
+  and 4 of them are free, so they now show it. Checked on 15 December 2026. They
+  are Red One (ITVX), Battlestar Galactica (ITVX), Better Call Saul (Plex) and
+  Seinfeld (Plex). JustWatch lists the last two as Plex Live TV, the free live
+  TV channels on Plex. Both languages. The catalogue now holds 931 titles, 514
+  of them free: 147 films and 367 series. Every entry that showed no free service
+  has now been checked on JustWatch UK.
 - 35 entries that showed no free service are free on JustWatch UK, so they now
   show it. Checked on 15 December 2026. Films: Everything Everywhere All at Once
   (Channel 4); Past Lives, The Holiday, Last Christmas, The Wolf of Wall Street,
