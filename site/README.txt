@@ -158,7 +158,7 @@ What's on the page
 - 16 free services: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
   Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
   STV Player, S4C Clic and BFI Player.
-- 236 live channel rows, including Freeview, Sky, Glass/Stream, Virgin and
+- 237 live channel rows, including Freeview, Sky, Glass/Stream, Virgin and
   Freesat numbers, plus a live TV guide section.
 - Music and music-video rows, and what each channel plays.
 - A downloads section explaining which services let you save programmes
@@ -181,6 +181,25 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Added Famelack (was TV Garden) to the Live TV tab, in both languages:
+  famelack.com, the free live TV site that used to be called TV Garden
+  (tv.garden now redirects here). It lists live channels from around the
+  world, including UK channels, plus online radio and live webcams, by country
+  or on a globe you can spin. Free, with no account, no sign-up and no ads.
+  It links to public streams from broadcasters and the IPTV-org list and does
+  not host the videos itself, so some channels may not play in the UK. It is
+  a website and an official Android app on Google Play, not a broadcast
+  channel, so it has no Freeview or Sky number. Checked 21 December 2026. The
+  printable live TV guides, in both languages and both sizes, now include it
+  too; the zip is rebuilt with the new page and guides.
+- Checked every link on the site in English and Spanish on 21 December 2026:
+  2,967 links in each language. One link was broken and is fixed: Movy has
+  moved from movy.sx to movy.sc, so the Movy row, its watch link and the
+  guides now say movy.sc. Retro Drive-In is marked as down: retrodrive-in.com
+  did not answer when checked on 21 December 2026, so its row and the guides
+  say so. Both languages are updated. The printable live TV guides, in both
+  languages and both sizes, now carry a checked date of 21 December 2026; the
+  zip is rebuilt with the new page and guides.
 - Warhammer TV note updated in both languages: warhammertv.com now works
   (checked 20 December 2026), so the note no longer says the site is down.
   The printable live TV guides, in both languages and both sizes, now carry a

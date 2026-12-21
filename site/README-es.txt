@@ -173,7 +173,7 @@ Qué hay en la página
 - 16 servicios gratis: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
   Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
   STV Player, S4C Clic y BFI Player.
-- 236 filas de canales en directo, con los diales de Freeview, Sky,
+- 237 filas de canales en directo, con los diales de Freeview, Sky,
   Glass/Stream, Virgin y Freesat, más una sección con la guía de tele.
 - Filas de música y vídeos musicales, y qué pone cada canal.
 - Una sección de descargas que explica qué servicios dejan guardar
@@ -196,6 +196,27 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Añadido Famelack (antes TV Garden) a la pestaña de TV en directo, en los dos
+  idiomas: famelack.com, la web gratis de TV en directo que antes se llamaba
+  TV Garden (tv.garden redirige ahora aquí). Lista canales en directo de todo
+  el mundo, también del Reino Unido, además de radio online y webcams en
+  directo, por país o en un globo que puedes girar. Es gratis, sin cuenta, sin
+  registro y sin anuncios. Enlaza emisiones públicas de cadenas y de la lista
+  IPTV-org y no aloja los vídeos, así que puede que algunos canales no se vean
+  en el Reino Unido. Es una web y una app oficial de Android en Google Play,
+  no un canal de emisión, así que no tiene número en Freeview ni en Sky.
+  Comprobado el 21 de diciembre de 2026. Las guías imprimibles de TV, en los
+  dos idiomas y en los dos tamaños, ya lo incluyen; el zip se ha rehecho con
+  la página y las guías nuevas.
+- Comprobados todos los enlaces del sitio en inglés y en español el 21 de
+  diciembre de 2026: 2.967 enlaces en cada idioma. Un enlace estaba roto y
+  queda corregido: Movy se ha mudado de movy.sx a movy.sc, así que la fila de
+  Movy, su enlace de ver y las guías dicen ahora movy.sc. Retro Drive-In queda
+  marcada como caída: retrodrive-in.com no respondió al comprobarlo el 21 de
+  diciembre de 2026, y así lo dicen su fila y las guías. Los dos idiomas están
+  actualizados. Las guías imprimibles de TV, en los dos idiomas y en los dos
+  tamaños, llevan ahora fecha de comprobación del 21 de diciembre de 2026; el
+  zip se ha rehecho con la página y las guías nuevas.
 - Nota de Warhammer TV actualizada en los dos idiomas: warhammertv.com ya
   funciona (comprobado el 20 de diciembre de 2026), así que la nota ya no
   dice que la web está caída. Las guías imprimibles de TV, en los dos idiomas

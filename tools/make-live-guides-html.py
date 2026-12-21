@@ -8,7 +8,7 @@ import html
 import json
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "20 December 2026", "es": "20 de diciembre de 2026"}
+PRINTED = {"en": "21 December 2026", "es": "21 de diciembre de 2026"}
 
 TEXT = {
     "en": dict(

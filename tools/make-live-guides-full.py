@@ -12,7 +12,7 @@ import os
 import pymupdf
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "20 December 2026", "es": "20 de diciembre de 2026"}
+PRINTED = {"en": "21 December 2026", "es": "21 de diciembre de 2026"}
 
 # The board games group from the site. Not a channel and not live telly, so it
 # closes the sheet as its own short section.
