@@ -3152,6 +3152,7 @@ const WATCH = {
   movy:    ['https://movy.sc/', 'Movy'],
   famelack: ['https://famelack.com/', 'https://play.google.com/store/apps/details?id=com.famelack.app'],
   plex:    ['https://watch.plex.tv/', 'https://play.google.com/store/apps/details?id=com.plexapp.android'],
+  plutotv: ['https://pluto.tv/gb/', 'https://play.google.com/store/apps/details?id=tv.pluto.android'],
   crunchyroll: ['https://www.crunchyroll.com/', 'Crunchyroll'],
   rte:     ['https://www.rte.ie/player/',            'RTÉ Player'],
   tg4:     ['https://www.tg4.ie/',                   'TG4'],
@@ -3226,7 +3227,7 @@ const LIVE_KEYS = new Set(['bbcone','bbctwo','bbcthree','bbcfour','cbbc','cbeebi
   'itv1','itv2','itv3','itv4','c5','c5star','c5action','c5drama','c5usa',
   'pokemon','aliennation']);
 // apps whose Android lookup name is null but whose button still needs a name
-const APP_NAMES = {stvp: 'Samsung TV Plus', mutv: 'MUTV', lfctv: 'LFCTV', classix: 'Classix', famelack: 'Famelack', plex: 'Plex'};
+const APP_NAMES = {stvp: 'Samsung TV Plus', mutv: 'MUTV', lfctv: 'LFCTV', classix: 'Classix', famelack: 'Famelack', plex: 'Plex', plutotv: 'Pluto TV'};
 // apps that live on one kind of box only, so a Play Store search finds nothing
 const NO_ANDROID = new Set(['playlet', 'bcvhs', 'movy', 'vhsvault', 'vhsbar', 'flints', 'monster', 'amhorrors',
   'animeplanet', 'ginx', 'b4umovies', 'b4umusic', 'thatstv', 'trtworld',
@@ -3323,6 +3324,7 @@ const CHANNELS = [
   ["Movy (movy.sc)", "movy.sc · an unlicensed streaming site: films, TV and anime, free and with no account, but the rights holders have not agreed to it and some films are still in the cinema · a website only, so it has no Freeview or Sky number · use it at your own risk", 'movy'],
   ["Famelack (was TV Garden)", "famelack.com · the live TV site that used to be called TV Garden, now Famelack: live channels from around the world, plus online radio and live webcams, by country or on a globe you can spin · free, with no account, no sign-up and no ads · it links to public streams from broadcasters and the IPTV-org list and does not host the videos itself, so some channels may not play in the UK · a website and an official Android app, not a broadcast channel, so it has no Freeview or Sky number", 'famelack'],
   ["Plex (free films, TV and live channels)", "plex.tv · free films, TV series and 600+ live channels, with adverts: films from the 1970s to today, plus channels for news, sport, kids and reality shows · free, but it asks for a free Plex account · on the web at watch.plex.tv, phones, tablets, smart TVs, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox and computers · not a broadcast channel, so it has no Freeview or Sky number", 'plex'],
+  ["Pluto TV (free live channels, films and TV)", "pluto.tv · 100s of free live channels, plus films and series on demand, with adverts: news, sport, crime, comedy, reality and channels built around single shows · free, and no account is needed to watch (a free account only saves favourites) · owned by Paramount · on the web at pluto.tv, phones, tablets, smart TVs, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox and computers · not a broadcast channel, so it has no Freeview or Sky number", 'plutotv'],
   ["Crunchyroll (anime, paid)", "Crunchyroll app · Sky Glass and Sky Stream · phones, tablets and smart TVs · paid, with no free tier since 31 December 2025 · a 7-day free trial of MEGA FAN · its own page showed $9.99, $13.99 and $17.99 a month when we looked from outside the UK on 14 December 2026, so check the price in pounds before you sign up · not a broadcast channel, so it has no Freeview or Sky number", 'crunchyroll'],
   ["Apple TV (Apple Originals)", "Apple TV app · Android, Apple devices, smart TVs and Sky · no adverts", 'apple'],
   ["Disney+ (Disney, Pixar, Marvel, Star Wars)", "Disney+ app · smart TVs, phones, Sky and Virgin · Star for grown-up drama", 'disney'],
@@ -3624,6 +3626,7 @@ const CH_ES = [
   "movy.sc · una web de emisión sin licencia: películas, series y anime gratis y sin cuenta, pero sin el permiso de los titulares de los derechos y con películas que aún están en el cine · solo web, así que no tiene número en Freeview ni en Sky · úsala bajo tu responsabilidad",
   "famelack.com · la web de TV en directo que antes se llamaba TV Garden, ahora Famelack: canales en directo de todo el mundo, además de radio online y webcams en directo, por país o en un globo que puedes girar · gratis, sin cuenta, sin registro y sin anuncios · enlaza emisiones públicas de cadenas y de la lista IPTV-org y no aloja los vídeos, así que puede que algunos canales no se vean en el Reino Unido · una web y una app oficial de Android, no un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "plex.tv · películas, series y más de 600 canales en directo gratis, con anuncios: películas de los años 70 a hoy, además de canales de noticias, deportes, niños y realities · es gratis, pero pide una cuenta gratuita de Plex · en la web watch.plex.tv, móviles, tabletas, teles inteligentes, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox y ordenadores · no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
+  "pluto.tv · cientos de canales en directo gratis, además de películas y series a la carta, con anuncios: noticias, deportes, crímenes, comedia, realities y canales dedicados a una sola serie · es gratis y no hace falta cuenta para verlo (una cuenta gratis solo guarda favoritos) · es de Paramount · en la web pluto.tv, móviles, tabletas, teles inteligentes, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox y ordenadores · no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "App de Crunchyroll · Sky Glass y Sky Stream · móviles, tabletas y teles inteligentes · de pago, y sin plan gratis desde el 31 de diciembre de 2025 · 7 días de prueba gratis de MEGA FAN · su propia página mostraba 9,99, 13,99 y 17,99 $ al mes cuando la miramos desde fuera del Reino Unido el 14 de diciembre de 2026, así que comprueba el precio en libras antes de suscribirte · no es un canal de emisión, así que no tiene número en Freeview ni en Sky",
   "App de Apple TV · Android, dispositivos Apple, teles inteligentes y Sky · sin anuncios",
   "App de Disney+ · teles inteligentes, móviles, Sky y Virgin · Star, para series de adultos",
@@ -3860,18 +3863,19 @@ const CH_NAME_ES = {
 81: "Ampchor (tus propias películas en el móvil y la tele)",
   83: "Famelack (antes TV Garden)",
  84: "Plex (películas, series y canales en directo gratis)",
-85: "Crunchyroll (anime, de pago)",
-86: "Apple TV (originales de Apple)",
-91: "Netflix (originales y películas)",
-92: "Prime Video (originales y películas de Amazon)",
-110: "Christmas 24 (antes Movies 24)",
-119: "Great! Christmas (antes Great! Romance)",
-201: "Noticias locales",
-203: "CNBC (el canal de negocios de NBC)",
-219: "NBC 6 (Miami)",
-222: "Radio y pódcast",
-223: "EWTN católico",
-242: "Babestation (Babenation en Sky)",
+ 85: "Pluto TV (canales en directo, películas y series gratis)",
+86: "Crunchyroll (anime, de pago)",
+87: "Apple TV (originales de Apple)",
+92: "Netflix (originales y películas)",
+93: "Prime Video (originales y películas de Amazon)",
+111: "Christmas 24 (antes Movies 24)",
+120: "Great! Christmas (antes Great! Romance)",
+202: "Noticias locales",
+204: "CNBC (el canal de negocios de NBC)",
+220: "NBC 6 (Miami)",
+223: "Radio y pódcast",
+224: "EWTN católico",
+243: "Babestation (Babenation en Sky)",
 
 };
 
