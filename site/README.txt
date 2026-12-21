@@ -181,6 +181,14 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Added Plex to the Live TV tab, in both languages: plex.tv — free films, TV
+  series and 600+ live channels, with adverts. Free, but it asks for a free
+  Plex account. On the web at watch.plex.tv, phones, tablets, smart TVs, Fire
+  TV, Roku, Apple TV, Chromecast, PlayStation, Xbox and computers, with an
+  Android app on Google Play. Not a broadcast channel, so it has no Freeview
+  or Sky number. Checked 21 December 2026. The printable live TV guides, in
+  both languages and both sizes, now include it too; the zip is rebuilt with
+  the new page and guides.
 - Checked every link on the site again, in English and Spanish, on 21 December
   2026: 2,969 links in each language. All work. Retro Drive-In is back:
   retrodrive-in.com answered again after being down earlier the same day, so

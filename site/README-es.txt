@@ -196,6 +196,15 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Añadido Plex a la pestaña de TV en directo, en los dos idiomas: plex.tv —
+  películas, series y más de 600 canales en directo gratis, con anuncios.
+  Es gratis, pero pide una cuenta gratuita de Plex. En la web watch.plex.tv,
+  móviles, tabletas, teles inteligentes, Fire TV, Roku, Apple TV, Chromecast,
+  PlayStation, Xbox y ordenadores, con app de Android en Google Play. No es un
+  canal de emisión, así que no tiene número en Freeview ni en Sky. Comprobado
+  el 21 de diciembre de 2026. Las guías imprimibles de TV, en los dos idiomas
+  y en los dos tamaños, ya lo incluyen también; el zip se ha rehecho con la
+  página y las guías nuevas.
 - Comprobados otra vez todos los enlaces del sitio, en inglés y en español, el
   21 de diciembre de 2026: 2.969 enlaces en cada idioma. Todos funcionan. Retro
   Drive-In está de vuelta: retrodrive-in.com volvió a responder después de estar
