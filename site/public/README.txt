@@ -181,6 +181,13 @@ a licensed British service or a broadcaster.
 Updates
 -------
 December 2026
+- Checked every link on the site again, in English and Spanish, on 21 December
+  2026: 2,969 links in each language. All work. Retro Drive-In is back:
+  retrodrive-in.com answered again after being down earlier the same day, so
+  its row and the guides now say it was briefly down and came back. Both
+  languages are updated. The printable live TV guides, in both languages and
+  both sizes, carry a checked date of 21 December 2026; the zip is rebuilt
+  with the new page and guides.
 - Added Famelack (was TV Garden) to the Live TV tab, in both languages:
   famelack.com, the free live TV site that used to be called TV Garden
   (tv.garden now redirects here). It lists live channels from around the

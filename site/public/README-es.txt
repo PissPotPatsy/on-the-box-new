@@ -196,6 +196,14 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Comprobados otra vez todos los enlaces del sitio, en inglés y en español, el
+  21 de diciembre de 2026: 2.969 enlaces en cada idioma. Todos funcionan. Retro
+  Drive-In está de vuelta: retrodrive-in.com volvió a responder después de estar
+  caída antes ese mismo día, así que su fila y las guías dicen ahora que estuvo
+  brevemente caída y volvió. Los dos idiomas están actualizados. Las guías
+  imprimibles de TV, en los dos idiomas y en los dos tamaños, llevan fecha de
+  comprobación del 21 de diciembre de 2026; el zip se ha rehecho con la página y
+  las guías nuevas.
 - Añadido Famelack (antes TV Garden) a la pestaña de TV en directo, en los dos
   idiomas: famelack.com, la web gratis de TV en directo que antes se llamaba
   TV Garden (tv.garden redirige ahora aquí). Lista canales en directo de todo
