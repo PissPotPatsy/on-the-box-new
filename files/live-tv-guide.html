@@ -21,6 +21,8 @@ ul.list li { break-inside:avoid; padding:5px 0 6px; border-bottom:1px solid var(
   display:flex; gap:10px; align-items:baseline; }
 ul.list .name { font-weight:700; font-size:13px; flex:0 0 122px; }
 ul.list .where { color:var(--grey); font-size:12.5px; }
+p.warn { margin:0 0 9px; padding:8px 10px; border:1px solid var(--red); background:#fdf0f2;
+  color:var(--ink); font-size:12.5px; }
 footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   color:var(--grey); font-size:12px; }
 /* One column on a phone: at two columns the rows sit on top of each other
@@ -80,6 +82,7 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   ul.list li { padding:1.6pt 0; display:block; }
   ul.list .name { font-size:7.6pt; display:block; }
   ul.list .where { font-size:7.2pt; display:block; }
+  p.warn { font-size:7.6pt; padding:4pt 6pt; margin:0 0 5pt; }
   footer { font-size:7pt; }
 }
 </style>
@@ -90,7 +93,7 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
     <button type="button" data-size="normal" aria-pressed="true">Normal</button>
     <button type="button" data-size="big" aria-pressed="false">Big</button>
   </div>
-  <p class="sub">United Kingdom — every channel on the live TV list, checked 14 December 2026</p>
+  <p class="sub">United Kingdom — every channel on the live TV list, checked 20 December 2026</p>
   <p class="lead">Where to watch films and telly: kitty-tickle-transport-78g9fv.freebuff.site<br>Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV.<br>Android TV and Google TV: the set has no browser either, so get one from the Google Play Store, then open this guide.</p>
 
   <h2>Channels and where to find them</h2>
@@ -152,7 +155,7 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 <li><span class="name">HBO Max (HBO &amp; Max originals)</span><span class="where">HBO Max app · included with Sky Ultimate TV · also on Prime Video</span></li>
 <li><span class="name">Paramount+ (Star Trek, Yellowstone, Showtime)</span><span class="where">Paramount+ app · included with Sky Cinema on Sky · also on Prime Video</span></li>
 <li><span class="name">Shudder (horror and thrillers)</span><span class="where">Shudder app · horror, thrillers and the supernatural, with films and series made for the service · also a Prime Video channel</span></li>
-<li><span class="name">Warhammer TV (Warhammer animations and lore)</span><span class="where">Warhammer TV app, Fire TV and Roku · with Warhammer+ £6.99/mo or £61.99/yr at warhammertv.com — pay TV, and not a live channel, so it has no Freeview or Sky number · warhammertv.com was DOWN on 14 December 2026 with an SSL error (code 525), so the prices could not be checked and the app may not work either</span></li>
+<li><span class="name">Warhammer TV (Warhammer animations and lore)</span><span class="where">Warhammer TV app, Fire TV and Roku · with Warhammer+ £6.99/mo or £61.99/yr at warhammertv.com — pay TV, and not a live channel, so it has no Freeview or Sky number · warhammertv.com now works (checked 20 December 2026)</span></li>
 <li><span class="name">Playlet (YouTube with no adverts)</span><span class="where">Playlet app on Roku · a free, ad-free way to watch YouTube, built by a volunteer and not by YouTube itself · sign in with a YouTube or Invidious account to get your own feeds — not a live channel, so it has no Freeview or Sky number</span></li>
 <li><span class="name">Hallmark Channel (Hallmark TV)</span><span class="where">no UK channel on Freeview, Sky or Virgin — the films and series come through the Hallmark TV add-on on Prime Video, £4.49/mo after a 7-day trial, and that price and trial could not be checked on 14 December 2026, because Amazon did not show them to us; Hallmark+ is US only · in December, Channel 5 shows Hallmark-style Christmas films</span></li>
 <li><span class="name">Anime-Planet (anime streaming)</span><span class="where">anime-planet.com · a free, ad-supported anime site and app run by fans, with legal, licensed episodes · not a live channel, so it has no Freeview or Sky number</span></li>
@@ -171,6 +174,12 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 <li><span class="name">Public Movie Tube</span><span class="where">publicmovietube.com · public-domain films listed by genre — action, comedy, science fiction, horror and drama — with about 270 titles, from Tarzan films to The Kid and Night of the Living Dead · free to stream, with no subscription · a website only, so it has no Freeview or Sky number</span></li>
 <li><span class="name">Online VCR OS (VHS tapes on a fake VCR)</span><span class="where">onlinevcr.ca · a pretend VCR on a computer desktop in the browser, made by one person: live VHS tapes on Twitch on Tuesday, Friday and Sunday, a second Twitch channel called HESHFLIX, and a video art archive of seven clips from the Internet Archive and YouTube · free to watch, with no subscription · there is no film library, only the tapes and clips it shows · a website only, so it has no Freeview or Sky number</span></li>
 <li><span class="name">Feed Your VCR (weird VHS tapes and clips)</span><span class="where">feedyourvcr.com · hundreds of strange VHS tapes, bad films and other people&#x27;s home videos, put online as they get digitised: awful instructional videos, odd informational clips and a whole film that is just an aquarium for an hour · free to watch the tapes and clips, with no subscription · it also has browser games made from the videos, and sells its own DVD through a waitlist, and shows one signed tape from its own collection · a website only, so it has no Freeview or Sky number</span></li>
+<li><span class="name">VHS.bar (a 3D VCR in the browser)</span><span class="where">vcr.bar · a free 3D living room in the browser with a CRT television, a VCR and a shelf of 12 tapes: power the TV and the deck, put a tape in and watch it play with snow, deck buttons and all · a nostalgia toy made by one person, not a film library · free, with no account and no subscription · a website only, so it has no Freeview or Sky number · on a phone, turn it sideways for the best view</span></li>
+<li><span class="name">FLINTS TV (nostalgic internet TV)</span><span class="where">flintstv.com · an independent internet TV network with 59 free channels on a shared round-the-clock schedule: classic series, cult films, old adverts, music, sports, news and odd finds from the Internet Archive and other open sources · no adverts · free on the website, with a free Android APK for Android TV, Google TV, Android boxes and Fire TV (Android 7 or newer); smart TVs and Fire Sticks are not yet confirmed · plays like live TV, but it is not a broadcast channel, so it has no Freeview or Sky number</span></li>
+<li><span class="name">The Monster Channel (24/7 horror and retro TV)</span><span class="where">themonsterchannel.com · a free 24/7 streaming channel of horror, sci-fi and retro programming: classic horror films, creature features, retro TV, trailers and horror hosts · the weekly schedule on the site uses US Eastern times · free on the website and on The Monster Channel Roku app · not a broadcast channel, so it has no Freeview or Sky number</span></li>
+<li><span class="name">American Horrors (free 24/7 horror channel)</span><span class="where">americanhorrors.net · a free 24/7 horror channel with uncut, uncensored films and shows: VHS-era horror, cult features, short films, music videos, trailers and original series · may include strong gore and language · free to watch on the website and on the American Horrors Roku app (add AMHOR); no subscription · not a broadcast channel, so it has no Freeview or Sky number</span></li>
+<li><span class="name">Alien Nation by DUST (free sci-fi channel)</span><span class="where">tubitv.com · a free 24/7 live channel from DUST, the sci-fi studio: UFO sightings, alien mysteries, documentaries, investigative series and the best of sci-fi · free with adverts on Tubi, no subscription and no account needed to watch · on the web and in the Tubi app · not a broadcast channel, so it has no Freeview or Sky number</span></li>
+<li><span class="name">Ampchor (your own films on your phone and TV)</span><span class="where">ampchor.com · an app for your Mac, Windows or Linux computer that turns your own films, shows and music into a private streaming service on your phone, tablet and TV · free at home on your own wifi, with no account, no ads and no tracking; Ampchor Pro is $49.50 once (usually $99), in US dollars, and adds watching away from home, sharing with family and friends and unlimited devices · AmpTV makes channels from your own films and shows and adds your own IPTV, so it makes no programmes of its own and has no Freeview or Sky number · apps for iPhone, iPad, Apple TV, Android, Google TV, Android TV and Fire TV; Samsung and LG TV apps are coming soon · in beta</span></li>
 <li><span class="name">Movy (movy.sx)</span><span class="where">movy.sx · an unlicensed streaming site: films, TV and anime, free and with no account, but the rights holders have not agreed to it and some films are still in the cinema · a website only, so it has no Freeview or Sky number · use it at your own risk</span></li>
 <li><span class="name">Crunchyroll (anime, paid)</span><span class="where">Crunchyroll app · Sky Glass and Sky Stream · phones, tablets and smart TVs · paid, with no free tier since 31 December 2025 · a 7-day free trial of MEGA FAN · its own page showed $9.99, $13.99 and $17.99 a month when we looked from outside the UK on 14 December 2026, so check the price in pounds before you sign up · not a broadcast channel, so it has no Freeview or Sky number</span></li>
 <li><span class="name">Apple TV (Apple Originals)</span><span class="where">Apple TV app · Android, Apple devices, smart TVs and Sky · no adverts</span></li>
@@ -334,9 +343,51 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 <li><span class="name">XXX Girl Girl</span><span class="where">Sky 908 — paid adult pack, though listings report a free window from 8 to 10:10pm · not on Sky Glass/Stream · 18+</span></li>
 <li><span class="name">SmileTV3</span><span class="where">Freeview 673 (aerial) · Freely 743 (aerial) — free, 10pm–5am, and not on Sky · 18+</span></li>
 <li><span class="name">XVideos</span><span class="where">not a TV channel: a free porn site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">XVideos: Old</span><span class="where">not a TV channel: an XVideos tag page for old videos, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">XVideos: VCR</span><span class="where">not a TV channel: an XVideos tag page for VCR videos, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">XVideos: Vintage</span><span class="where">not a TV channel: an XVideos tag page for vintage videos, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">XVideos: Retro</span><span class="where">not a TV channel: an XVideos tag page for retro videos, with no live broadcast and an age check in the UK · 18+</span></li>
 <li><span class="name">Pornhub</span><span class="where">not a TV channel: a free porn site with no live broadcast; in the UK it only opens in full for age-checked accounts and iPhones · 18+</span></li>
 <li><span class="name">XNXX</span><span class="where">not a TV channel: a free porn site, with no live broadcast and an age check in the UK · 18+</span></li>
 <li><span class="name">YouPorn</span><span class="where">not a TV channel: a free porn site with no live broadcast; in the UK it is login only since February 2026, with new sign-ups closed · 18+</span></li>
+<li><span class="name">xHamster</span><span class="where">not a TV channel: a free porn site, with no live broadcast; in the UK it asks you to create an account and check your age · 18+</span></li>
+<li><span class="name">SpankBang</span><span class="where">not a TV channel: a free porn site, with no live broadcast; in the UK it asks you to create an account and check your age · 18+</span></li>
+<li><span class="name">EPorner</span><span class="where">not a TV channel: a free porn site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">RedTube</span><span class="where">not a TV channel: a free porn site with no live broadcast; in the UK it is login only since February 2026, with new sign-ups closed · 18+</span></li>
+<li><span class="name">Tube8</span><span class="where">not a TV channel: a free porn site with no live broadcast; in the UK it is login only since February 2026, with new sign-ups closed · 18+</span></li>
+<li><span class="name">Chaturbate</span><span class="where">not a TV channel: a live webcam porn site, with an age check in the UK · 18+</span></li>
+<li><span class="name">Stripchat</span><span class="where">not a TV channel: a live webcam porn site, with an age check in the UK · 18+</span></li>
+<li><span class="name">Brazzers</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Cam4</span><span class="where">not a TV channel: a free live webcam porn site, with an age check in the UK · 18+</span></li>
+<li><span class="name">Streamate</span><span class="where">not a TV channel: a paid live webcam porn site, with an age check in the UK · 18+</span></li>
+<li><span class="name">Jerkmate</span><span class="where">not a TV channel: a live webcam porn site, with an age check in the UK · 18+</span></li>
+<li><span class="name">MyDirtyHobby</span><span class="where">not a TV channel: an amateur porn site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">FrolicMe</span><span class="where">not a TV channel: a paid porn site made for couples, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">OnlyFans</span><span class="where">not a TV channel: a paid subscription site where creators post adult content, with an age check in the UK · 18+</span></li>
+<li><span class="name">LiveJasmin</span><span class="where">not a TV channel: a live webcam porn site with free chat and paid private shows, and an age check in the UK · 18+</span></li>
+<li><span class="name">BongaCams</span><span class="where">not a TV channel: a free live webcam porn site, with paid private shows and an age check in the UK · 18+</span></li>
+<li><span class="name">CamSoda</span><span class="where">not a TV channel: a free live webcam porn site, with paid private shows and an age check in the UK · 18+</span></li>
+<li><span class="name">ManyVids</span><span class="where">not a TV channel: a paid site where creators sell porn videos and subscriptions, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Reality Kings</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Mofos</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Babes</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">FakeHub</span><span class="where">not a TV channel: a paid porn studio network, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Flirt4Free</span><span class="where">not a TV channel: a free live webcam porn site, with paid private shows and an age check in the UK · 18+</span></li>
+<li><span class="name">ImLive</span><span class="where">not a TV channel: a live webcam porn site with free chat and paid private shows, and an age check in the UK · 18+</span></li>
+<li><span class="name">XLoveCam</span><span class="where">not a TV channel: a free live webcam porn site, with paid private shows and an age check in the UK · 18+</span></li>
+<li><span class="name">SkyPrivate</span><span class="where">not a TV channel: a pay-per-minute live webcam site for private calls on Teams, Discord and Telegram, with an age check in the UK · 18+</span></li>
+<li><span class="name">Twistys</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Digital Playground</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Naughty America</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">TeamSkeet</span><span class="where">not a TV channel: a paid porn studio network, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Vixen</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Tushy</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Blacked</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Deeper</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">SexArt</span><span class="where">not a TV channel: a paid porn studio site, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">Nubiles</span><span class="where">not a TV channel: a paid porn studio network, with no live broadcast and an age check in the UK · 18+</span></li>
+<li><span class="name">MyFreeCams</span><span class="where">not a TV channel: a free live webcam porn site, with paid private shows and an age check in the UK · 18+</span></li>
+<li><span class="name">Clips4Sale</span><span class="where">not a TV channel: a paid site where creators sell porn video clips, with no live broadcast and an age check in the UK · 18+</span></li>
   </ul>
 
   <h2>Music channels</h2>
@@ -356,6 +407,17 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
 <li><span class="name">No Rolls Barred</span><span class="where">YouTube - free, no account: full plays, live streams, Blood on the Clocktower</span></li>
 <li><span class="name">Shut Up &amp; Sit Down</span><span class="where">YouTube - free, no account: British reviews and playthroughs</span></li>
 <li><span class="name">Board Game Arena</span><span class="where">boardgamearena.com - browser games; free account, paid plan for the top titles</span></li>
+<li><span class="name">Board Game Arena TV</span><span class="where">Twitch - free, no account: live shows, how-to-play sessions and tournaments</span></li>
+  </ul>
+
+  <h2>TV guide: 18+ adult channels</h2>
+  <p class="warn">18+ only: adult channels. Sky hides adult channels in its parental settings; on Freeview and Freely the parental control on your box or TV is the lock. Live TV still needs a TV licence.</p>
+  <ul class="list">
+<li><span class="name">Television X, Adult Channel, Babes &amp; Brazzers</span><span class="where">Sky 900, 901 and 903 · free by day, paid late at night · 18+ · Site: https://buyadultpack.com/ · Sky: https://www.sky.com/watch</span></li>
+<li><span class="name">TVX 40+ and XXX Girl Girl</span><span class="where">Sky 907 and 908 · paid adult pack, with a free window on 908 from 8 to 10:10pm · 18+ · Site: https://buyadultpack.com/ · Sky: https://www.sky.com/watch</span></li>
+<li><span class="name">Xpanded TV</span><span class="where">Sky 902 · Freeview 671 · Freely 742 · free midnight–7am · 18+ · Site: https://xpanded.com/ · Listings: https://www.freeview.co.uk/tv-guide</span></li>
+<li><span class="name">Babestation (Babenation on Sky)</span><span class="where">Freeview 674 · Freely 744 · Sky 904 · free midnight–5am · 18+ · Site: https://www.babestation.tv/ · Listings: https://www.freeview.co.uk/tv-guide</span></li>
+<li><span class="name">SmileTV3</span><span class="where">Freeview 673 · Freely 743 · free 10pm–5am · 18+ · Listings: https://www.freeview.co.uk/tv-guide</span></li>
   </ul>
 
   <footer>On the Box — kitty-tickle-transport-78g9fv.freebuff.site · Channel numbers change; check the site for the current list.</footer>

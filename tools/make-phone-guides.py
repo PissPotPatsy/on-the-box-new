@@ -20,7 +20,7 @@ from reportlab.platypus import (
 )
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "14 December 2026", "es": "14 de diciembre de 2026"}
+PRINTED = {"en": "20 December 2026", "es": "20 de diciembre de 2026"}
 TITLES = {"en": "On the Box — Live TV", "es": "On the Box — TV en directo"}
 SUBS = {
     "en": f"United Kingdom — every channel on the live TV list, checked {PRINTED['en']}",
@@ -61,19 +61,26 @@ WHERE = ParagraphStyle("where", fontName="Helvetica", fontSize=9.5, leading=12.2
                        textColor=GREY, spaceBefore=1)
 NOTE = ParagraphStyle("note", fontName="Helvetica", fontSize=9.5, leading=11.5,
                       textColor=GREY)
+WARN = ParagraphStyle("warn", fontName="Helvetica", fontSize=9, leading=12,
+                     textColor=INK, backColor=colors.HexColor("#fdf0f2"),
+                     borderColor=RED, borderWidth=0.6, borderPadding=5,
+                     spaceBefore=2, spaceAfter=5)
 
 
 def rows_from(html_path):
-    """[(heading, [(name, where), ...]), ...] in page order."""
+    """[(heading, [(name, where), ...], warning), ...] in page order."""
     src = open(html_path, encoding="utf-8").read()
     body = src.split('<div class="wrap">', 1)[1]
     out = []
-    for block in re.findall(r"<h2>(.*?)</h2>\s*<ul class=\"list\">(.*?)</ul>", body, re.S):
-        heading = html.unescape(re.sub(r"<[^>]+>", "", block[0])).strip()
+    for block in re.finditer(
+            r'<h2>(.*?)</h2>(?:\s*<p class="warn">(.*?)</p>)?\s*<ul class="list">(.*?)</ul>',
+            body, re.S):
+        heading = html.unescape(re.sub(r"<[^>]+>", "", block.group(1))).strip()
+        warn = html.unescape(re.sub(r"<[^>]+>", "", block.group(2) or "")).strip()
         items = [(html.unescape(n), html.unescape(w)) for n, w in
                  re.findall(r'<span class="name">(.*?)</span><span class="where">(.*?)</span>',
-                            block[1], re.S)]
-        out.append((heading, items))
+                            block.group(3), re.S)]
+        out.append((heading, items, warn))
     return out
 
 
@@ -123,9 +130,11 @@ def build(lang, source, target):
         Paragraph(LEADS[lang], LEAD),
     ]
 
-    for heading, items in rows_from(source):
+    for heading, items, warn in rows_from(source):
         story.append(Paragraph(html.escape(heading), H2))
         story.append(HRFlowable(width="100%", thickness=1.6, color=RED, spaceAfter=3))
+        if warn:
+            story.append(Paragraph(html.escape(warn), WARN))
         for name, where in items:
             cell = [Paragraph(html.escape(name), NAME), Paragraph(html.escape(where or "—"), WHERE)]
             table = Table([[cell]], colWidths=[width])

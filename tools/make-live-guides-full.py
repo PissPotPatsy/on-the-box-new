@@ -12,7 +12,7 @@ import os
 import pymupdf
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "14 December 2026", "es": "14 de diciembre de 2026"}
+PRINTED = {"en": "20 December 2026", "es": "20 de diciembre de 2026"}
 
 # The board games group from the site. Not a channel and not live telly, so it
 # closes the sheet as its own short section.
@@ -21,11 +21,13 @@ BOARD = {
         ("No Rolls Barred", "YouTube - free, no account: full plays, live streams, Blood on the Clocktower"),
         ("Shut Up & Sit Down", "YouTube - free, no account: British reviews and playthroughs"),
         ("Board Game Arena", "boardgamearena.com - browser games; free account, paid plan for the top titles"),
+        ("Board Game Arena TV", "Twitch - free, no account: live shows, how-to-play sessions and tournaments"),
     ],
     "es": [
         ("No Rolls Barred", "YouTube - gratis y sin cuenta: partidas completas, directos, Blood on the Clocktower"),
         ("Shut Up & Sit Down", "YouTube - gratis y sin cuenta: reseñas y partidas británicas"),
         ("Board Game Arena", "boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes"),
+        ("Board Game Arena TV", "Twitch - gratis y sin cuenta: programas en directo, partidas de aprendizaje y torneos"),
     ],
 }
 
@@ -41,11 +43,11 @@ RED = (0.702, 0.0706, 0.1725)
 INK = (0.0784, 0.0863, 0.102)
 GREY = (0.361, 0.392, 0.439)
 
-# The sheet also carries the three board games rows now; a slightly tighter row
+# The sheet also carries the four board games rows now; a slightly tighter row
 # rhythm keeps both languages on the same number of pages.
-ROW = 10.85
-HEAD_GAP = 17.0
-HEAD_TO_ROWS = 14.0
+ROW = 10.35
+HEAD_GAP = 15.0
+HEAD_TO_ROWS = 11.5
 
 
 def find_fonts():
@@ -97,8 +99,11 @@ def fit(text, size, avail, bold=False):
     return (cut.rstrip() + "…"), s
 
 
-def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_es=None):
+def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_es=None,
+          guide18=None, guide18_es=None):
     names_es = names_es or {}
+    guide18 = guide18 or []
+    guide18_es = guide18_es or []
     en = lang == "en"
     title = "On the Box — Live TV" if en else "On the Box — TV en directo"
     subtitle = ("United Kingdom — every channel on the live TV list, checked "
@@ -108,6 +113,16 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
     chan_head = "Channels and where to find them" if en else "Canales y dónde encontrarlos"
     music_head = "Music channels" if en else "Canales de música"
     board_head = "Board games: watch and play" if en else "Juegos de mesa: ver y jugar"
+    guide18_head = "TV guide: 18+ adult channels" if en else "Guía de TV: canales para adultos 18+"
+    guide18_warn = ("18+ only: adult channels. Sky hides adult channels in its parental settings; "
+                    "on Freeview and Freely the parental control on your box or TV is the lock. "
+                    "Live TV still needs a TV licence.") if en else (
+                    "Solo para mayores de 18: canales para adultos. Sky esconde los canales para "
+                    "adultos en su control parental; en Freeview y Freely, la protección parental "
+                    "de tu aparato o tele es la que bloquea. La tele en directo sigue necesitando "
+                    "licencia de TV.")
+    link_labels = ({"open": "Site", "openSky": "Sky", "listings": "Listings"} if en
+                   else {"open": "Web", "openSky": "Sky", "listings": "Programación"})
     lead = (f"Where to watch films and telly: {SITE}" if en
             else f"Dónde ver cine y series: {SITE}")
     vizio = ("Vizio: the set has no browser, so open this guide in Chrome and cast it to the TV."
@@ -159,6 +174,21 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
         page.draw_line(pymupdf.Point(MARGIN_L, state["y"] + 5),
                        pymupdf.Point(PAGE_W - MARGIN_R, state["y"] + 5), color=RED, width=0.9)
         state["y"] += HEAD_TO_ROWS
+
+    def note(text):
+        size = 7.8
+        lines = wrap(text, size, PAGE_W - MARGIN_L - MARGIN_R - 16)
+        height = len(lines) * 10.5 + 12
+        if state["y"] + height > PAGE_H - BOTTOM:
+            new_page()
+        page = state["page"]
+        y = state["y"]
+        page.draw_rect(pymupdf.Rect(MARGIN_L, y - 2, PAGE_W - MARGIN_R, y + height - 4),
+                       color=RED, fill=(0.985, 0.925, 0.935), width=0.6)
+        for k, line in enumerate(lines):
+            page.insert_text((MARGIN_L + 8, y + 8 + k * 10.5), line,
+                             fontname="otb", fontsize=size, color=INK)
+        state["y"] = y + height + 4
 
     def wrap(text, size, avail, max_lines=4):
         """Greedy word wrap, so no sentence is ever cut off."""
@@ -227,6 +257,21 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
     for name, where in BOARD[lang]:
         row(name, where)
 
+    heading(guide18_head)
+    note(guide18_warn)
+    for i, r in enumerate(guide18):
+        er = guide18_es[i] if i < len(guide18_es) else {}
+        name = (er.get("n") or r["n"]) if not en else r["n"]
+        where = (er.get("s") or r["s"]) if not en else r["s"]
+        links = []
+        if r.get("w"):
+            links.append(f"{link_labels.get(r.get('wl', 'open'), link_labels['open'])}: {r['w']}")
+        if r.get("g"):
+            links.append(f"{link_labels.get(r.get('gl', 'listings'), link_labels['listings'])}: {r['g']}")
+        if links:
+            where = where + " · " + " · ".join(links)
+        row(name, where)
+
     total = len(doc)
     for n, page in enumerate(doc, start=1):
         page.insert_text((MARGIN_L, PAGE_H - 18), f"On the Box — {SITE}",
@@ -244,6 +289,8 @@ def build(lang, channels, music, channels_es, music_es, out_pdf, out_png, names_
 
 data = json.load(open("/tmp/ch-guide.json"))
 build("en", data["ch"], data["music"], data["chEs"], data["musicEs"],
-      "files/live-tv-guide.pdf", "files/live-tv-guide-preview.png", data.get("namesEs"))
+      "files/live-tv-guide.pdf", "files/live-tv-guide-preview.png", data.get("namesEs"),
+      data.get("guide18"), data.get("guide18Es"))
 build("es", data["ch"], data["music"], data["chEs"], data["musicEs"],
-      "files/live-tv-guide-es.pdf", "files/live-tv-guide-es-preview.png", data.get("namesEs"))
+      "files/live-tv-guide-es.pdf", "files/live-tv-guide-es-preview.png", data.get("namesEs"),
+      data.get("guide18"), data.get("guide18Es"))

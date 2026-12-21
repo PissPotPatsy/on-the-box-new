@@ -36,6 +36,8 @@ const chEs = grabArray('CH_ES');
 const music = grabArray('MUSIC');
 const musicEs = grabArray('MUSIC_ES');
 const namesEs = grabObject('CH_NAME_ES');
+const guide18 = grabArray('GUIDE18');
+const guide18Es = grabArray('GUIDE18_ES');
 
 if (ch.length !== chEs.length) throw new Error('row count mismatch ' + ch.length + ' / ' + chEs.length);
 if (music.length !== musicEs.length) throw new Error('music count mismatch');
@@ -46,5 +48,7 @@ fs.writeFileSync('/tmp/ch-guide.json', JSON.stringify({
   music: music.map(r => [r[0], r[1]]),
   musicEs,
   namesEs,
+  guide18,
+  guide18Es,
 }));
 console.log(`rows: ${ch.length} channels, ${music.length} music, ${Object.keys(namesEs).length} Spanish names`);

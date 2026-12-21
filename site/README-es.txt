@@ -16,7 +16,9 @@ app-manifest.json       la copia que busca el propio archivo on-the-box.html
 guides/                 las guías imprimibles de TV: live-tv-guide.pdf y
                         live-tv-guide-es.pdf, las mismas dos como webs, y
                         live-tv-guide-phone.pdf / -es.pdf: una columna,
-                        para leer en el móvil; además free-to-watch.html y
+                        para leer en el móvil; adult-tv-guide.pdf / -es.pdf, la
+                        guía de TV para adultos 18+ para imprimir; además
+                        free-to-watch.pdf y -es.pdf, y free-to-watch.html y
                         -es.html, la lista de gratis para imprimir
 on-the-box/             la misma página como carpeta, para publicarla online
   index.html            toda la página: estructura, estilos y datos
@@ -171,7 +173,7 @@ Qué hay en la página
 - 16 servicios gratis: BBC iPlayer, ITVX, Channel 4, 5, U, Freeview, Freely,
   Tubi, Pluto TV, CBS on Pluto TV, Plex, Samsung TV Plus, Rakuten TV,
   STV Player, S4C Clic y BFI Player.
-- 191 filas de canales en directo con los diales de Freeview, Sky,
+- 236 filas de canales en directo, con los diales de Freeview, Sky,
   Glass/Stream, Virgin y Freesat, más una sección con la guía de tele.
 - Filas de música y vídeos musicales, y qué pone cada canal.
 - Una sección de descargas que explica qué servicios dejan guardar
@@ -194,6 +196,787 @@ un servicio británico con licencia o a una cadena.
 Actualizaciones
 ---------------
 Diciembre de 2026
+- Nota de Warhammer TV actualizada en los dos idiomas: warhammertv.com ya
+  funciona (comprobado el 20 de diciembre de 2026), así que la nota ya no
+  dice que la web está caída. Las guías imprimibles de TV, en los dos idiomas
+  y en los dos tamaños, llevan ahora fecha de comprobación del 20 de diciembre
+  de 2026; el zip se ha rehecho con la página y las guías nuevas.
+- Añadido Alien Nation by DUST a la pestaña de TV en directo, en los dos
+  idiomas: el canal gratis de ciencia ficción las 24 horas de DUST en Tubi —
+  avistamientos de ovnis, misterios extraterrestres, documentales, series de
+  investigación y lo mejor de la ciencia ficción. Es gratis con anuncios, sin
+  suscripción y sin cuenta para verlo, en la web tubitv.com y en la app de
+  Tubi. No es un canal de emisión, así que no tiene número en Freeview ni en
+  Sky. Comprobado el 19 de diciembre de 2026. Las guías imprimibles de TV, en
+  los dos idiomas y en los dos tamaños, ya lo incluyen también; el zip se ha
+  rehecho con la página y las guías nuevas.
+- Añadido American Horrors a la pestaña de TV en directo, en los dos idiomas:
+  americanhorrors.net, un canal gratis de terror las 24 horas con películas y
+  series sin cortes y sin censura — terror de la época del VHS, cine de culto,
+  cortos, vídeos musicales, tráilers y series propias. Puede tener mucha
+  sangre y lenguaje fuerte. Gratis en la web y en la app American Horrors para
+  Roku (añade AMHOR), sin suscripción. No es un canal de emisión, así que no
+  tiene número en Freeview ni en Sky. Comprobado el 19 de diciembre de 2026.
+  Las guías imprimibles de TV, en los dos idiomas y en los dos tamaños, ya lo
+  incluyen también; el zip se ha rehecho con la página y las guías nuevas.
+- Añadido The Monster Channel a la pestaña de TV en directo, en los dos
+  idiomas: themonsterchannel.com, un canal gratis de streaming las 24 horas de
+  terror, ciencia ficción y tele retro — películas clásicas de terror, de
+  monstruos, tele antigua, tráilers y presentadores de terror. El horario
+  semanal de la web usa la hora del Este de EE. UU. Se ve gratis en la web y
+  en la app The Monster Channel para Roku. No es un canal de emisión, así que
+  no tiene número en Freeview ni en Sky. Comprobado el 19 de diciembre de
+  2026. Las guías imprimibles de TV, en los dos idiomas y en los dos tamaños,
+  ya lo incluyen también; el zip se ha rehecho con la página y las guías
+  nuevas.
+- Añadida FLINTS TV a la pestaña de TV en directo, en los dos idiomas:
+  flintstv.com, una red independiente de tele por internet con 59 canales
+  gratis que siguen un mismo horario las 24 horas — series clásicas,
+  películas de culto, anuncios antiguos, música, deportes, noticias y rarezas
+  del Internet Archive y de otras fuentes abiertas. Gratis y sin anuncios, en
+  la web y con un APK de Android gratis para Android TV, Google TV, cajas
+  Android y Fire TV; las teles inteligentes y los Fire Stick aún no están
+  confirmados. No es un canal de emisión, así que no tiene número en Freeview
+  ni en Sky. Comprobado el 19 de diciembre de 2026. Las guías imprimibles de
+  TV, en los dos idiomas y en los dos tamaños, ya la incluyen también; el zip
+  se ha rehecho con la página y las guías nuevas.
+- Nueva pestaña 18+ separada en la parte superior de la página, en los dos
+  idiomas, para los canales para adultos, las webs para adultos y la guía de
+  TV 18+. Los canales y las webs para adultos están en dos listas separadas, y
+  las fichas de la guía de TV 18+ y sus enlaces a los PDF imprimibles están
+  debajo. Las filas para adultos ya no aparecen en la lista principal de TV en
+  directo ni en los resultados generales de búsqueda. Comprobado el 18 de
+  diciembre de 2026. El zip se ha rehecho con la nueva página.
+- La guía de TV para adultos 18+ ya forma parte de las guías imprimibles y los
+  PDF principales en los dos idiomas: live-tv-guide.html / -es.html,
+  live-tv-guide.pdf / -es.pdf y live-tv-guide-phone.pdf / -es.pdf. La nueva
+  última sección lleva el aviso 18+ y las cinco fichas de canales para adultos
+  con sus números, notas y enlaces a sus webs y a su programación. Comprobado
+  el 18 de diciembre de 2026. Los archivos separados adult-tv-guide.pdf /
+  -es.pdf siguen también. El zip se ha rehecho con las guías y la página
+  actualizadas.
+- Nuevos PDF imprimibles de la guía de TV para adultos 18+, en inglés y en
+  español: adult-tv-guide.pdf y adult-tv-guide-es.pdf. Recogen las cinco
+  fichas de canales para adultos de Sky, Freeview y Freely, con sus números,
+  notas y enlaces a sus webs y a su programación, bajo un aviso 18+.
+  Comprobado el 18 de diciembre de 2026. Los PDF están enlazados desde la
+  sección de la guía de TV 18+, la sección de guías imprimibles y la lista de
+  enlaces de descarga. El zip se ha rehecho con los nuevos PDF y la página.
+- Ocho webs para adultos (18+) más se suman a la lista en directo, en los dos
+  idiomas y bajo el mismo aviso 18+: Vixen, Tushy, Blacked, Deeper, SexArt y
+  Nubiles (webs de pago de estudios de porno), MyFreeCams (web de porno gratis
+  con webcams en directo) y Clips4Sale (clips de pago de creadores). Cada fila
+  dice qué es la web y cómo se abre en el Reino Unido, comprobado el 18 de
+  diciembre de 2026. La lista en directo tiene ahora 54 filas para adultos. Las
+  guías imprimibles y el zip se han rehecho desde la misma lista.
+- Nueva sección de guía de TV para adultos 18+ en TV en directo, en los dos
+  idiomas y con su propio aviso 18+: cinco fichas recogen los canales para
+  adultos de Sky, Freeview y Freely (Television X, Adult Channel, Babes &
+  Brazzers, TVX 40+, XXX Girl Girl, Xpanded TV, Babestation y SmileTV3), con
+  sus números, notas y enlaces a sus webs y a la guía de Sky o Freeview.
+  Comprobado el 18 de diciembre de 2026. Ninguna fila de canal ha cambiado, así
+  que las guías imprimibles de TV y sus PDF siguen igual; el zip se ha rehecho
+  con la nueva página.
+- Ocho webs para adultos (18+) más se suman a la lista en directo, en los dos
+  idiomas y bajo el mismo aviso 18+: Flirt4Free, ImLive, XLoveCam y SkyPrivate
+  (webs de porno con webcams en directo), y Twistys, Digital Playground,
+  Naughty America y TeamSkeet (webs de pago de estudios de porno). Cada fila
+  dice qué es la web y cómo se abre en el Reino Unido, comprobado el 18 de
+  diciembre de 2026. La lista en directo tiene ahora 46 filas para adultos. Las
+  guías imprimibles y el zip se han rehecho desde la misma lista.
+- Ocho webs para adultos más se suman a la lista en directo, en los dos idiomas
+  y bajo el mismo aviso 18+: LiveJasmin, BongaCams y CamSoda (webs de porno con
+  webcams en directo), ManyVids (vídeos y suscripciones de pago de creadores) y
+  los estudios de pago Reality Kings, Mofos, Babes y FakeHub. Cada fila dice qué
+  es la web y cómo se abre en el Reino Unido, comprobado el 18 de diciembre de
+  2026. La lista en directo tiene ahora 38 filas para adultos. Las guías
+  imprimibles y el zip se han rehecho desde la misma lista.
+- Dos enlaces más de categorías de XVideos se suman a las filas para adultos
+  de TV en directo, en los dos idiomas: XVideos: Vintage y XVideos: Retro.
+  Cada uno abre su página de etiqueta en XVideos (xvideos.com/tags/vintage y
+  /tags/retro), marcada como web y no como canal, sin emisión en directo y con
+  el control de edad del Reino Unido. Comprobado el 18 de diciembre de 2026. La
+  lista en directo tiene ahora 30 filas para adultos. Las guías imprimibles y
+  el zip se han rehecho desde la misma lista.
+- Dos enlaces de categorías de XVideos se suman a las filas para adultos de
+  TV en directo, en los dos idiomas: XVideos: Old y XVideos: VCR. Cada uno abre
+  su página de etiqueta en XVideos (xvideos.com/tags/old y /tags/vcr), marcada
+  como web y no como canal, sin emisión en directo y con el control de edad del
+  Reino Unido. Comprobado el 18 de diciembre de 2026. La lista en directo tiene
+  ahora 28 filas para adultos. Las guías imprimibles y el zip se han rehecho
+  desde la misma lista.
+- Añadido Board Game Arena TV a la pestaña de TV en directo, en el grupo de
+  juegos de mesa, en los dos idiomas. Enlaza con el canal en directo de Board
+  Game Arena en Twitch: programas, partidas de aprendizaje y torneos, gratis
+  y sin cuenta. Comprobado el 18 de diciembre de 2026. Las guías imprimibles
+  de TV en directo, en los dos idiomas y los dos tamaños, también lo incluyen.
+- Se añadieron otros 35 títulos gratis comprobados en JustWatch UK el 17 de
+  diciembre de 2026, en los dos idiomas: 15 películas y 20 series. El servicio
+  gratis de cada título se comprobó en JustWatch UK:
+  - Fall (2022): BBC iPlayer.
+  - Licorice Pizza (2021): BBC iPlayer.
+  - The Mauritanian (2021): BBC iPlayer.
+  - An Inspector Calls (2015): BBC iPlayer.
+  - Kingsman: The Secret Service (2014): Channel 4.
+  - American Gangster (2007): Channel 4.
+  - The Bourne Ultimatum (2007): Channel 4.
+  - 127 Hours (2010): Channel 4.
+  - Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan (2006): ITVX.
+  - Lincoln (2012): ITVX.
+  - Live Free or Die Hard (2007): ITVX.
+  - The Book of Eli (2010): ITVX.
+  - Ghost World (2001): Plex, Prime Video Free.
+  - The Guest (2014): Plex, Prime Video Free.
+  - One-Eyed Jacks (1961): 5, Plex, Pluto TV, YouTube.
+  - Amandaland (2025): BBC iPlayer.
+  - The Split Up (2026): BBC iPlayer.
+  - Race Across the World (2019): BBC iPlayer.
+  - Our Friends in the North (1996): BBC iPlayer.
+  - The Goes Wrong Show (2019): BBC iPlayer.
+  - QI XL (2009): BBC iPlayer, Channel 4, U.
+  - Revenge (2011): Channel 4.
+  - The Goldbergs (2013): Channel 4.
+  - Ally McBeal (1997): Channel 4.
+  - American Crime Story (2016): Channel 4.
+  - Hap and Leonard (2016): 5, ITVX, Tubi.
+  - Lodge 49 (2018): 5, ITVX.
+  - Creepshow (2019): 5, ITVX, Tubi.
+  - Hell on Wheels (2011): Tubi, Prime Video Free.
+  - Medici: Masters of Florence (2016): Tubi, Prime Video Free.
+  - Robin Hood (2006): BBC iPlayer, Tubi, Prime Video Free.
+  - MythBusters (2003): Tubi, Prime Video Free.
+  - The Simple Life (2003): BBC iPlayer, Pluto TV, Prime Video Free.
+  - Riot Women (2025): BBC iPlayer.
+  - Corner Gas (2004): Plex, Pluto TV.
+  El catálogo tiene ahora 1326 títulos, 816 de ellos gratis. Las listas de
+  gratis y sus PDF A4 se rehacen en los dos idiomas: 816 títulos, 278 películas y
+  538 series. Ninguna fila de canales cambió, así que la guía en directo y sus
+  PDF no cambian. El zip se rehace con la página nueva, las listas de gratis, los
+  PDF y los README.
+- El 17 de diciembre de 2026 se comprobaron en JustWatch UK, en los dos idiomas,
+  los 517 títulos que no mostraban ningún servicio gratis, incluidos los que no
+  tienen página en JustWatch UK. 8 títulos muestran ahora un servicio gratis, así
+  que lo añadí:
+  - The Trip (2010): BBC iPlayer.
+  - Something Special (2004): BBC iPlayer.
+  - Naruto (2002): BBC iPlayer.
+  - Bluey (2018): BBC iPlayer.
+  - Psycho (1960): BBC iPlayer.
+  - It's a Wonderful Life (1946): ITVX.
+  - Battlestar Galactica (2004): ITVX.
+  - Mad Men (2007): Prime Video Free.
+  Dead to Me también mostraba BBC iPlayer en JustWatch UK, pero el enlace lleva
+  a otro programa de la BBC, así que no cambia. El catálogo sigue con 1291
+  títulos, ahora 781 de ellos gratis. Las listas de gratis y sus PDF A4 se
+  rehacen en los dos idiomas: 781 títulos, 263 películas y 518 series. Ninguna
+  fila de canales cambió, así que la guía en directo y sus PDF no cambian. El zip
+  se rehace con la página nueva, las listas de gratis, los PDF y los README.
+- Añadidos otros 35 títulos gratis para ver el 17 de diciembre de 2026, en los
+  dos idiomas: 15 películas y 20 series. Cada servicio gratis se comprobó en
+  JustWatch UK para ese título:
+  - Stagecoach (1939): 5, Plex.
+  - Mrs. Doubtfire (1993): Channel 4.
+  - Reservoir Dogs (1992): ITVX.
+  - Heathers (1989): ITVX.
+  - 50 First Dates (2004): Channel 4.
+  - The Bourne Supremacy (2004): Channel 4.
+  - The Florida Project (2017): Channel 4.
+  - The Help (2011): ITVX.
+  - A Fistful of Dollars (1964): ITVX.
+  - Jack Reacher (2012): ITVX.
+  - 13 Going on 30 (2004): Tubi.
+  - The Peanut Butter Falcon (2019): Tubi.
+  - Mississippi Burning (1988): Prime Video Free, Tubi, YouTube.
+  - The Butterfly Effect (2004): Plex, Prime Video Free.
+  - The Road (2009): Plex, Prime Video Free.
+  - This Is Going to Hurt (2022): BBC iPlayer.
+  - Blue Planet II (2017): BBC iPlayer.
+  - Miranda (2009): BBC iPlayer.
+  - The Split (2018): BBC iPlayer.
+  - Cunk on Earth (2022): BBC iPlayer.
+  - A Good Girl's Guide to Murder (2024): BBC iPlayer.
+  - Scooby-Doo! Mystery Incorporated (2010): BBC iPlayer.
+  - Snowfall (2017): BBC iPlayer.
+  - Say Nothing (2024): Channel 4.
+  - McMafia (2018): BBC iPlayer, Channel 4.
+  - War and Peace (2016): Channel 4.
+  - Fresh Meat (2011): Channel 4, Prime Video Free.
+  - Everybody Loves Raymond (1996): Channel 4.
+  - How to Get Away with Murder (2014): Channel 4.
+  - Scandal (2012): ITVX.
+  - Dawson's Creek (1998): ITVX.
+  - One Tree Hill (2003): ITVX.
+  - Keeping Faith (2017): BBC iPlayer, 5.
+  - The Lost Symbol (2021): 5.
+  - Z Nation (2014): Plex, Tubi, Prime Video Free.
+  El catálogo tiene ahora 1291 títulos, 773 de ellos gratis. Las listas de
+  gratis y sus PDF A4 se rehacen en los dos idiomas: 773 títulos, 261 películas
+  y 512 series. La pestaña Cine VHS sigue con 235 películas. Ninguna fila de
+  canales cambió, así que la guía en directo y sus PDF no cambian. El zip se
+  rehace con la página nueva, las listas de gratis, los PDF y los README.
+- El 17 de diciembre de 2026 se comprobaron en BBC iPlayer, Channel 4 e ITVX, en
+  los dos idiomas, los seis títulos que no tienen página en JustWatch UK. The
+  Fall and Rise of Reginald Perrin está en BBC iPlayer y el catálogo ya lo
+  indica. A Flintstone Christmas, The Pink Panther in: A Pink Christmas, A
+  Garfield Christmas, A Muppet Family Christmas y Hop on Pop no están en BBC
+  iPlayer, Channel 4 ni ITVX, y el catálogo no les asigna ningún servicio
+  gratis. No había nada mal, así que no cambió ningún título. El catálogo sigue
+  con 1256 títulos, 738 de ellos gratis. Las listas de gratis, sus PDF, la guía
+  en directo y las filas de canales no cambian. El zip se rehace con los README
+  nuevos.
+- Añadidos otros 35 títulos gratis para ver el 16 de diciembre de 2026, en
+  los dos idiomas: 15 películas y 20 series. Cada servicio gratis se comprobó
+  en JustWatch UK para ese título:
+  - Thief (1981): Tubi.
+  - Silent Night (2021): Tubi.
+  - The Endless (2017): Tubi.
+  - Draft Day (2014): Plex.
+  - The Man from Earth (2007): Plex, Tubi.
+  - The Girl Next Door (2004): Plex.
+  - Let Me In (2010): Pluto TV.
+  - A Dark Song (2016): Plex.
+  - Tangerine (2015): Plex, Prime Video Free.
+  - Dog Soldiers (2002): Pluto TV.
+  - Arlington Road (1999): Pluto TV, Prime Video Free.
+  - Pandorum (2009): Plex, Pluto TV, Prime Video Free.
+  - Black Sabbath (1963): Plex, Pluto TV.
+  - But I'm a Cheerleader (1999): Pluto TV, Prime Video Free.
+  - Carnival of Souls (1962): Pluto TV, Plex, Tubi, YouTube.
+  - Air Crash Investigation (2003): Plex, Tubi.
+  - Anthony Bourdain: Parts Unknown (2013): Pluto TV, Tubi, Prime Video Free.
+  - Being Human (2009): BBC iPlayer, ITVX, Tubi, Prime Video Free.
+  - Wayne (2019): Tubi.
+  - The Librarians (2014): Tubi.
+  - Frank Herbert's Children of Dune (2003): Plex.
+  - Dark Matter (2015): Pluto TV, Prime Video Free.
+  - Andromeda (2000): Plex, Pluto TV, Prime Video Free.
+  - A Moody Christmas (2012): Pluto TV.
+  - The Beverly Hillbillies (1962): Plex, Pluto TV.
+  - The Oval (2019): 5, Pluto TV.
+  - Most Haunted (2002): Plex, Pluto TV, Tubi.
+  - Celebrity Race Across the World (2023): BBC iPlayer.
+  - Wild Cards (2024): 5.
+  - Ben & Holly's Little Kingdom (2009): 5.
+  - Walker (2021): 5.
+  - Law & Order: Organized Crime (2021): 5.
+  - Law & Order: Criminal Intent (2001): 5.
+  - A Million Little Things (2018): 5.
+  - The Son (2017): 5, ITVX, Tubi.
+  El catálogo tiene ahora 1256 títulos, 738 de ellos gratis. Las listas de
+  gratis y sus PDF A4 se rehacen en los dos idiomas: 738 títulos, 246 películas
+  y 492 series. La pestaña de películas VCR sigue con 235 películas. Ninguna
+  fila de canales cambió, así que la guía en vivo y sus PDF quedan igual. El zip
+  se rehace con la página, las listas gratis, los PDF y los README nuevos.
+- Revisados los 704 títulos que mostraban un servicio gratis en JustWatch UK el
+  16 de diciembre de 2026, en los dos idiomas. 697 títulos se comprobaron en una
+  página de JustWatch UK; 7 no tienen página y quedan igual: POP, Tiny Pop, POP
+  UP, Ketchup TV, Ketchup Too, CBBC / CBeebies y Mastermind (1972). Un título
+  estaba mal: Something Special (2004) mostraba BBC iPlayer, pero JustWatch UK
+  dice que no tiene opción de verlo gratis, así que se quitó BBC iPlayer. Todos
+  los demás servicios gratis estaban bien. El catálogo sigue con 1221 títulos,
+  ahora 703 gratis. Las listas de gratis y sus PDF A4 se rehacen en los dos
+  idiomas: 703 títulos, 231 películas y 472 series. Ninguna fila de canales
+  cambió, así que la guía en directo y sus PDF son iguales. El zip se rehace con
+  la página nueva, las listas de gratis, los PDF y los README.
+- Añadidas versiones en PDF A4 de las dos listas imprimibles de gratis el 16
+  de diciembre de 2026, en los dos idiomas: free-to-watch.pdf (inglés) y
+  free-to-watch-es.pdf (español). Cada una incluye los 704 títulos gratis, 231
+  películas y 473 series, y ocupa 19 páginas A4. La parte «Enlaces de descarga
+  para compartir» de la página enlaza los dos PDF, en los dos idiomas. El zip
+  se rehace con los PDF nuevos, la página y los README. Ningún título del
+  catálogo ni fila de canales cambió, así que las listas de gratis en HTML, la
+  guía en directo y sus PDF son iguales.
+- Revisadas las 238 películas antiguas de la pestaña Cine VHS en JustWatch UK
+  el 16 de diciembre de 2026, en los dos idiomas. 231 películas tienen página
+  en JustWatch UK; 7 no tienen página y quedan igual: A Flintstone Christmas,
+  The Pink Panther in: A Pink Christmas, A Garfield Christmas, A Muppet Family
+  Christmas, Hop on Pop, Horton Hears a Who! (1970), Where the Red Fern Grows
+  (1974). Todos los servicios gratis ya estaban bien. Corregidos los servicios
+  de pago en 37 películas: añadidos los que faltaban (por ejemplo, The
+  Apartment: MUBI; Rocky: HBO Max, NOW (Sky Cinema); 2001: A Space Odyssey:
+  Prime Video; Hellraiser: Shudder; Once Upon a Time in America: HBO Max, NOW
+  (Sky Cinema); Trading Places: NOW (Sky Cinema), Paramount+; Willow: Disney+;
+  Dracula (1958): Prime Video) y quitado Prime Video donde ya no está en
+  JustWatch UK (The Terminator, Old Yeller, Yogi's First Christmas, Scooby-Doo
+  Meets the Boo Brothers, Scooby-Doo and the Ghoul School, Scooby-Doo and the
+  Reluctant Werewolf). Corregidas las etiquetas de alquiler/compra en 148
+  películas: 12 decían «Solo alquiler» pero también se pueden comprar, y 136
+  no tenían etiqueta; ahora todas coinciden con JustWatch UK. Las etiquetas
+  Apple TV Store y Rakuten TV que ya había eran correctas y no cambian; no se
+  añadieron etiquetas de tienda nuevas. El catálogo sigue con 1221 títulos, 704
+  gratis; la pestaña VHS sigue con 238 películas. Ningún servicio gratis
+  cambió, así que las listas de gratis no cambian (704 títulos). Ninguna fila
+  de canales cambió, así que la guía en directo y sus PDF son iguales. El zip
+  se rehace con la página nueva y los README.
+- Añadidos otros 35 títulos gratis el 16 de diciembre de 2026, revisados en
+  JustWatch UK, en los dos idiomas: 15 películas y 20 series. Cada servicio
+  gratis se comprobó en JustWatch UK para ese título:
+  - Ring (1998): Prime Video Free, YouTube.
+  - Host (2020): ITVX.
+  - Before the Devil Knows You're Dead (2007): Plex, Prime Video Free.
+  - A Christmas Carol Goes Wrong (2017): BBC iPlayer.
+  - Pusher (1996): Prime Video Free, Tubi.
+  - The Whole Nine Yards (2000): ITVX.
+  - Insomnia (2002): BBC iPlayer.
+  - The Blair Witch Project (1999): YouTube.
+  - Inside Man (2006): Tubi.
+  - Indiana Jones and the Dial of Destiny (2023): ITVX.
+  - Lars and the Real Girl (2007): YouTube.
+  - 21 Jump Street (2012): Prime Video Free.
+  - Father Christmas (1991): Channel 4.
+  - Terrifier 3 (2024): Tubi.
+  - The Night Before (2015): Tubi.
+  - This City Is Ours (2025): BBC iPlayer.
+  - Cunk on Cinema (2026): BBC iPlayer.
+  - Return to Paradise (2024): BBC iPlayer.
+  - The Celebrity Traitors (2025): BBC iPlayer.
+  - The War Between the Land and the Sea (2025): BBC iPlayer.
+  - The Outlaws (2021): BBC iPlayer.
+  - Kidnap and Ransom (2011): ITVX, Tubi.
+  - Mistletoe Murders (2024): ITVX.
+  - Love/Hate (2010): ITVX.
+  - Nashville (2012): ITVX.
+  - A Friend of the Family (2022): Channel 4.
+  - Signora Volpe (2022): Channel 4, U.
+  - Kitchen Nightmares (2007): Channel 4.
+  - Garth Marenghi's Darkplace (2004): Channel 4.
+  - The Revenge Club (2025): 5.
+  - Madam Secretary (2014): 5.
+  - Frank Herbert's Dune (2000): Pluto TV, Prime Video Free.
+  - RuPaul's Drag Race UK (2019): BBC iPlayer.
+  - The Little Drummer Girl (2018): BBC iPlayer.
+  - The Undeclared War (2022): Channel 4.
+  El catálogo tiene ahora 1221 títulos, 704 de ellos gratis. Las listas de
+  gratis se rehacen en los dos idiomas: 704 títulos, 231 películas y 473
+  series, en 10 servicios gratis. La pestaña Cine VHS sigue con 235 películas.
+  Ninguna fila de canales cambió, así que la guía en directo y sus PDF son
+  iguales que antes. El zip se rehace con la página nueva, los README y las
+  listas de gratis.
+- Revisadas las dos listas imprimibles de gratis en A4 y en la pantalla del móvil
+  el 16 de diciembre de 2026, en los dos idiomas. Las listas tienen ahora 669
+  títulos, no 632, porque antes se añadieron 35 títulos el 16 de diciembre. Las
+  dos listas caben en A4 en 18 páginas, y caben en pantallas de móvil de hasta
+  320 píxeles de ancho sin desplazamiento lateral ni filas cortadas. Corregidos
+  dos títulos que mostraban el año dos veces en las listas: The Wicker Man
+  (2006) y Doctor Who (1963). El zip se rehace con las listas de gratis nuevas
+  y los README. Ningún título del catálogo ni fila de canales cambió.
+- Añadidos 35 títulos gratis el 16 de diciembre de 2026, revisados en JustWatch
+  UK, en los dos idiomas: 15 películas y 20 series. Cada servicio gratis se
+  comprobó en JustWatch UK para ese título:
+  - Dune (1984): YouTube.
+  - Hannah and Her Sisters (1986): Tubi, YouTube.
+  - An American Tail (1986): YouTube.
+  - Matilda (1996): ITVX.
+  - Austin Powers: International Man of Mystery (1997): ITVX, Prime Video Free.
+  - Memories of Murder (2003): ITVX.
+  - The Fountain (2006): Plex, Tubi.
+  - The Mist (2007): BBC iPlayer.
+  - Triangle (2009): Pluto TV, Prime Video Free.
+  - The Snowman and the Snowdog (2012): Channel 4.
+  - Kubo and the Two Strings (2016): ITVX.
+  - Hush (2016): Plex.
+  - Terrifier (2018): Plex, Tubi.
+  - MaXXXine (2024): Channel 4.
+  - The Monkey (2025): BBC iPlayer.
+  - The World at War (1973): Channel 4, U.
+  - Criminal Minds (2005): Tubi.
+  - The Vampire Diaries (2009): ITVX.
+  - Pretty Little Liars (2010): BBC iPlayer.
+  - The Borgias (2011): Channel 4.
+  - Teen Wolf (2011): Prime Video Free.
+  - Ray Donovan (2013): Channel 4.
+  - Motherland (2017): BBC iPlayer.
+  - Mandy (2019): BBC iPlayer, Channel 4, U.
+  - The Act (2019): Channel 4.
+  - Trying (2020): BBC iPlayer.
+  - The Nevers (2021): ITVX.
+  - The Offer (2022): ITVX.
+  - Fellow Travelers (2023): Channel 4.
+  - The Count of Monte Cristo (2025): U.
+  - The Crow Girl (2025): 5.
+  - The Forsytes (2025): 5.
+  - The Hunting Wives (2025): ITVX.
+  - The Rainmaker (2025): ITVX.
+  - Lord of the Flies (2026): BBC iPlayer.
+  El catálogo tiene ahora 1186 títulos, 669 de ellos gratis. Las listas de
+  gratis se rehacen en los dos idiomas: 669 títulos, 216 películas y 453
+  series, en 10 servicios gratis. La pestaña Cine VHS sigue con 235 películas.
+  Ninguna fila de canales cambió, así que la guía en directo y sus PDF son
+  iguales que antes. El zip se rehace con la página nueva, los README y las
+  listas de gratis.
+- Revisados los títulos que no tienen página en JustWatch UK en BBC iPlayer,
+  Channel 4 e ITVX el 16 de diciembre de 2026, en los dos idiomas. Dos
+  títulos están en BBC iPlayer, así que lo añadí:
+  - The Fall and Rise of Reginald Perrin: BBC iPlayer. La temporada 1 se
+    puede ver ya en BBC iPlayer. JustWatch UK muestra la serie con BBC
+    iPlayer, pero no como oferta gratis, así que la revisión anterior de
+    JustWatch la quitó.
+  - Something Special: BBC iPlayer. La serie de CBeebies se puede ver ya en
+    BBC iPlayer.
+  A Flintstone Christmas, The Pink Panther in: A Pink Christmas, A Garfield
+  Christmas, A Muppet Family Christmas y Hop on Pop no están en BBC iPlayer,
+  Channel 4 ni ITVX. Where the Red Fern Grows (1974) y Dragon Ball Z (1989)
+  tampoco están en ellos. El catálogo sigue con 1151 títulos, ahora 634 de
+  ellos gratis. Las listas de gratis se rehacen en los dos idiomas: 634
+  títulos, 201 películas y 433 series, en 10 servicios gratis. La pestaña
+  Cine VHS sigue con 235 películas. Ninguna fila de canales cambió, así que
+  la guía en directo y sus PDF son iguales que antes. El zip se rehace con la
+  página nueva, los README y las listas de gratis.
+- Revisados los 640 títulos que mostraban un servicio gratis en JustWatch UK el
+  16 de diciembre de 2026, en los dos idiomas. 10 títulos ya no tienen ese
+  servicio gratis, así que lo quité:
+  - Better Call Saul: Plex.
+  - Naruto: BBC iPlayer.
+  - Bluey: BBC iPlayer.
+  - Battlestar Galactica: ITVX.
+  - Seinfeld: Plex.
+  - The Fall and Rise of Reginald Perrin: BBC iPlayer.
+  - The Hunger Games: The Ballad of Songbirds & Snakes: BBC iPlayer.
+  - The Trip: BBC iPlayer.
+  - Top Gear: Plex.
+  - Kim's Convenience: Plex.
+  El catálogo sigue con 1151 títulos, ahora 632 de ellos gratis. Las listas de
+  gratis se rehacen en los dos idiomas: 632 títulos, 201 películas y 431 series,
+  en 10 servicios gratis. La pestaña Cine VHS sigue con 235 películas. Ninguna
+  fila de canales cambió, así que la guía en directo y sus PDF son iguales que
+  antes. El zip se rehace con la página nueva, los README y las listas de gratis.
+- Revisados los 640 títulos que ya mostraban un servicio gratis en JustWatch UK
+  el 16 de diciembre de 2026, en los dos idiomas. 27 títulos son gratis también
+  en otro servicio gratis, así que añadí los servicios que faltaban a sus
+  fichas:
+  - Mortimer & Whitehouse: Gone Fishing: U.
+  - EastEnders: U, Channel 4.
+  - Gosford Park: Prime Video Free.
+  - The Eagle Has Landed: BBC iPlayer.
+  - Would I Lie to You?: U.
+  - QI: U.
+  - Halloween: BBC iPlayer.
+  - Bob the Builder: BBC iPlayer.
+  - Grizzy and the Lemmings: ITVX.
+  - SpongeBob SquarePants: 5.
+  - Yes Minister: U.
+  - Drive: Prime Video Free.
+  - Benidorm: Prime Video Free.
+  - The Wild Geese: Prime Video Free.
+  - Silent Witness: U.
+  - Taskmaster: U.
+  - Skins: Prime Video Free, Pluto TV.
+  - Kes: YouTube.
+  - Night of the Living Dead: Prime Video Free.
+  - Midnight Cowboy: Prime Video Free.
+  - Blue Lights: U.
+  - Trading Places: YouTube.
+  - Labyrinth: Prime Video Free, Pluto TV, YouTube.
+  - The IT Crowd: Prime Video Free.
+  - Annie Hall: YouTube.
+  - Bagpuss: Prime Video Free.
+  - The Clangers: BBC iPlayer.
+  El catálogo sigue con 1151 títulos, 640 de ellos gratis. Las listas de gratis
+  se rehacen en los dos idiomas con los servicios extra: 640 títulos, 202
+  películas y 438 series, en 10 servicios gratis. La pestaña Cine VHS sigue con
+  235 películas. Ninguna fila de canales cambió, así que la guía en directo y
+  sus PDF son iguales que antes. El zip se rehace con la página nueva, los
+  README y las listas de gratis.
+- Revisados todos los títulos del catálogo que no mostraban ningún servicio
+  gratis en JustWatch UK el 16 de diciembre de 2026, en los dos idiomas. Uno
+  estaba mal: The Bourne Identity (2002) es gratis con anuncios en Channel 4.
+  Añadido Channel 4 a su ficha, así que se ve en inglés y en español. El
+  catálogo sigue con 1151 títulos, ahora 640 de ellos gratis. Las listas de
+  gratis se rehacen en los dos idiomas: 640 títulos, 202 películas y 438
+  series, en 10 servicios gratis. La pestaña Cine VHS sigue con 235 películas.
+  Ninguna fila de canales cambió, así que la guía en directo y sus PDF son
+  iguales que antes. El zip se rehace con la página nueva, los README y las
+  listas de gratis.
+- 35 películas antiguas más, anteriores a 1990, se suman a la pestaña Cine VHS,
+  en los dos idiomas. Todos los servicios del Reino Unido se comprobaron en
+  JustWatch UK el 16 de diciembre de 2026:
+  - Metropolis (1927): Prime Video, BFI Player; para alquilar o comprar en Apple TV Store.
+  - The Shop Around the Corner (1940): Apple TV Store, para alquilar o comprar.
+  - Citizen Kane (1941): BBC iPlayer, Tubi, BFI Player; para comprar en Apple TV Store.
+  - Meet Me in St. Louis (1944): Apple TV Store, para alquilar o comprar.
+  - Sunset Boulevard (1950): Apple TV Store, para alquilar o comprar.
+  - Godzilla (1954): Apple TV Store, para alquilar o comprar.
+  - Seven Samurai (1954): BFI Player; para alquilar o comprar en Apple TV Store.
+  - Rear Window (1954): Apple TV Store, para alquilar o comprar.
+  - The Seventh Seal (1957): BBC iPlayer, BFI Player; para alquilar o comprar en Apple TV Store.
+  - The Bridge on the River Kwai (1957): Apple TV Store, para alquilar o comprar.
+  - Dr. No (1962): Apple TV Store, para alquilar o comprar.
+  - To Kill a Mockingbird (1962): Apple TV Store, para alquilar o comprar.
+  - A Charlie Brown Christmas (1965): Apple TV, incluida en la suscripción.
+  - Oliver! (1968): Apple TV Store, para alquilar o comprar.
+  - Once Upon a Time in the West (1968): Apple TV Store, para alquilar o comprar.
+  - Scrooge (1970): Prime Video, Plex; para alquilar o comprar en Apple TV Store.
+  - A Clockwork Orange (1971): NOW (Sky Cinema); para alquilar o comprar en Apple TV Store.
+  - The Wicker Man (1973): Apple TV Store, para alquilar o comprar.
+  - Don't Look Now (1973): Apple TV Store, para alquilar o comprar.
+  - Black Christmas (1974): Tubi; para alquilar o comprar en Apple TV Store.
+  - Dog Day Afternoon (1975): NOW (Sky Cinema); para alquilar o comprar en Apple TV Store.
+  - The Man Who Would Be King (1975): Apple TV Store, para alquilar o comprar.
+  - Taxi Driver (1976): Apple TV Store, para alquilar o comprar.
+  - Close Encounters of the Third Kind (1977): BBC iPlayer; para alquilar o comprar en Apple TV Store.
+  - The Lord of the Rings (1978): Prime Video; para alquilar o comprar en Apple TV Store.
+  - Dawn of the Dead (1978): Apple TV Store, para alquilar o comprar.
+  - Life of Brian (1979): Apple TV Store, para alquilar o comprar.
+  - Rocky II (1979): Prime Video, HBO Max, NOW (Sky Cinema); para alquilar o comprar en Apple TV Store.
+  - The Fog (1980): NOW (Sky Cinema); para alquilar o comprar en Apple TV Store.
+  - First Blood (1982): Prime Video, Paramount+, NOW (Sky Cinema); para alquilar o comprar en Apple TV Store.
+  - Paris, Texas (1984): MUBI, BFI Player; para alquilar o comprar en Apple TV Store.
+  - Clue (1985): Paramount+; para alquilar o comprar en Apple TV Store.
+  - Brazil (1985): Prime Video; para alquilar o comprar en Apple TV Store.
+  - Rain Man (1988): Apple TV Store, para alquilar o comprar.
+  - My Neighbor Totoro (1988): Netflix, incluida en la suscripción.
+  El catálogo tiene ya 1151 títulos, 639 de ellos gratis. La pestaña Cine VHS
+  tiene ya 235 películas. Las listas de gratis se rehacen en los dos idiomas:
+  639 títulos, 201 películas y 438 series, en 10 servicios gratis. Ninguna fila
+  de canales cambió, así que la guía en directo y sus PDF son iguales que antes.
+  El zip se rehace con la página nueva, los README y las listas de gratis.
+- Otros 35 títulos gratis se suman al catálogo principal, en los dos idiomas:
+  10 películas y 25 series. Todos los servicios gratis se comprobaron en
+  JustWatch UK el 16 de diciembre de 2026:
+  Películas:
+  - Christmas with the Kranks (2004): Channel 4.
+  - Office Christmas Party (2016): BBC iPlayer.
+  - Fiddlin' (2019): Plex.
+  - Youth (2015): Channel 4.
+  - Enemy (2014): ITVX.
+  - Fred Claus (2007): ITVX.
+  - Sonic the Hedgehog 2 (2022): ITVX.
+  - City of the Living Dead (1980): Plex.
+  - [Rec] (2007): Prime Video Free.
+  - Rare Exports: A Christmas Tale (2010): Prime Video Free.
+  Series:
+  - Anthony Bourdain: No Reservations (2005): Prime Video Free.
+  - This Is Us (2016): Channel 4.
+  - Hell's Kitchen (2005): Prime Video Free, Pluto TV, ITVX.
+  - Kin (2021): BBC iPlayer.
+  - Once Upon a Time (2011): ITVX.
+  - Bones (2005): Channel 4.
+  - Spartacus (2010): 5.
+  - Rogue Heroes (2022): BBC iPlayer.
+  - Orphan Black (2013): ITVX.
+  - The Good Fight (2017): Channel 4, U.
+  - Sons of Anarchy (2008): ITVX.
+  - The Flash (2014): ITVX.
+  - Cunk on Britain (2018): BBC iPlayer.
+  - St. Denis Medical (2024): BBC iPlayer.
+  - Homeland (2011): Channel 4.
+  - NCIS: Los Angeles (2009): 5.
+  - The O.C. (2003): ITVX.
+  - Two and a Half Men (2003): ITVX.
+  - The Tudors (2007): Channel 4.
+  - Wolf Hall (2015): BBC iPlayer.
+  - MasterChef: The Professionals (2008): Prime Video Free, BBC iPlayer, Tubi.
+  - The Killing (2011): Channel 4.
+  - Snowpiercer (2020): ITVX.
+  - This Is England '86 (2010): Channel 4.
+  - Blue Planet III (2026): BBC iPlayer.
+  El catálogo tiene ya 1116 títulos, 634 de ellos gratis. Las listas de gratis
+  se rehacen en los dos idiomas: 634 títulos, 196 películas y 438 series, en
+  10 servicios gratis. La pestaña Cine VHS tiene ya 200 películas porque City
+  of the Living Dead (1980) también está en esa pestaña. Ninguna fila de
+  canales cambió, así que la guía en directo y sus PDF son iguales que antes.
+  El zip se rehace con la página nueva, los README y las listas de gratis.
+- 35 títulos gratis más se suman al catálogo principal, en los dos idiomas:
+  17 películas y 18 series. Todos los servicios gratis se comprobaron en
+  JustWatch UK el 16 de diciembre de 2026:
+  Películas:
+  - Primer (2004): Prime Video Free, Pluto TV.
+  - Love & Other Drugs (2010): Plex.
+  - Nativity! (2009): BBC iPlayer.
+  - The Snowman (1982): Channel 4.
+  - Miracle on 34th Street (1994): Channel 4, Prime Video Free.
+  - Happiest Season (2020): Channel 4.
+  - Dungeons & Dragons: Honor Among Thieves (2023): BBC iPlayer.
+  - The Great Escaper (2023): BBC iPlayer.
+  - The Hunger Games: Mockingjay - Part 2 (2015): BBC iPlayer.
+  - Harry Brown (2009): BBC iPlayer.
+  - Little Women (2019): BBC iPlayer.
+  - Daddy's Home 2 (2017): ITVX.
+  - ParaNorman (2012): ITVX.
+  - The Family Man (2000): Prime Video Free, Plex.
+  - Casino (1995): ITVX.
+  - Cabaret (1972): BBC iPlayer.
+  - Ran (1985): BBC iPlayer.
+  Series:
+  - Fingersmith (2005): Prime Video Free.
+  - Nathan for You (2013): Pluto TV.
+  - People Just Do Nothing (2014): BBC iPlayer, Tubi, Prime Video Free.
+  - Lioness (2023): ITVX.
+  - Wentworth (2013): Prime Video Free, 5, Tubi.
+  - Reacher (2022): Prime Video Free.
+  - Dark Winds (2022): ITVX.
+  - 9-1-1 (2018): ITVX.
+  - The L Word (2004): Prime Video Free.
+  - Clarkson's Farm (2021): Prime Video Free.
+  - The Graham Norton Show (2007): Prime Video Free, BBC iPlayer.
+  - SEAL Team (2017): Channel 4, U.
+  - Family Guy (1999): ITVX.
+  - Death Comes to Pemberley (2013): Prime Video Free.
+  - Archer (2009): Prime Video Free.
+  - PAW Patrol (2013): 5.
+  - Suits (2011): Channel 4.
+  - His Dark Materials (2019): BBC iPlayer.
+  El catálogo tiene ya 1081 títulos, 599 de ellos gratis. Las listas de gratis
+  se rehacen en los dos idiomas: 599 títulos, 186 películas y 413 series, en
+  10 servicios gratis. La pestaña Cine VHS tiene ya 199 películas porque The
+  Snowman (1982), Cabaret (1972) y Ran (1985) también están en esa pestaña.
+  Ninguna fila de canales cambió, así que la guía en directo y sus PDF son
+  iguales que antes. El zip se rehace con la página nueva, los README y las
+  listas de gratis.
+- Comprobación en el móvil de la tarjeta de Hop on Pop en la pestaña Cine VHS:
+  quitado el punto extra después del signo de exclamación final en los dos
+  idiomas. La tarjeta cabe en la pantalla del móvil a 390px y a 320px, sin
+  texto cortado ni desbordamiento lateral. El zip se rehace.
+- Nueva película en el catálogo principal, en los dos idiomas: Chip 'n Dale:
+  Rescue Rangers (2022). Dónde verla en el Reino Unido, comprobado en
+  JustWatch UK el 16 de diciembre de 2026: Disney+, incluida en la
+  suscripción. El catálogo tiene ya 1046 títulos, 564 de ellos gratis. La
+  pestaña Cine VHS sigue con 196 películas. Ninguna fila de canales cambió,
+  así que la guía en directo y sus PDF son iguales que antes. Las listas de
+  gratis no cambian (564 títulos) y el zip se rehace con los mismos archivos.
+- Nueva en la pestaña Cine VHS: Hop on Pop (1989), el vídeo Beginner Book de
+  Dr. Seuss de Boared Buster Video. JustWatch UK no muestra ninguna opción en
+  el Reino Unido, comprobado el 16 de diciembre de 2026. En los dos idiomas. La
+  pestaña Cine VHS tiene ya 196 películas y el catálogo 1045 títulos. Ninguna
+  fila de canales cambió, así que la guía en directo y sus PDF son iguales que
+  antes. Las listas de gratis no cambian (564 títulos) y el zip se rehace con
+  los mismos archivos.
+- Rehechas las dos listas imprimibles de gratis a partir del catálogo actual,
+  en los dos idiomas: 564 títulos, 169 películas y 395 series, en 11 servicios
+  gratis. Scooby Goes Hollywood (1979) y Scooby-Doo and the Ghoul School (1988)
+  están las dos como gratis en BBC iPlayer. Las dos listas siguen cabiendo en
+  A4 (15 páginas) y en la pantalla del móvil. El zip se rehace con las listas
+  nuevas.
+- Las tarjetas del móvil en la pestaña Cine VHS muestran ya la descripción
+  completa. En un móvil estrecho (320px), el límite de cuatro líneas cortaba el
+  texto en español de A Muppet Family Christmas y Scooby-Doo and the Ghoul
+  School, y en inglés el de Old Yeller y otros títulos. En el móvil ya no hay
+  límite, así que todas las descripciones se ven enteras; en pantallas más
+  anchas se mantiene la altura igualada de las tarjetas. En los dos idiomas.
+- Nueva fila: Ampchor, ampchor.com. Una app para un ordenador Mac, Windows o
+  Linux que convierte tus propias películas, series y música en un servicio
+  privado de emisión en el móvil, la tableta y la tele. Es gratis en casa, en
+  tu propia wifi, sin cuenta, sin anuncios y sin rastreo. Ampchor Pro cuesta
+  49,50 $ una sola vez (normalmente 99 $), en dólares estadounidenses, y añade
+  verlo fuera de casa, compartirlo con familia y amigos y aparatos ilimitados.
+  AmpTV crea canales con tus propias películas y series y añade tu propio
+  IPTV, así que no hace programas propios y no tiene número en Freeview ni en
+  Sky. Apps para iPhone, iPad, Apple TV, Android, Google TV, Android TV y Fire
+  TV; las apps para tele Samsung y LG llegarán pronto. Comprobado en
+  ampchor.com el 16 de diciembre de 2026. En los dos idiomas. La lista en
+  directo tiene ya 258 filas y las guías 258 canales: 6 páginas para imprimir
+  en inglés, 7 en español, 14 para el móvil en inglés y 15 en español. Las
+  guías, sus PDF y el zip se rehacen con la misma lista.
+- 33 películas antiguas, especiales de televisión y películas de televisión de
+  Boared Buster Video se suman a la pestaña Cine VHS, en los dos idiomas. Dónde
+  ver cada una en el Reino Unido, comprobado en JustWatch UK el 16 de diciembre
+  de 2026:
+  - Mighty Joe Young (1949): Apple TV Store, solo para comprar.
+  - Old Yeller (1957): Disney+, Prime Video y Apple TV Store; para alquilar o
+    comprar.
+  - Chitty Chitty Bang Bang (1968): Apple TV Store, para alquilar o comprar.
+  - Horton Hears a Who! (1970): JustWatch UK no tiene página para el especial
+    de televisión de 1970.
+  - Willy Wonka & the Chocolate Factory (1971): Netflix, HBO Max, Prime Video y
+    NOW (Sky Cinema); para alquilar o comprar.
+  - Young Frankenstein (1974): JustWatch UK no muestra ninguna opción en el
+    Reino Unido.
+  - Where the Red Fern Grows (1974): JustWatch UK no tiene página para la
+    película de 1974.
+  - A Flintstone Christmas (1977): JustWatch UK no muestra ninguna opción en el
+    Reino Unido.
+  - Pete's Dragon (1977): Disney+; para alquilar o comprar.
+  - The Pink Panther in: A Pink Christmas (1978): JustWatch UK no muestra
+    ninguna opción en el Reino Unido.
+  - The Water Babies (1978): Plex, gratis; para alquilar o comprar.
+  - The Black Stallion (1979): Apple TV Store, para alquilar o comprar.
+  - Scooby Goes Hollywood (1979): BBC iPlayer, gratis, y NOW (Sky Cinema).
+  - Yogi's First Christmas (1980): Prime Video y Apple TV Store; para alquilar
+    o comprar.
+  - A Christmas Story (1983): Apple TV Store, para alquilar o comprar.
+  - Mr. Mom (1983): Tubi y YouTube, gratis; para alquilar o comprar.
+  - The NeverEnding Story (1984): HBO Max y NOW (Sky Cinema); para alquilar o
+    comprar.
+  - A Garfield Christmas (1987): JustWatch UK no muestra ninguna opción en el
+    Reino Unido.
+  - A Muppet Family Christmas (1987): JustWatch UK no muestra ninguna opción en
+    el Reino Unido.
+  - Ernest Goes to Camp (1987): JustWatch UK no muestra ninguna opción en el
+    Reino Unido.
+  - Scooby-Doo Meets the Boo Brothers (1987): Prime Video y Apple TV Store;
+    para alquilar o comprar.
+  - The Brave Little Toaster (1987): JustWatch UK no muestra ninguna opción en
+    el Reino Unido.
+  - The Monster Squad (1987): Prime Video; para alquilar o comprar.
+  - Three Men and a Baby (1987): Disney+; para alquilar o comprar.
+  - Scooby-Doo and the Ghoul School (1988): BBC iPlayer, gratis, y NOW (Sky
+    Cinema); Prime Video, Apple TV Store y Rakuten TV, para alquilar o comprar.
+  - Scooby-Doo and the Reluctant Werewolf (1988): NOW (Sky Cinema), Prime
+    Video y Apple TV Store; para alquilar o comprar.
+  - Who Framed Roger Rabbit (1988): Disney+; para alquilar o comprar.
+  - Young Guns (1988): Apple TV Store, para alquilar o comprar.
+  - All Dogs Go to Heaven (1989): Prime Video, Prime Video Free y Plex.
+  - Back to the Future Part II (1989): Prime Video y NOW (Sky Cinema); para
+    alquilar o comprar.
+  - Little Monsters (1989): Apple TV Store, para alquilar o comprar.
+  - Look Who's Talking (1989): NOW (Sky Cinema); para alquilar o comprar.
+  - Uncle Buck (1989): NOW (Sky Cinema); para alquilar o comprar.
+  El catálogo tiene ya 1044 títulos, 564 gratis, y la pestaña Cine VHS muestra
+  195 películas. Ninguna fila de canales cambia, así que la guía de tele en
+  directo y sus PDF siguen igual. Las listas de gratis para imprimir se rehacen
+  con el catálogo, y el zip se rehace con los mismos archivos.
+- La ficha de Boared Games TV dice ya la edad de su tienda de cintas: de las
+  274 películas en VCR de Boared Buster Video, 39 son anteriores a 1990. En los
+  dos idiomas, comprobado el 16 de diciembre de 2026. La lista en directo sigue
+  con 257 filas, así que las guías y los PDF no cambian; el zip se rehace con
+  los mismos archivos.
+- Ficha de Boared Games TV actualizada en los dos idiomas: el sitio tiene ya
+  109 canales de cable retro y una tienda de cintas llamada Boared Buster
+  Video, con 274 películas en VCR en nueve pasillos (New Releases, Family,
+  Classics, Cartoons, Comedy, Christmas, Drama, Sci-Fi y Horror). Alquilas una
+  cinta, la rebobinas tú y pasa a tu DVR; cada cinta reproduce el archivo
+  original de Internet Archive. Es gratis y no pide cuenta. Comprobado el 16 de
+  diciembre de 2026 en la guía de TV y la lista de la tienda del propio sitio.
+  El número de filas no cambia, así que las guías y los PDF siguen igual; el
+  zip se rehace con los mismos archivos.
+- Enlaces de tele en directo: se comprobaron los 193 enlaces a webs y apps de
+  la pestaña de tele en directo en los dos idiomas el 16 de diciembre de 2026.
+  No se encontraron direcciones caídas. Cinco botones abrían el canal
+  equivocado y ya están corregidos: BBC Two abre BBC Two (no BBC One), BBC
+  Four abre BBC Four (no BBC Three), CBeebies abre CBeebies (no CBBC), U&Drama
+  abre U&Drama (no U&Dave) y Al Jazeera Arabic abre el directo en árabe (no el
+  inglés). Las guías no cambian; el zip se ha rehecho con los mismos archivos.
+- Fila de VHS.bar: el botón ahora va a vcr.bar, la dirección que funciona del
+  VCR en 3D (vhs.bar ya no abre). El nombre y la descripción dicen VHS.bar,
+  el título de la propia web. Comprobado el 15 de diciembre de 2026: la sala
+  carga, la tele y el vídeo se encienden y una cinta se reproduce en el tubo.
+  En los dos idiomas; las guías y el zip se han rehecho con la misma lista.
+- Nueva fila: VHS.bar (vcr.bar), vhs.bar. Un salón 3D gratis en el navegador
+  con una tele de tubo, un vídeo y una estantería con 12 cintas: enciende la
+  tele y el vídeo, mete una cinta y mírala con nieve y botones del vídeo. Es un
+  juguete nostálgico hecho por una persona, no es una filmoteca. Es gratis, sin
+  cuenta y sin suscripción. Es solo web, así que no tiene número en Freeview ni
+  en Sky; en el móvil, ponlo en horizontal para verlo mejor. En los dos idiomas,
+  comprobado el 15 de diciembre de 2026. La lista en directo tiene ahora 257
+  filas y las guías 257 canales. Las guías y el zip se han rehecho con la misma
+  lista.
+- Seis webs para adultos más se suman a la lista en directo, en los dos idiomas y
+  bajo el mismo aviso 18+: Cam4, Streamate, Jerkmate, MyDirtyHobby, FrolicMe y
+  OnlyFans. Cada fila dice qué es la web y cómo se abre en el Reino Unido,
+  comprobado en diciembre de 2026. La lista en directo tiene ahora 26 filas
+  para adultos. Las guías imprimibles y el zip se han rehecho con la misma
+  lista.
+- Ocho webs para adultos más se suman a la lista en directo, en los dos idiomas
+  y bajo el mismo aviso 18+: xHamster, SpankBang, EPorner, RedTube, Tube8,
+  Chaturbate, Stripchat y Brazzers. Cada fila dice qué es la web y cómo se abre
+  en el Reino Unido, comprobado en diciembre de 2026. La lista en directo tiene
+  ahora 20 filas para adultos. Las guías imprimibles se han rehecho con la
+  misma lista.
+- Diez películas más para adultos (18) se suman al estante Steamy, cada una
+  comprobada con los servicios y la BBFC: Passages (MUBI); The Voyeurs (Prime
+  Video); Basic Instinct, Wild Things, Bound, Secretary, Sliver, Color of Night
+  y Babygirl (Apple TV Store); y Last Tango in Paris (de alquiler). El catálogo
+  tiene ahora 1011 títulos, 559 de ellos gratis.
 - Se añadieron otros 35 títulos gratis: 17 películas y 18 series. Cada servicio
   gratis se comprobó en JustWatch UK el 15 de diciembre de 2026. Las películas
   son What Women Want (5, YouTube); Meet the Fockers (ITVX); How the Grinch

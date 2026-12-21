@@ -8,7 +8,7 @@ import html
 import json
 
 SITE = "kitty-tickle-transport-78g9fv.freebuff.site"
-PRINTED = {"en": "14 December 2026", "es": "14 de diciembre de 2026"}
+PRINTED = {"en": "20 December 2026", "es": "20 de diciembre de 2026"}
 
 TEXT = {
     "en": dict(
@@ -20,6 +20,10 @@ TEXT = {
               "from the Google Play Store, then open this guide."),
         channels="Channels and where to find them", music="Music channels",
         board="Board games: watch and play", tz="Text size", tzNormal="Normal", tzBig="Big",
+        guide18="TV guide: 18+ adult channels",
+        guide18Warn=("18+ only: adult channels. Sky hides adult channels in its parental settings; "
+                     "on Freeview and Freely the parental control on your box or TV is the lock. "
+                     "Live TV still needs a TV licence."),
         note="Channel numbers change; check the site for the current list.",
     ),
     "es": dict(
@@ -32,6 +36,11 @@ TEXT = {
               "desde Google Play Store y abre esta guía."),
         channels="Canales y dónde encontrarlos", music="Canales de música",
         board="Juegos de mesa: ver y jugar", tz="Tamaño del texto", tzNormal="Normal", tzBig="Grande",
+        guide18="Guía de TV: canales para adultos 18+",
+        guide18Warn=("Solo para mayores de 18: canales para adultos. Sky esconde los canales para "
+                     "adultos en su control parental; en Freeview y Freely, la protección parental "
+                     "de tu aparato o tele es la que bloquea. La tele en directo sigue necesitando "
+                     "licencia de TV."),
         note="Los números de canal cambian; consulta la web para la lista actual.",
     ),
 }
@@ -43,11 +52,13 @@ BOARD = {
         ("No Rolls Barred", "YouTube - free, no account: full plays, live streams, Blood on the Clocktower"),
         ("Shut Up & Sit Down", "YouTube - free, no account: British reviews and playthroughs"),
         ("Board Game Arena", "boardgamearena.com - browser games; free account, paid plan for the top titles"),
+        ("Board Game Arena TV", "Twitch - free, no account: live shows, how-to-play sessions and tournaments"),
     ],
     "es": [
         ("No Rolls Barred", "YouTube - gratis y sin cuenta: partidas completas, directos, Blood on the Clocktower"),
         ("Shut Up & Sit Down", "YouTube - gratis y sin cuenta: reseñas y partidas británicas"),
         ("Board Game Arena", "boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes"),
+        ("Board Game Arena TV", "Twitch - gratis y sin cuenta: programas en directo, partidas de aprendizaje y torneos"),
     ],
 }
 
@@ -90,6 +101,8 @@ ul.list li { break-inside:avoid; padding:5px 0 6px; border-bottom:1px solid var(
   display:flex; gap:10px; align-items:baseline; }
 ul.list .name { font-weight:700; font-size:13px; flex:0 0 122px; }
 ul.list .where { color:var(--grey); font-size:12.5px; }
+p.warn { margin:0 0 9px; padding:8px 10px; border:1px solid var(--red); background:#fdf0f2;
+  color:var(--ink); font-size:12.5px; }
 footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   color:var(--grey); font-size:12px; }
 /* One column on a phone: at two columns the rows sit on top of each other
@@ -149,15 +162,40 @@ footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
   ul.list li { padding:1.6pt 0; display:block; }
   ul.list .name { font-size:7.6pt; display:block; }
   ul.list .where { font-size:7.2pt; display:block; }
+  p.warn { font-size:7.6pt; padding:4pt 6pt; margin:0 0 5pt; }
   footer { font-size:7pt; }
 }
 """
 
 
-def render(lang, channels, music, ch_es, music_es, names_es=None):
+def render(lang, channels, music, ch_es, music_es, names_es=None, guide18=None, guide18_es=None):
     t = TEXT[lang]
     es = lang == "es"
     names_es = names_es or {}
+    guide18 = guide18 or []
+    guide18_es = guide18_es or []
+
+    def adult_rows():
+        labels = ({"open": "Site", "openSky": "Sky", "listings": "Listings"} if not es
+                  else {"open": "Web", "openSky": "Sky", "listings": "Programación"})
+        out = []
+        for i, r in enumerate(guide18):
+            er = guide18_es[i] if i < len(guide18_es) else {}
+            name = (er.get("n") or r["n"]) if es else r["n"]
+            where = (er.get("s") or r["s"]) if es else r["s"]
+            links = []
+            if r.get("w"):
+                links.append(f"{labels.get(r.get('wl', 'open'), labels['open'])}: {r['w']}")
+            if r.get("g"):
+                links.append(f"{labels.get(r.get('gl', 'listings'), labels['listings'])}: {r['g']}")
+            if links:
+                where = where + " · " + " · ".join(links)
+            out.append(
+                '<li><span class="name">%s</span>'
+                '<span class="where">%s</span></li>'
+                % (html.escape(name.replace("\xa0", " ")), html.escape(where.replace("\xa0", " ")))
+            )
+        return "\n".join(out)
 
     def rows(items, es_items, rename=True):
         out = []
@@ -206,6 +244,12 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
 {rows(BOARD['en'], [w for _, w in BOARD['es']], rename=False)}
   </ul>
 
+  <h2>{t['guide18']}</h2>
+  <p class="warn">{html.escape(t['guide18Warn'])}</p>
+  <ul class="list">
+{adult_rows()}
+  </ul>
+
   <footer>On the Box — {SITE} · {t['note']}</footer>
 </div>
 {SCRIPT}
@@ -216,5 +260,6 @@ def render(lang, channels, music, ch_es, music_es, names_es=None):
 data = json.load(open("/tmp/ch-guide.json"))
 for lang, path in (("en", "files/live-tv-guide.html"), ("es", "files/live-tv-guide-es.html")):
     open(path, "w", encoding="utf-8").write(
-        render(lang, data["ch"], data["music"], data["chEs"], data["musicEs"], data.get("namesEs")))
+        render(lang, data["ch"], data["music"], data["chEs"], data["musicEs"], data.get("namesEs"),
+               data.get("guide18"), data.get("guide18Es")))
     print(path, "written")
