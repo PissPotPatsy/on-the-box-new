@@ -20,13 +20,14 @@ h2{font-size:20px;line-height:1.3;margin:32px 0 4px}
 .lead{color:var(--muted);max-width:68ch;margin:0 0 14px}
 :focus-visible{outline:3px solid var(--brass);outline-offset:2px;border-radius:6px}
 main:focus{outline:none}
+main{min-height:100vh}      /* keeps the footer from jumping while the list is drawn */
 .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .skip{position:absolute;left:-999px;top:4px;z-index:50;background:var(--text);color:#0a0d12;padding:10px 16px;border-radius:8px}
 .skip:focus{left:8px}
 .top,.bar,main,footer{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));max-width:1440px;margin:0 auto}
 
 /* header */
-.top{display:flex;align-items:center;justify-content:space-between;padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:4px}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);min-height:var(--tap)}
 .mark{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--red);font-size:12px}
 .name{font:700 23px/1 var(--serif);letter-spacing:-.01em}
@@ -34,10 +35,9 @@ main:focus{outline:none}
 .lang button{border:0;background:none;color:var(--muted);min-width:var(--tap);min-height:var(--tap);padding:0 12px;font-size:14px;font-weight:700}
 .lang button[aria-pressed=true]{background:var(--panel-2);color:var(--text)}
 
-/* search and tabs stay pinned */
+/* the question scrolls away; search and tabs stay pinned */
+.ask{flex:1 0 100%;font:700 21px/1.25 var(--serif);padding:2px 0 4px}
 .bar{position:sticky;top:0;z-index:10;background:var(--bg);padding-top:calc(4px + env(safe-area-inset-top));border-bottom:1px solid var(--line)}
-.search label{display:block;font:700 21px/1.25 var(--serif);margin:4px 0 8px}
-.bar.stuck .search label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:-1px}
 .field{display:flex;align-items:center;gap:10px;background:var(--panel);border:2px solid rgba(224,190,104,.5);border-radius:14px;padding:0 6px 0 14px;max-width:760px}
 .field:focus-within{border-color:var(--brass);box-shadow:0 0 0 3px rgba(224,190,104,.25)}
 .field svg{flex:none;color:var(--muted)}
@@ -148,6 +148,11 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--brass);flex:none}
 .row p.reason{color:#ffd58a}
 .btn.risk{border:2px solid var(--warn);color:var(--warn)}
 
+/* rows off the screen are skipped until they are near: the long channel lists open much faster */
+.row{content-visibility:auto;contain-intrinsic-size:auto 200px}
+html.exact .row{content-visibility:visible}
+@media print{.row{content-visibility:visible}}
+
 /* help */
 #help details.h{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);margin-bottom:10px}
 #help details.h>summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 16px;min-height:52px}
@@ -164,7 +169,8 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--brass);flex:none}
 .notice{background:var(--panel);border-left:4px solid var(--brass);padding:12px 16px;border-radius:8px;margin:14px 0}
 
 /* where-to-watch sheet */
-dialog{border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--text);padding:0;width:min(620px,calc(100vw - 24px));max-height:min(86vh,900px);overflow:auto}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--text);padding:0;width:min(620px,calc(100vw - 24px));max-height:min(86vh,900px);max-height:min(86dvh,900px);overflow:auto;overscroll-behavior:contain}
+@media (pointer:coarse){html:has(dialog[open]){overflow:hidden}}
 dialog::backdrop{background:rgba(3,5,8,.76)}
 #sheetBody{padding:18px}
 .sheet-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}

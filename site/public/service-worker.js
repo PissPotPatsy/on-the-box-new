@@ -1,12 +1,17 @@
 // On the Box: offline copy for the installed app.
 // Pages and guides come from the network first, so an update is never hidden by
-// an old copy. The home page is only ever replaced by the home page.
-const CACHE = 'on-the-box-v7';
+// an old copy. If the network has not answered after three seconds, the saved
+// copy is shown and the new one is kept for next time.
+// The home page is only ever replaced by the home page.
+const CACHE = 'on-the-box-v8';
 const SHELL = ['./', 'app-manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 const HOME = new URL('./', self.location).href;
+const PATIENCE = 3000;
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE)
+    .then(cache => cache.addAll(SHELL.map(f => new Request(f, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
@@ -26,15 +31,17 @@ self.addEventListener('fetch', event => {
   const isHome = url.origin + url.pathname === HOME || url.pathname.endsWith('/index.html');
   const key = isHome ? HOME : url.origin + url.pathname;
 
-  event.respondWith(
-    fetch(request).then(response => {
-      // Only good answers are kept, each under its own address.
-      if (response.status === 200 && response.type === 'basic' && !(isHome && response.redirected)) {
-        const copy = response.clone();
-        event.waitUntil(caches.open(CACHE).then(cache => cache.put(key, copy)));
-      }
-      return response;
-    }).catch(() => caches.match(key).then(hit =>
-      hit || (request.mode === 'navigate' ? caches.match(HOME) : undefined) || Response.error()))
-  );
+  // Only good answers are kept, each under its own address.
+  const network = fetch(request).then(response => {
+    if (response.status !== 200 || response.type !== 'basic' || (isHome && response.redirected)) return { response };
+    const copy = response.clone();
+    return { response, saved: caches.open(CACHE).then(cache => cache.put(key, copy)) };
+  });
+  event.waitUntil(network.then(n => n.saved).catch(() => {}));
+
+  event.respondWith(caches.match(key).then(hit => {
+    const answer = network.then(n => n.response);
+    if (hit) return Promise.race([answer.catch(() => hit), new Promise(r => setTimeout(r, PATIENCE, hit))]);
+    return answer.catch(async () => (request.mode === 'navigate' && await caches.match(HOME)) || Response.error());
+  }));
 });

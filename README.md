@@ -42,9 +42,9 @@ A channel's `type` decides where it shows:
 
 ## Other commands
 
-- `npm run availability` compares titles with JustWatch. It reports and never changes anything.
+- `npm run availability` compares services and 18 ratings with JustWatch. It reports and never changes anything.
 - `npm run links` looks for dead links.
 - `python3 tools/print-guides.py` reprints the PDF guides (needs Playwright). Build before and after.
-- `python3 test/browser_test.py` uses the site in a real browser (needs Playwright).
+- `python3 test/browser_test.py` uses the site in a real browser (needs Playwright). Add `--browser webkit` for the iPhone's engine. GitHub runs both on every push.
 
 `site/` is what gets published. What comes next is in [ROADMAP.md](ROADMAP.md).

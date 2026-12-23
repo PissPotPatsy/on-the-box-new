@@ -11,3 +11,15 @@ jobs:
         with: { node-version: 22 }
       - run: npm test
       - run: npm run check
+  phones:                    # uses the real page the way a person would, on Android's and the iPhone's browser engines
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { browser: [chromium, webkit] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.browser }}
+      - run: python test/browser_test.py --browser ${{ matrix.browser }}

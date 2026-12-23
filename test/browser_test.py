@@ -1,18 +1,28 @@
 """Uses the built site the way a person would. Needs: pip install playwright && playwright install chromium
 
-    npm run build && python3 test/browser_test.py
+    npm run build && python3 test/browser_test.py                 Chrome (Android phones)
+    python3 test/browser_test.py --browser webkit                 Safari (iPhones); firefox works too
+    python3 test/browser_test.py --axe path/to/axe.min.js         accessibility checks as well
 """
-import functools, http.server, sys, threading
+import argparse, functools, http.server, sys, threading, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 PUB = Path(__file__).resolve().parent.parent / "site/public"
-AXE = Path(sys.argv[1]).read_text() if len(sys.argv) > 1 else None      # optional: path to axe.min.js
+args = argparse.ArgumentParser(); args.add_argument("--browser", default="chromium", choices=["chromium", "webkit", "firefox"]); args.add_argument("--axe")
+args = args.parse_args()
+AXE = Path(args.axe).read_text() if args.axe else None
+MOBILE = {} if args.browser == "firefox" else {"is_mobile": True}       # Playwright's Firefox has no phone mode
 class Quiet(http.server.SimpleHTTPRequestHandler):
+    slow = 0
     def log_message(self, *a): pass
+    def do_GET(self):
+        time.sleep(Quiet.slow); super().do_GET()
+    def end_headers(self):
+        self.send_header("cache-control", "no-cache"); super().end_headers()      # as site/worker.js does
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(PUB)))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
-URL = f"http://localhost:{srv.server_port}/"
+URL = f"http://127.0.0.1:{srv.server_port}/"
 fails, n = [], 0
 
 def ok(name, cond, extra=""):
@@ -22,7 +32,7 @@ def ok(name, cond, extra=""):
     if not cond: fails.append(name)
 
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    b = getattr(p, args.browser).launch()
     errors = []
     def open_page(w, h, **k):
         c = b.new_context(viewport={"width": w, "height": h}, accept_downloads=True, **k)
@@ -36,7 +46,7 @@ with sync_playwright() as p:
     top = lambda g, sel: g.eval_on_selector(sel, "e => Math.round(e.getBoundingClientRect().top)")
 
     for w, h in ((320, 640), (390, 844), (820, 1180), (1366, 768), (1920, 1080)):
-        g = open_page(w, h, has_touch=w < 900, is_mobile=w < 900)
+        g = open_page(w, h, has_touch=w < 900, **(MOBILE if w < 900 else {}))
         for view in ("#watch", "#live/free", "#live/channels", "#live/guide", "#live/pay", "#live/unlicensed", "#kids", "#help", "#adult"):
             g.goto(URL + view); wait(g)
             over = g.evaluate("document.documentElement.scrollWidth - innerWidth")
@@ -45,7 +55,7 @@ with sync_playwright() as p:
         ok(f"search and first answer are on the first screen at {w}x{h}", top(g, "#q") < h * .4 and top(g, ".card .chips") < h, (top(g, "#q"), top(g, ".card .chips")))
         g.context.close()
 
-    g = open_page(390, 844, is_mobile=True, has_touch=True)
+    g = open_page(390, 844, has_touch=True, **MOBILE)
     ok("only 40 cards are drawn", len(names(g)) == 40)
     ok("page is light", g.evaluate("document.querySelectorAll('*').length") < 4000, g.evaluate("document.querySelectorAll('*').length"))
     g.click("#more"); ok("show more adds 40 and moves focus to them", len(names(g)) == 80 and g.evaluate("[...document.querySelectorAll('#grid .card')].indexOf(document.activeElement.closest('.card'))") == 40)
@@ -72,7 +82,7 @@ with sync_playwright() as p:
     g.goto(URL + "#watch?q=dune%20part%20two"); wait(g); g.click(".card .btn.main")
     links = g.eval_on_selector_all("#sheet .ways a", "l => l.map(a => a.href)")
     ok("where to watch gives web, App Store and Google Play", any("netflix.com" in x for x in links) and any("apps.apple.com" in x for x in links) and any("play.google.com" in x for x in links), len(links))
-    g.keyboard.press("Escape"); ok("closing it returns focus", g.evaluate("!!document.activeElement.dataset.title"))
+    g.keyboard.press("Escape"); ok("closing it returns focus", g.evaluate("!!document.activeElement.dataset.title")); wait(g)
     g.goto(URL + "#live/channels"); wait(g); g.select_option("#box", "freeview"); wait(g)
     ok("My TV sorts by that number", g.eval_on_selector_all(".bignum", "l => l.slice(0,5).map(e => parseInt(e.textContent))") == [1, 2, 3, 3, 3], g.eval_on_selector_all(".bignum", "l => l.slice(0,6).map(e => e.textContent)"))
     g.reload(); wait(g); ok("My TV is remembered", g.eval_on_selector("#box", "e => e.value") == "freeview")
@@ -89,6 +99,27 @@ with sync_playwright() as p:
     g.check("#setTv"); ok("TV mode turns on", g.evaluate("document.documentElement.classList.contains('tv')"))
     g.context.close()
 
+    # what goes wrong on a phone
+    g = open_page(390, 844, has_touch=True, **MOBILE)
+    FIRST = "[...document.querySelectorAll('.card')].find(c => c.getBoundingClientRect().bottom > document.querySelector('#bar').getBoundingClientRect().bottom)"
+    seen_now = lambda: g.evaluate("i => Math.round(document.querySelectorAll('.card')[i].getBoundingClientRect().top)", idx)
+    near = lambda: abs(seen_now() - was) < 4
+    g.evaluate("scrollTo(0, 5000)"); wait(g); type_in(g, "dune"); wait(g)
+    ok("typing while scrolled down brings the first answer into view", g.eval_on_selector("#bar", "e => e.getBoundingClientRect().bottom") <= top(g, "#grid .card") < 844, top(g, "#grid .card"))
+    g.click("#qClear"); wait(g); g.click("#more"); ok("the count keeps its comma after Show more", g.inner_text("#count").startswith("1,"), g.inner_text("#count"))
+    [(g.evaluate("scrollBy(0, 700)"), g.wait_for_timeout(40)) for _ in range(16)]; wait(g); idx = g.evaluate("[...document.querySelectorAll('.card')].indexOf(" + FIRST + ")"); was = seen_now()
+    g.evaluate("document.querySelector('[data-tab=live]').click()"); wait(g); g.go_back(); wait(g); wait(g)
+    ok("Back returns to the same place in the list", len(names(g)) == 80 and near(), (was, seen_now()))
+    here = g.url; g.evaluate(FIRST + ".querySelector('.btn.main').click()"); wait(g); is_open = lambda: g.evaluate("document.querySelector('#sheet').open")
+    ok("the chooser opens", is_open()); g.go_back(); wait(g)
+    ok("the phone's Back button closes the chooser and stays put", not is_open() and g.url == here and near(), (was, seen_now()))
+    g.go_forward(); wait(g); ok("Forward opens it again", is_open()); g.click("#sheet [data-close]"); wait(g)
+    ok("closing it by hand leaves no extra step in Back", not is_open() and not g.evaluate("!!history.state && history.state.sheet >= 0"))
+    g.reload(); wait(g); wait(g); ok("reload keeps the place in the list", near(), (was, seen_now()))
+    g.goto(URL + "#live/channels?cat=nonsense"); wait(g); ok("a bad link still shows the channels", g.inner_text("#liveCount").startswith("189"), g.inner_text("#liveCount"))
+    g.context.close()
+    c = b.new_context(locale="es-ES"); g = c.new_page(); g.goto(URL); wait(g); ok("a Spanish phone starts in Spanish", g.evaluate("document.documentElement.lang") == "es"); c.close()
+
     g = open_page(1366, 768); g.focus("#q"); g.keyboard.press("Tab"); seen = []
     for _ in range(8): seen.append(g.evaluate("document.activeElement.textContent.trim().slice(0,20)")); g.keyboard.press("Tab")
     ok("keyboard reaches tabs then filters", seen[0].startswith("Films") and "Everything" in seen, seen)
@@ -96,15 +127,18 @@ with sync_playwright() as p:
     ms = g.evaluate("""async () => { const q = document.querySelector('#q'); const t = performance.now(); q.value='d'; q.dispatchEvent(new Event('input')); await new Promise(r => setTimeout(r, 151)); document.body.offsetHeight; return performance.now() - t - 151; }""")
     ok("typing redraws quickly", ms < 120, f"{ms:.0f} ms")
 
-    # offline
-    g.evaluate("navigator.serviceWorker.register('service-worker.js').then(() => navigator.serviceWorker.ready)"); g.wait_for_timeout(900); g.reload(); g.wait_for_timeout(500)
-    x = g.context.new_page(); x.goto(URL + "guides/live-tv-guide.html"); x.goto(URL + "nope.html")
-    try: x.goto(URL + "guides/live-tv-guide.pdf")
-    except Exception: pass
-    x.wait_for_timeout(400); g.context.set_offline(True)
-    y = g.context.new_page(); y.goto(URL); wait(y); ok("offline home is still the home page after opening guides", y.locator("#grid .card").count() == 40)
-    y.goto(URL + "guides/live-tv-guide.html"); ok("a guide opened before works offline", "Live TV" in y.title())
-    g.context.close()
+    # offline (the test version of Safari cannot open pages with the network off; check that on a real iPhone)
+    if args.browser != "webkit":
+        g.evaluate("navigator.serviceWorker.register('service-worker.js').then(() => navigator.serviceWorker.ready)"); g.wait_for_timeout(900); g.reload(); g.wait_for_timeout(500)
+        Quiet.slow = 9; z = g.context.new_page(); t0 = time.time(); z.goto(URL); wait(z); Quiet.slow = 0
+        ok("a dead-slow signal shows the saved copy after 3 seconds", z.locator("#grid .card").count() == 40 and time.time() - t0 < 6, f"{time.time() - t0:.1f} s"); z.close()
+        x = g.context.new_page(); x.goto(URL + "guides/live-tv-guide.html"); x.goto(URL + "nope.html")
+        try: x.goto(URL + "guides/live-tv-guide.pdf")
+        except Exception: pass
+        x.wait_for_timeout(400); g.context.set_offline(True)
+        y = g.context.new_page(); y.goto(URL); wait(y); ok("offline home is still the home page after opening guides", y.locator("#grid .card").count() == 40)
+        y.goto(URL + "guides/live-tv-guide.html"); ok("a guide opened before works offline", "Live TV" in y.title())
+        g.context.close()
 
     if AXE:
         for w, h in ((390, 844), (1366, 768)):

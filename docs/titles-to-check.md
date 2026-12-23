@@ -17,288 +17,45 @@ These show "No UK service confirmed". Look on the service's own site, then add i
 - [ ] The Brave Little Toaster (1987)
 - [ ] Hop on Pop (1989)
 
-## Age rating never checked (281)
+## Age rating not found (24)
 
-These films have no 18 badge, and no check against [bbfc.co.uk](https://www.bbfc.co.uk) is on record. If the BBFC says 18, add `"r": 18`. Start with the crime and horror films.
+Every title was compared with the UK ratings on JustWatch on 22 December 2026. 92 that it lists as 18 had no 18 badge, and have one now. These films had no UK rating there. If [bbfc.co.uk](https://www.bbfc.co.uk) says 18, add `"r": 18`.
 
-- [ ] A Dark Song (2016), Horror
-- [ ] Black Christmas (1974), Horror
-- [ ] Black Sabbath (1963), Horror
-- [ ] Carnival of Souls (1962), Horror
-- [ ] Carrie (1976), Horror
-- [ ] City of the Living Dead (1980), Horror
-- [ ] Cloverfield (2008), Horror
-- [ ] Cold Storage (2026), Horror
-- [ ] Dawn of the Dead (1978), Horror
-- [ ] Dog Soldiers (2002), Horror
-- [ ] Dracula (1958), Horror
-- [ ] Host (2020), Horror
-- [ ] Hush (2016), Horror
-- [ ] It Follows (2015), Horror
-- [ ] Jaws (1975), Horror
-- [ ] Let Me In (2010), Horror
-- [ ] MaXXXine (2024), Horror
-- [ ] Psycho (1960), Horror
-- [ ] Ring (1998), Horror
-- [ ] Rosemary's Baby (1968), Horror
-- [ ] Tales from the Crypt (1972), Horror
-- [ ] Terrifier (2018), Horror
-- [ ] Terrifier 3 (2024), Horror
-- [ ] The Blair Witch Project (1999), Horror
-- [ ] The Fly (1986), Horror
-- [ ] The Fog (1980), Horror
-- [ ] The Mist (2007), Horror
-- [ ] The Monkey (2025), Horror
-- [ ] The Monster Squad (1987), Horror
-- [ ] The Omen (1976), Horror
-- [ ] The Wicker Man (1973), Horror
-- [ ] The Wicker Man (2006) (2006), Horror
-- [ ] Theatre of Blood (1973), Horror
-- [ ] [Rec] (2007), Horror
-- [ ] Night of the Living Dead (1968), Zombie
-- [ ] Train to Busan (2016), Zombie
-- [ ] World War Z (2013), Zombie
-- [ ] Zombieland (2009), Zombie
-- [ ] American Gangster (2007), Crime
-- [ ] Before the Devil Knows You're Dead (2007), Crime
-- [ ] Bonnie and Clyde (1967), Crime
-- [ ] Brighton Rock (1947), Crime
-- [ ] Bullitt (1968), Crime
-- [ ] Calm with Horses (2020), Crime
-- [ ] Casino (1995), Crime
-- [ ] Catch Me If You Can (2002), Crime
-- [ ] Chinatown (1974), Crime
-- [ ] City of God (2002), Crime
-- [ ] Dog Day Afternoon (1975), Crime
-- [ ] Drive (2011), Crime
-- [ ] Get Carter (1971), Crime
-- [ ] Goodfellas (1990), Crime
-- [ ] Heat (1995), Crime
-- [ ] Hell or High Water (2016), Crime
-- [ ] In the Heat of the Night (1967), Crime
-- [ ] Inside Man (2006), Crime
-- [ ] Joker (2019), Crime
-- [ ] Killers of the Flower Moon (2023), Crime
-- [ ] Memories of Murder (2003), Crime
-- [ ] Mississippi Burning (1988), Crime
-- [ ] Monster (2003), Crime
-- [ ] Nightcrawler (2014), Crime
-- [ ] Ocean's Eleven (2001), Crime
-- [ ] Prisoners (2013), Crime
-- [ ] Pusher (1996), Crime
-- [ ] Sicario (2015), Crime
-- [ ] Taxi Driver (1976), Crime
-- [ ] The Departed (2006), Crime
-- [ ] The French Connection (1971), Crime
-- [ ] The Godfather (1972), Crime
-- [ ] The Godfather Part II (1974), Crime
-- [ ] The League of Gentlemen (1960), Crime
-- [ ] The Long Good Friday (1980), Crime
-- [ ] The Sting (1973), Crime
-- [ ] The Untouchables (1987), Crime
-- [ ] Thief (1981), Crime
-- [ ] Zodiac (2007), Crime
-- [ ] Arlington Road (1999), Thriller
-- [ ] Charade (1963), Thriller
-- [ ] Conclave (2024), Thriller
-- [ ] Don't Look Now (1973), Thriller
-- [ ] Enemy (2014), Thriller
-- [ ] Enemy at the Gates (2001), Thriller
-- [ ] Fall (2022), Thriller
-- [ ] Fatal Attraction (1987), Thriller
-- [ ] Gone Girl (2014), Thriller
-- [ ] Harry Brown (2009), Thriller
-- [ ] Insomnia (2002), Thriller
-- [ ] Last Night in Soho (2021), Thriller
-- [ ] No Country for Old Men (2007), Thriller
-- [ ] North by Northwest (1959), Thriller
-- [ ] One Battle After Another (2025), Thriller
-- [ ] Parasite (2019), Thriller
-- [ ] Promising Young Woman (2020), Thriller
-- [ ] Rare Exports: A Christmas Tale (2010), Thriller
-- [ ] Red Road (2006), Thriller
-- [ ] Saltburn (2023), Thriller
-- [ ] Se7en (1995), Thriller
-- [ ] Shutter Island (2010), Thriller
-- [ ] Silent Night (2021), Thriller
-- [ ] Strangers on a Train (1951), Thriller
-- [ ] Tell No One (2006), Thriller
-- [ ] The 39 Steps (1935), Thriller
-- [ ] The Eagle Has Landed (1976), Thriller
-- [ ] The Fallen Idol (1948), Thriller
-- [ ] The Guest (2014), Thriller
-- [ ] The Lady Vanishes (1938), Thriller
-- [ ] The Menu (2022), Thriller
-- [ ] The Night of the Hunter (1955), Thriller
-- [ ] The Silence of the Lambs (1991), Thriller
-- [ ] The Sixth Sense (1999), Thriller
-- [ ] The Third Man (1949), Thriller
-- [ ] Tinker Tailor Soldier Spy (2011), Thriller
-- [ ] Triangle (2009), Thriller
-- [ ] Unfaithful (2002), Thriller
-- [ ] Vertigo (1958), Thriller
-- [ ] 1917 (2019), Action
-- [ ] 300 (2006), Action
-- [ ] A Fistful of Dollars (1964), Action
-- [ ] Baby Driver (2017), Action
-- [ ] Batman (1989), Action
-- [ ] Batman Begins (2005), Action
-- [ ] Braveheart (1995), Action
-- [ ] Butch Cassidy and the Sundance Kid (1969), Action
-- [ ] Casino Royale (2006), Action
-- [ ] Deadpool (2016), Action
-- [ ] Die Hard (1988), Action
-- [ ] Dr. No (1962), Action
-- [ ] Dungeons & Dragons: Honor Among Thieves (2023), Action
-- [ ] Dunkirk (2017), Action
-- [ ] First Blood (1982), Action
-- [ ] Gladiator (2000), Action
-- [ ] Goldfinger (1964), Action
-- [ ] Indiana Jones and the Dial of Destiny (2023), Action
-- [ ] Indiana Jones and the Last Crusade (1989), Action
-- [ ] Jack Reacher (2012), Action
-- [ ] John Wick (2014), Action
-- [ ] Kill Bill: Vol. 1 (2003), Action
-- [ ] Kill Bill: Vol. 2 (2004), Action
-- [ ] Kingsman: The Secret Service (2014), Action
-- [ ] Live Free or Die Hard (2007), Action
-- [ ] Mad Max (1979), Action
-- [ ] Mad Max: Fury Road (2015), Action
-- [ ] Mission: Impossible - Fallout (2018), Action
-- [ ] No Time to Die (2021), Action
-- [ ] Once Upon a Time in the West (1968), Action
-- [ ] One-Eyed Jacks (1961), Action
-- [ ] Pacific Rim (2013), Action
-- [ ] Point Break (1991), Action
-- [ ] RRR (2022), Action
-- [ ] Raiders of the Lost Ark (1981), Action
-- [ ] Red One (2024), Action
-- [ ] Seven Samurai (1954), Action
-- [ ] Skyfall (2012), Action
-- [ ] Spider-Man (2002), Action
-- [ ] Stagecoach (1939), Action
-- [ ] Superman (2025), Action
-- [ ] The Batman (2022), Action
-- [ ] The Book of Eli (2010), Action
-- [ ] The Bourne Identity (2002), Action
-- [ ] The Bourne Supremacy (2004), Action
-- [ ] The Bourne Ultimatum (2007), Action
-- [ ] The Dark Knight (2008), Action
-- [ ] The Dirty Dozen (1967), Action
-- [ ] The Great Escape (1963), Action
-- [ ] The Lord of the Rings: The Fellowship of the Ring (2001), Action
-- [ ] The Man Who Would Be King (1975), Action
-- [ ] The Wild Geese (1978), Action
-- [ ] Top Gun (1986), Action
-- [ ] Top Gun: Maverick (2022), Action
-- [ ] Young Guns (1988), Action
-- [ ] Zulu (1964), Action
-- [ ] 12 Angry Men (1957), Drama
-- [ ] 12 Years a Slave (2013), Drama
-- [ ] 127 Hours (2010), Drama
-- [ ] A Beautiful Mind (2001), Drama
-- [ ] A Bridge Too Far (1977), Drama
-- [ ] A Christmas Carol (1951), Drama
-- [ ] Aftersun (2022), Drama
-- [ ] All of Us Strangers (2023), Drama
-- [ ] An Inspector Calls (2015), Drama
-- [ ] Anatomy of a Fall (2023), Drama
-- [ ] Anora (2024), Drama
-- [ ] Apollo 13 (1995), Drama
-- [ ] Barry Lyndon (1975), Drama
-- [ ] Belfast (2021), Drama
-- [ ] Billy Elliot (2000), Drama
-- [ ] Birdman or (The Unexpected Virtue of Ignorance) (2014), Drama
-- [ ] Black Narcissus (1947), Drama
-- [ ] CODA (2021), Drama
-- [ ] Capote (2005), Drama
-- [ ] Chariots of Fire (1981), Drama
+- [ ] Blue Is the Warmest Colour (2013), Romance
 - [ ] Cinema Paradiso (1988), Drama
-- [ ] Citizen Kane (1941), Drama
-- [ ] Das Boot (1981), Drama
-- [ ] Dead Poets Society (1989), Drama
-- [ ] Django Unchained (2012), Drama
-- [ ] Draft Day (2014), Drama
-- [ ] Drive My Car (2021), Drama
-- [ ] Elizabeth (1998), Drama
-- [ ] Erin Brockovich (2000), Drama
-- [ ] Fight Club (1999), Drama
-- [ ] Forrest Gump (1994), Drama
-- [ ] Glengarry Glen Ross (1992), Drama
-- [ ] Gone with the Wind (1939), Drama
-- [ ] Hidden Figures (2016), Drama
-- [ ] How to Have Sex (2023), Drama
-- [ ] In Which We Serve (1942), Drama
-- [ ] Incendies (2010), Drama
-- [ ] It's a Wonderful Life (1946), Drama
-- [ ] Judas and the Black Messiah (2021), Drama
-- [ ] Kes (1969), Drama
-- [ ] La Haine (1995), Drama
-- [ ] Lady Bird (2017), Drama
-- [ ] Lawrence of Arabia (1962), Drama
-- [ ] Life Is Beautiful (1997), Drama
-- [ ] Lincoln (2012), Drama
-- [ ] Little Women (2019), Drama
-- [ ] Margin Call (2011), Drama
-- [ ] Million Dollar Baby (2004), Drama
-- [ ] Moonlight (2016), Drama
+- [ ] The Intouchables (2011), Comedy
+- [ ] Birdman (2014), Comedy
+- [ ] The Wicker Man (2006) (2006), Horror
+- [ ] Dr. Strangelove (1964), Comedy
 - [ ] My Left Foot (1989), Drama
-- [ ] Network (1976), Drama
-- [ ] Nomadland (2020), Drama
-- [ ] Oliver Twist (1948), Drama
-- [ ] One Flew Over the Cuckoo's Nest (1975), Drama
-- [ ] Oppenheimer (2023), Drama
-- [ ] Pan's Labyrinth (2006), Drama
-- [ ] Paris, Texas (1984), Drama
-- [ ] Paths of Glory (1957), Drama
-- [ ] Rain Man (1988), Drama
-- [ ] Ran (1985), Drama
-- [ ] Rocky (1976), Drama
-- [ ] Rocky II (1979), Drama
-- [ ] Saving Private Ryan (1998), Drama
-- [ ] Scrapper (2023), Drama
-- [ ] Secrets & Lies (1996), Drama
-- [ ] Slumdog Millionaire (2008), Drama
-- [ ] Sound of Metal (2019), Drama
-- [ ] Spencer (2021), Drama
-- [ ] Spotlight (2015), Drama
-- [ ] Stand by Me (1986), Drama
-- [ ] Sunset Boulevard (1950), Drama
-- [ ] Tangerine (2015), Drama
-- [ ] The Big Short (2015), Drama
-- [ ] The Bridge on the River Kwai (1957), Drama
-- [ ] The Colditz Story (1955), Drama
-- [ ] The Deer Hunter (1978), Drama
-- [ ] The Favourite (2018), Drama
-- [ ] The Florida Project (2017), Drama
-- [ ] The Great Escaper (2023), Drama
-- [ ] The Help (2011), Drama
-- [ ] The Hurt Locker (2008), Drama
-- [ ] The Imitation Game (2014), Drama
-- [ ] The King's Speech (2010), Drama
-- [ ] The Last Emperor (1987), Drama
-- [ ] The Mauritanian (2021), Drama
-- [ ] The Peanut Butter Falcon (2019), Drama
-- [ ] The Piano (1993), Drama
-- [ ] The Power of the Dog (2021), Drama
-- [ ] The Queen (2006), Drama
-- [ ] The Quiet American (2002), Drama
-- [ ] The Railway Children (1970), Drama
-- [ ] The Revenant (2015), Drama
-- [ ] The Road (2009), Drama
-- [ ] The Seventh Seal (1957), Drama
-- [ ] The Shawshank Redemption (1994), Drama
-- [ ] The Social Network (2010), Drama
-- [ ] The Trial of the Chicago 7 (2020), Drama
-- [ ] There Will Be Blood (2007), Drama
-- [ ] This Happy Breed (1944), Drama
-- [ ] This Is England (2006), Drama
-- [ ] This Sporting Life (1963), Drama
-- [ ] Three Billboards Outside Ebbing, Missouri (2017), Drama
-- [ ] To Kill a Mockingbird (1962), Drama
-- [ ] Tár (2022), Drama
-- [ ] Vera Drake (2004), Drama
-- [ ] Wall Street (1987), Drama
+- [ ] Anchorman (2004), Comedy
+- [ ] Howl's Moving Castle (2004), Anime
+- [ ] The Sting (1973), Crime
+- [ ] Star Wars: A New Hope (1977), Sci-Fi
+- [ ] The Fallen Idol (1948), Thriller
+- [ ] Fiddlin' (2019), Factual
+- [ ] Citizen Kane (1941), Drama
+- [ ] Black Sabbath (1963), Horror
+- [ ] One-Eyed Jacks (1961), Action
+- [ ] Horton Hears a Who! (1970), Animation
 - [ ] Where the Red Fern Grows (1974), Drama
-- [ ] Whiplash (2014), Drama
-- [ ] Youth (2015), Drama
+- [ ] A Flintstone Christmas (1977), Animation
+- [ ] The Pink Panther in: A Pink Christmas (1978), Animation
+- [ ] A Garfield Christmas (1987), Animation
+- [ ] A Muppet Family Christmas (1987), Kids
+- [ ] Three Men and a Baby (1987), Comedy
+- [ ] Hop on Pop (1989), Kids
+
+## Marked 18 here, lower on JustWatch (9)
+
+The 18 badge was left on. If the BBFC gives the lower rating, remove `"r": 18`.
+
+- [ ] The White Lotus (2021): JustWatch says 15
+- [ ] Robot Chicken (2005): JustWatch says 15
+- [ ] Money Heist (2017): JustWatch says 15
+- [ ] Pearl (2022): JustWatch says 15
+- [ ] Inside No. 9 (2014): JustWatch says 15
+- [ ] Mean Streets (1973): JustWatch says 15
+- [ ] All Quiet on the Western Front (2022): JustWatch says 15
+- [ ] The Zone of Interest (2023): JustWatch says 12
+- [ ] Squid Game (2021): JustWatch says 15

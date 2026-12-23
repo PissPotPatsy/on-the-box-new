@@ -1,4 +1,5 @@
-// Compares the services on each title with JustWatch UK and prints what differs.
+// Compares the services and 18 ratings on each title with JustWatch UK and prints what differs.
+// Shops (Apple TV Store, Rakuten TV) are only suggested when a title has nowhere else.
 // It never changes the data. JustWatch misses things (it once "lost" The Chase, which
 // ITVX was still showing), so check the service's own site before you remove anything.
 //
@@ -6,7 +7,7 @@
 //   npm run availability -- "Dune" "Heat"     only these
 import { load } from './build.mjs';
 
-const QUERY = `query($q:String!){popularTitles(country:GB,filter:{searchQuery:$q},first:8){edges{node{__typename ... on MovieOrShow{content(country:GB,language:"en"){title originalReleaseYear fullPath} offers(country:GB,platform:WEB){monetizationType standardWebURL package{clearName}}}}}}}`;
+const QUERY = `query($q:String!){popularTitles(country:GB,filter:{searchQuery:$q},first:8){edges{node{__typename ... on MovieOrShow{content(country:GB,language:"en"){title originalReleaseYear ageCertification} offers(country:GB,platform:WEB){monetizationType package{clearName}}}}}}}`;
 const NAMES = {
   'BBC iPlayer': ['BBC iPlayer'], 'ITVX': ['ITVX'], 'Channel 4': ['Channel 4'], '5': ['Channel 5', 'My5', '5'], 'U': ['U', 'UKTV Play'],
   'Tubi': ['Tubi TV'], 'Plex': ['Plex'], 'Pluto TV': ['Pluto TV'], 'YouTube': ['YouTube', 'YouTube Free'], 'Prime Video Free': ['Amazon Prime Video Free with Ads'],
@@ -27,23 +28,30 @@ async function look(title) {
   const edges = (await res.json())?.data?.popularTitles?.edges || [];
   const type = title.k === 'movie' ? 'Movie' : 'Show';
   const hit = edges.map(e => e.node).find(n => n.__typename === type && plain(n.content?.title) === plain(title.t) && Math.abs((n.content?.originalReleaseYear || 0) - title.y) <= 1);
-  return hit ? [...new Set((hit.offers || []).map(o => label[(o.package?.clearName || '').toLowerCase()]).filter(Boolean))] : null;
+  if (!hit) return null;
+  const names = l => [...new Set(l.map(o => label[(o.package?.clearName || '').toLowerCase()]).filter(Boolean))];
+  const all = names(hit.offers || []), stream = names((hit.offers || []).filter(o => ['FLATRATE', 'FREE', 'ADS'].includes(o.monetizationType)));
+  return { all, stream, age: hit.content.ageCertification };
 }
 
 const only = process.argv.slice(2).map(plain);
 const list = load().titles.filter(t => !only.length || only.includes(plain(t.t)));
 let asked = 0, failed = 0;
-for (const t of list) {
-  try {
-    const found = await look(t);
-    if (!found) console.log(`?  ${t.t} (${t.y}): not found on JustWatch`);
-    else {
-      const add = found.filter(n => !t.s.includes(n)), gone = t.s.filter(n => !found.includes(n));
-      if (add.length) console.log(`+  ${t.t} (${t.y}): may also be on ${add.join(', ')}`);
-      if (gone.length) console.log(`-  ${t.t} (${t.y}): not listed on ${gone.join(', ')}${gone.length === t.s.length ? '  << its only service: check by hand' : ''}`);
-    }
-    asked++;
-  } catch (e) { failed++; console.log(`!  ${t.t}: ${e.message}`); if (failed > 5 && !asked) { console.error('JustWatch is not answering.'); process.exit(1); } }
-  await new Promise(r => setTimeout(r, 250));
-}
+const queue = list.slice();
+await Promise.all([1, 2, 3].map(async () => {
+  for (let t; (t = queue.shift());) {
+    try {
+      const found = await look(t), name = `${t.t} (${t.y})`;
+      if (!found) console.log(`?  ${name}: not found on JustWatch`);
+      else {
+        const add = (t.s.length ? found.stream : found.all).filter(n => !t.s.includes(n)), gone = t.s.filter(n => !found.all.includes(n));
+        if (add.length) console.log(`+  ${name}: may also be on ${add.join(', ')}`);
+        if (gone.length) console.log(`-  ${name}: not listed on ${gone.join(', ')}${gone.length === t.s.length ? '  << its only service: check by hand' : ''}`);
+        if (found.age === '18' && t.r !== 18) console.log(`18 ${name}: rated 18 there, no 18 badge here`);
+      }
+      asked++;
+    } catch (e) { failed++; console.log(`!  ${t.t}: ${e.message}`); if (failed > 5 && !asked) { console.error('JustWatch is not answering.'); process.exit(1); } }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}));
 console.log(`\nchecked ${asked} of ${list.length}. Nothing was changed.`);

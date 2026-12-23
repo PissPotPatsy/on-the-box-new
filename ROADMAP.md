@@ -26,21 +26,32 @@
 - [x] Data, styles and code are in separate files, with one build and automatic checks
 - [x] Old screenshots, copies and one-off scripts are gone
 
+**5. Good on a phone**
+- [x] Back closes the "Where to watch" chooser; it used to leave the site
+- [x] Back and reload return to the same place in the list
+- [x] A new search brings the first answer back into view
+- [x] The page no longer jumps while it loads, or scrolls behind the chooser
+- [x] On a dead-slow signal the installed app opens the saved copy after three seconds
+- [x] The Channels list opens about three times faster
+- [x] A phone set to Spanish starts in Spanish
+- [x] Every title compared with JustWatch UK: 324 gained a service, 28 films lost one that had ended, 92 gained the 18 badge
+- [x] GitHub tests every change on Android's and the iPhone's browser engines
+
 ## Next
 
-**5. Only a person can do these**
+**6. Only a person can do these**
 - [ ] Get a short web address, then change it in `data/site.json` and rebuild
 - [ ] Decide which deploy file is real: `site/manifest.json` or `site/deploy-manifest.json`, and delete the other
 - [ ] Ask whether UK online age-check rules apply to a page that links to adult sites
 - [ ] Try it on a real iPhone, an Android phone, and a Samsung or LG TV
 
-**6. Data**
+**7. Data**
 - [ ] Work through [docs/titles-to-check.md](docs/titles-to-check.md)
 - [ ] Run `npm run availability` and `npm run links` once a month
 - [ ] Add an exact page (`url`) for the most searched titles, so "Watch online" lands on the show itself
 - [ ] Find the App Store link for Rakuten TV, and for Sky Go on Sky Q
 
-**7. Later**
+**8. Later**
 - [ ] A watchlist kept on the device
 - [ ] "My services": show what I can already watch first
 - [ ] Arrow-key movement for TV remotes

@@ -14,12 +14,14 @@
   };
   const PAGE = 40;
   const TITLES = D.titles, CHANNELS = D.channels, LIVE = D.live;
+  const CATS = ['main', 'films', 'kids', 'factual', 'sport', 'news', 'asian', 'faith', 'shopping'];
+  const place = new Map(TITLES.map((it, i) => [it, i]));
 
   /* ---------- state ---------- */
   const BLANK = { q: '', type: 'all', genre: '', svc: '', era: '', age: '', free: false, women: false, family: false };
   const s = Object.assign({ tab: 'watch', sub: 'free', cat: '' }, BLANK);
   let shown = PAGE, results = [], sheetTitle = null;
-  let lang = store.get('otb-lang') === 'es' ? 'es' : 'en';
+  let lang = (store.get('otb-lang') || navigator.language || '').slice(0, 2).toLowerCase() === 'es' ? 'es' : 'en';
   let box = store.get('otb-box') || '';
 
   const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -136,7 +138,7 @@
     (it.r === 18 ? ` <span class="r18"><span aria-hidden="true">18</span><span class="vh">${esc(t('rated18'))}</span></span>` : '');
   const trailer = it => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(it.t + ' ' + it.y + ' trailer');
   function card(it) {
-    const i = TITLES.indexOf(it);
+    const i = place.get(it);
     return `<article class="card">${poster(it)}<div class="info">
       <h2>${esc(it.t)}</h2><p class="sub">${sub(it)}</p><div class="chips">${chips(it)}</div>
       <p class="desc">${esc(tx(it.d))}</p>${it.n ? `<p class="cue">${esc(tx(it.n))}</p>` : ''}
@@ -163,16 +165,25 @@
       ${link(trailer(it), 'btn quiet', esc(t('trailer')))}
       <p class="why" style="margin-top:10px">${esc(t('rightsMove'))}</p></div>`;
   }
+  // The chooser gets its own step in the history, so the phone's Back button closes it
+  // and does not leave the site.
   const sheet = $('sheet');
-  let opener = null;
+  let opener = null, skipPop = false;
+  const isSheet = st => !!st && st.sheet >= 0 && !!TITLES[st.sheet];
   function openSheet(it, from) {
     sheetTitle = it; opener = from || null;
+    if (from) { keepPlace(); try { history.pushState(Object.assign({ sheet: place.get(it) }, where()), ''); } catch (e) { /* some file viewers refuse */ } }
     $('sheetBody').innerHTML = sheetHTML(it);
     if (sheet.showModal) sheet.showModal(); else sheet.setAttribute('open', '');
     sheet.scrollTop = 0;
   }
   function closeSheet() { if (sheet.close) sheet.close(); else { sheet.removeAttribute('open'); shut(); } }
-  function shut() { sheetTitle = null; if (opener && document.contains(opener)) opener.focus(); opener = null; }
+  function shut() {
+    sheetTitle = null;
+    if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
+    opener = null;
+    if (isSheet(history.state)) { skipPop = true; history.back(); }
+  }
   sheet.addEventListener('close', shut);
   sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('[data-close]')) closeSheet(); });
 
@@ -226,6 +237,11 @@
   const ofType = (type, list) => (list || CHANNELS).filter(c => c.type === type);
 
   /* ---------- draw: films, series, kids ---------- */
+  function drawCount(close) {
+    const n = results.length;
+    $('count').textContent = (n === 1 ? t('oneTitle') : t('nTitles', { n: n.toLocaleString(lang === 'es' ? 'es-ES' : 'en-GB') })) +
+      (s.q.trim() ? t('nFor', { q: s.q.trim() }) : '') + (shown < n ? t('nShown', { m: shown }) : '') + (close ? '. ' + t('close1') : '');
+  }
   function drawTitles() {
     const kids = s.tab === 'kids';
     $('watchTools').hidden = kids; $('kidsTools').hidden = !kids;
@@ -234,8 +250,7 @@
     const found = search(pool(), s.q, titleEntry);
     results = found.list;
     const n = results.length, some = Math.min(shown, n);
-    $('count').textContent = (n === 1 ? t('oneTitle') : t('nTitles', { n: n.toLocaleString(lang === 'es' ? 'es-ES' : 'en-GB') })) +
-      (s.q ? t('nFor', { q: s.q.trim() }) : '') + (some < n ? t('nShown', { m: some }) : '') + (found.close ? '. ' + t('close1') : '');
+    drawCount(found.close);
     $('grid').innerHTML = results.slice(0, some).map(card).join('');
     $('more').hidden = some >= n;
     $('more').textContent = t('more');
@@ -268,10 +283,7 @@
     $(id).value = value;
   }
   const tally = (list, of) => { const m = {}; list.forEach(it => of(it).forEach(k => { m[k] = (m[k] || 0) + 1; })); return m; };
-  function drawFilters() {
-    each('[data-type]', b => b.setAttribute('aria-pressed', b.dataset.type === s.type));
-    ['freeBtn', 'kidsFree', 'chanFree'].forEach(id => $(id).setAttribute('aria-pressed', s.free));
-    $('kidsFamily').setAttribute('aria-pressed', s.family);
+  function drawFilterLists() {          // counting every title takes time, so only while the panel is open
     const g = tally(pool('genre'), it => [it.g]), v = tally(pool('svc'), it => it.s);
     if (s.genre && !g[s.genre]) g[s.genre] = 0;
     if (s.svc && !v[s.svc]) v[s.svc] = 0;
@@ -280,6 +292,12 @@
     options('fWhen', [['', t('anyWhen')], ['old', t('eraOld')], ['1990', t('era90')], ['2000', t('era00')], ['2010', t('era10')], ['2020', t('era20')]], s.era);
     options('fAge', [['', t('ageAny')], ['hide', t('ageHide')], ['only', t('ageOnly')]], s.age);
     $('fWomen').checked = s.women;
+  }
+  function drawFilters() {
+    each('[data-type]', b => b.setAttribute('aria-pressed', b.dataset.type === s.type));
+    ['freeBtn', 'kidsFree', 'chanFree'].forEach(id => $(id).setAttribute('aria-pressed', s.free));
+    $('kidsFamily').setAttribute('aria-pressed', s.family);
+    if (!$('filters').hidden) drawFilterLists();
     const on = [];
     if (s.genre) on.push(['genre', genre(s.genre)]);
     if (s.svc) on.push(['svc', s.svc]);
@@ -434,15 +452,49 @@
     Object.assign(s, BLANK, {
       tab: pick(m[1], ['watch', 'live', 'kids', 'help', 'adult'], 'watch'), sub: pick(m[2], ['free', 'channels', 'guide', 'pay', 'unlicensed'], 'free'),
       q: p.q || '', type: pick(p.type, ['movie', 'tv'], 'all'), genre: p.genre || '', svc: p.on || '',
-      era: pick(p.when, ['old', '1990', '2000', '2010', '2020'], ''), age: pick(p.age, ['hide', 'only'], ''), cat: p.cat || '',
+      era: pick(p.when, ['old', '1990', '2000', '2010', '2020'], ''), age: pick(p.age, ['hide', 'only'], ''), cat: pick(p.cat, CATS, ''),
       free: p.free === '1', women: p.women === '1', family: p.family === '1'
     });
     shown = PAGE;
   }
+  // Each step in the history also remembers how far down the page it was.
+  let at = location.hash;
+  try { history.scrollRestoration = 'manual'; } catch (e) { /* old browser: it does its own thing */ }
+  const items = () => document.querySelectorAll('main .card, main .row');
+  function where() {                                     // the first card in view, and how far down the screen it is
+    const list = items(), bar = $('bar').getBoundingClientRect().bottom;
+    if (scrollY > 0) for (let i = 0; i < list.length; i++) { const b = list[i].getBoundingClientRect(); if (b.bottom > bar) return { shown, y: scrollY, card: i, top: b.top }; }
+    return { shown, y: scrollY };
+  }
+  function keepPlace() { try { history.replaceState(Object.assign({}, history.state, { card: undefined }, where()), ''); } catch (e) { /* not saved */ } }
   function put(push) {
     const h = toHash();
     if (h === location.hash) return;
+    if (push) keepPlace();
     try { history[push ? 'pushState' : 'replaceState'](null, '', h); } catch (e) { /* some file viewers refuse: the page still works */ }
+    at = location.hash;
+  }
+  function restore(st) {
+    at = location.hash;
+    fromHash();
+    if (st && st.shown > PAGE) shown = Math.min(st.shown, TITLES.length);
+    draw();
+    backTo(st);
+  }
+  // Rows off the screen are not laid out until they are near, so their heights are guesses.
+  // Going back to an exact place needs the real heights for a moment.
+  function backTo(st) {
+    const c = document.documentElement.classList;
+    if (!st || !st.y) { scrollTo(0, 0); return; }
+    c.add('exact'); scrollTo(0, st.y);
+    const line = () => { const it = st.card >= 0 && items()[st.card]; if (it) scrollBy(0, it.getBoundingClientRect().top - st.top); };
+    line();
+    requestAnimationFrame(() => requestAnimationFrame(() => { c.remove('exact'); line(); }));
+  }
+  // New words in the search box: bring the first answer back into view.
+  function toResults() {
+    const y = $('main').offsetTop - $('bar').offsetHeight;
+    if (scrollY > y) scrollTo(0, y);
   }
 
   function draw() {
@@ -461,7 +513,7 @@
     s.tab = w[0]; if (w[1]) s.sub = w[1];
     if (s.tab === 'help' || s.tab === 'adult') s.q = '';
     else if (was === 'help' || was === 'adult') s.q = q;
-    shown = PAGE; put(true); draw(); scrollTo(0, 0);
+    put(true); shown = PAGE; draw(); scrollTo(0, 0);
   }
   function change(patch) { Object.assign(s, patch); shown = PAGE; put(false); draw(); }
   function reset() { const keep = s.tab; Object.assign(s, BLANK, { tab: keep, cat: '' }); shown = PAGE; put(false); draw(); }
@@ -486,18 +538,18 @@
     typing = setTimeout(() => {
       const patch = { q: $('q').value };
       if (s.tab === 'help' || s.tab === 'adult') { patch.tab = 'watch'; }
-      change(patch);
+      change(patch); toResults();
     }, 150);
   });
-  $('searchForm').addEventListener('submit', e => { e.preventDefault(); clearTimeout(typing); change({ q: $('q').value, tab: s.tab === 'help' || s.tab === 'adult' ? 'watch' : s.tab }); $('q').blur(); });
-  $('qClear').addEventListener('click', () => { change({ q: '' }); $('q').focus(); });
+  $('searchForm').addEventListener('submit', e => { e.preventDefault(); clearTimeout(typing); change({ q: $('q').value, tab: s.tab === 'help' || s.tab === 'adult' ? 'watch' : s.tab }); toResults(); $('q').blur(); });
+  $('qClear').addEventListener('click', () => { change({ q: '' }); toResults(); $('q').focus(); });
   $('home').addEventListener('click', e => { e.preventDefault(); Object.assign(s, BLANK, { cat: '' }); go('watch'); });
   $('adultLink').addEventListener('click', e => { e.preventDefault(); go('adult'); });
   $('more').addEventListener('click', () => {
     const from = shown; shown += PAGE;
     $('grid').insertAdjacentHTML('beforeend', results.slice(from, shown).map(card).join(''));
     $('more').hidden = shown >= results.length;
-    $('count').textContent = t('nTitles', { n: results.length }) + (s.q ? t('nFor', { q: s.q.trim() }) : '') + (shown < results.length ? t('nShown', { m: shown }) : '');
+    drawCount();
     const next = $('grid').children[from]; if (next) next.querySelector('button').focus();
   });
   [['fGenre', 'genre'], ['fService', 'svc'], ['fWhen', 'era'], ['fAge', 'age'], ['cat', 'cat']].forEach(x => $(x[0]).addEventListener('change', e => change({ [x[1]]: e.target.value })));
@@ -505,7 +557,7 @@
   $('box').addEventListener('change', e => { box = e.target.value; store.set('otb-box', box); drawLive(); });
   ['freeBtn', 'kidsFree', 'chanFree'].forEach(id => $(id).addEventListener('click', () => change({ free: !s.free })));
   $('kidsFamily').addEventListener('click', () => change({ family: !s.family }));
-  $('filterBtn').addEventListener('click', () => { const on = $('filterBtn').getAttribute('aria-expanded') !== 'true'; $('filterBtn').setAttribute('aria-expanded', on); $('filters').hidden = !on; });
+  $('filterBtn').addEventListener('click', () => { const on = $('filterBtn').getAttribute('aria-expanded') !== 'true'; $('filterBtn').setAttribute('aria-expanded', on); $('filters').hidden = !on; if (on) drawFilterLists(); });
 
   document.addEventListener('click', e => {
     const b = e.target.closest('button,a'); if (!b) return;
@@ -527,13 +579,21 @@
     if (e.target.id === 'setTv') { store.set('otb-tv', e.target.checked ? '1' : '0'); tvMode(e.target.checked); }
     if (e.target.id === 'setAdult') { store.set('otb-no-adult', e.target.checked ? '1' : ''); $('adultLink').hidden = e.target.checked; }
   });
-  addEventListener('popstate', () => { if (sheet.open) closeSheet(); fromHash(); draw(); });
-  addEventListener('hashchange', () => { if (location.hash !== toHash()) { fromHash(); draw(); } });
+  addEventListener('popstate', e => {
+    const ours = skipPop; skipPop = false;
+    if (ours && !isSheet(e.state) && location.hash === at) return;           // our own step back after the chooser was closed
+    if (isSheet(e.state)) { restore(e.state); openSheet(TITLES[e.state.sheet]); return; }
+    const same = sheet.open && location.hash === at;
+    if (sheet.open) closeSheet();
+    if (!same) restore(e.state);
+  });
+  addEventListener('hashchange', () => { if (location.hash !== at) restore(); });
+  addEventListener('pagehide', keepPlace);
 
   let raf = 0;
   addEventListener('scroll', () => {
     if (raf) return;
-    raf = requestAnimationFrame(() => { raf = 0; const bar = $('bar').classList; if (scrollY > 170) bar.add('stuck'); else if (scrollY < 50) bar.remove('stuck'); $('toTop').hidden = scrollY < 1200; });
+    raf = requestAnimationFrame(() => { raf = 0; $('toTop').hidden = scrollY < 1200; });
   }, { passive: true });
   $('toTop').addEventListener('click', () => { scrollTo(0, 0); $('q').focus({ preventScroll: true }); });
 
@@ -553,6 +613,10 @@
   }
   if (online) addEventListener('load', () => { navigator.serviceWorker.register('service-worker.js').catch(() => {}); });
 
+  const came = history.state;
   fromHash();
+  if (came && came.shown > PAGE) shown = Math.min(came.shown, TITLES.length);
   applyLang();
+  if (came && came.y) backTo(came);
+  if (isSheet(came)) openSheet(TITLES[came.sheet]);
 }());

@@ -33,6 +33,10 @@ test('titles with nowhere to watch do not creep up', () => {
   // They show "No UK service confirmed". Lower this number as they are fixed; never raise it.
   assert.ok(titles.filter(x => !x.s.length && !x.shop).length <= 10);
 });
+test('well-known 18s carry the 18 badge, so "Hide 18s" can hide them', () => {
+  const want = ['The Silence of the Lambs', 'Taxi Driver', 'A Clockwork Orange', 'Terrifier', 'Se7en', 'Fight Club', 'Reservoir Dogs'];
+  none(titles.filter(x => want.includes(x.t) && x.r !== 18).map(x => x.t));
+});
 test('nothing for adults can reach Kids', () => {
   const kids = titles.filter(x => x.r !== 18 && !x.notFamily && ['Kids', 'Animation'].includes(x.g)).map(x => x.t);
   none(kids.filter(n => ['Family Guy', 'Archer', 'Rick and Morty', 'South Park', 'BoJack Horseman'].includes(n)));
