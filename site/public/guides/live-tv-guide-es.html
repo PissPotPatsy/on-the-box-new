@@ -1,448 +1,267 @@
 <!doctype html>
-<html lang="es">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>On the Box — TV en directo</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23f4efe4'/%3E%3C/svg%3E">
-<style>
-:root { --red:#b3122c; --ink:#14161a; --grey:#5c646f; --hair:#d8d3c6; }
-* { box-sizing: border-box; }
-body { margin:0; padding:26px 22px 40px; background:#faf8f3; color:var(--ink);
-  font:15px/1.4 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-.wrap { max-width: 1000px; margin:0 auto; background:#fff; padding:26px 26px 30px;
-  border-top:5px solid var(--red); box-shadow:0 1px 3px rgba(0,0,0,.08); }
-h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.4px; }
-p.sub { margin:0 0 4px; color:var(--grey); font-size:15px; }
-p.lead { margin:0 0 18px; color:var(--grey); font-size:13px; }
-p.lead a { color:var(--red); }
-h2 { font-size:17px; margin:26px 0 8px; padding-bottom:5px; border-bottom:2px solid var(--red); }
-ul.list { list-style:none; margin:0; padding:0; columns:2; column-gap:34px; }
-ul.list li { break-inside:avoid; padding:5px 0 6px; border-bottom:1px solid var(--hair);
-  display:flex; gap:10px; align-items:baseline; }
-ul.list .name { font-weight:700; font-size:13px; flex:0 0 122px; }
-ul.list .where { color:var(--grey); font-size:12.5px; }
-p.warn { margin:0 0 9px; padding:8px 10px; border:1px solid var(--red); background:#fdf0f2;
-  color:var(--ink); font-size:12.5px; }
-footer { margin-top:22px; padding-top:10px; border-top:1px solid var(--hair);
-  color:var(--grey); font-size:12px; }
-/* One column on a phone: at two columns the rows sit on top of each other
-   below about 600px, so they stack instead - print keeps its two. */
-@media screen and (max-width:600px) {
-  body { padding:14px 12px 28px; }
-  .wrap { padding:18px 16px 22px; }
-  h1 { font-size:24px; }
-  ul.list { columns:1; }
-  ul.list li { display:block; }
-  ul.list .name { font-size:14px; }
-  ul.list .where { display:block; margin-top:2px; font-size:13px; }
-}
-/* A TV three metres away: from 1200px the text steps up, as the main page
-   does, so the guide reads from a sofa. */
-@media screen and (min-width:1200px) {
-  body { padding:26px 28px 44px; font-size:16px; }
-  .wrap { max-width:1300px; padding:26px 30px 36px; border-top-width:6px; }
-  h1 { font-size:31px; }
-  p.sub { font-size:15px; }
-  p.lead { font-size:14px; }
-  h2 { font-size:19px; margin:26px 0 8px; padding-bottom:5px; }
-  ul.list { column-gap:38px; }
-  ul.list li { padding:7px 0 8px; gap:12px; }
-  ul.list .name { font-size:15px; flex:0 0 164px; }
-  ul.list .where { font-size:14px; }
-  footer { font-size:13px; padding-top:10px; }
-}
-/* Text size switch: a reader on a wide screen picks normal or big text. */
-.tz { display:none; align-items:center; gap:8px; margin:0 0 14px; }
-.tz span { color:var(--grey); font-size:14px; }
-.tz button { font:inherit; font-size:14px; font-weight:600; padding:10px 18px; min-height:44px;
-  border:1px solid var(--hair); border-radius:6px; background:#fff; color:var(--grey); cursor:pointer; }
-.tz button[aria-pressed="true"] { background:var(--red); border-color:var(--red); color:#fff; }
-.tz button:focus-visible { outline:3px solid #7aa7ff; outline-offset:2px; }
-@media screen and (min-width:700px) { .tz { display:flex; } }
-/* Big text: the same sheet, one clear step larger at every size. The sheet
-   keeps its width, so the page does not jump sideways when the size changes. */
-@media screen and (min-width:700px) {
-  body.big { font-size:18px; }
-  body.big h1 { font-size:36px; }
-  body.big p.sub { font-size:17px; }
-  body.big p.lead { font-size:16px; }
-  body.big h2 { font-size:22px; }
-  body.big ul.list .name { font-size:17px; flex:0 0 190px; }
-  body.big ul.list .where { font-size:16px; }
-  body.big footer { font-size:15px; }
-}
-@media print {
-  .tz { display:none !important; }
-  @page { size:A4; margin:12mm; }
-  body { background:#fff; padding:0; font-size:10pt; }
-  .wrap { box-shadow:none; padding:0; border-top:3px solid var(--red); }
-  h1 { font-size:20pt; }
-  h2 { font-size:11pt; margin:10pt 0 5pt; }
-  ul.list { columns:2; column-gap:8mm; }
-  ul.list li { padding:1.6pt 0; display:block; }
-  ul.list .name { font-size:7.6pt; display:block; }
-  ul.list .where { font-size:7.2pt; display:block; }
-  p.warn { font-size:7.6pt; padding:4pt 6pt; margin:0 0 5pt; }
-  footer { font-size:7pt; }
-}
-</style>
-<div class="wrap">
-  <h1>On the Box — TV en directo</h1>
-  <div class="tz" role="group" aria-label="Tamaño del texto">
-    <span>Tamaño del texto</span>
-    <button type="button" data-size="normal" aria-pressed="true">Normal</button>
-    <button type="button" data-size="big" aria-pressed="false">Grande</button>
-  </div>
-  <p class="sub">Reino Unido — todos los canales de la lista de TV en directo, comprobados el 21 de diciembre de 2026</p>
-  <p class="lead">Dónde ver cine y series: kitty-tickle-transport-78g9fv.freebuff.site<br>Vizio: la tele no tiene navegador, así que abre esta guía en Chrome y envíala a la tele.<br>Android TV y Google TV: tampoco traen navegador, así que instala uno desde Google Play Store y abre esta guía.</p>
-
-  <h2>Canales y dónde encontrarlos</h2>
-  <ul class="list">
-<li><span class="name">BBC One</span><span class="where">BBC iPlayer (gratis) · Freeview 1 · Freely 1 · Sky · Virgin — gratis</span></li>
-<li><span class="name">BBC Two</span><span class="where">BBC iPlayer (gratis) · Freeview 2 · Freely 2 · Sky · Virgin — gratis</span></li>
-<li><span class="name">BBC Three</span><span class="where">BBC iPlayer (gratis) · Freeview 23 · Freely 10 · Sky 115 · Sky Glass/Stream 118 · Virgin 107 — gratis</span></li>
-<li><span class="name">BBC Four</span><span class="where">BBC iPlayer (gratis) · Freeview 9 · 24 en Escocia · Freely 11 · Sky 116 · Sky Glass/Stream 119 · Virgin 108 — gratis</span></li>
-<li><span class="name">BBC Alba</span><span class="where">Freeview 7 (Escocia) · Freely 12 (Escocia), 58 (Inglaterra, Gales, Irlanda del Norte) · Sky 117 (Escocia) y 169 (Inglaterra, Gales, Irlanda del Norte) · Sky Glass/Stream 121 (Escocia), 174 (Inglaterra y Gales), 177 (Irlanda del Norte) · Virgin 161 (120 en Escocia) · Freesat 109 · en gaélico — gratis</span></li>
-<li><span class="name">BBC Scotland</span><span class="where">Freeview 9 (Escocia) · Freely 8 (Escocia), 53 (Inglaterra, Gales, Irlanda del Norte) · Sky 115 (Escocia) y 180 (Inglaterra, Gales, Irlanda del Norte) · Sky Glass/Stream 120 (Escocia), 173 (Inglaterra y Gales), 176 (Irlanda del Norte) · Virgin 108 (Escocia) y 162 · Freesat 106 (Escocia) y 110 (Inglaterra, Gales, Irlanda del Norte) — gratis</span></li>
-<li><span class="name">ITV1</span><span class="where">ITVX (gratis) · Freeview 3 · Freely 3 · Sky · Virgin — gratis</span></li>
-<li><span class="name">ITV2</span><span class="where">ITVX (gratis) · Freeview 6 · Freely 6 · Sky · Virgin — gratis</span></li>
-<li><span class="name">STV (centro este, centro oeste y norte)</span><span class="where">Freeview 3 y 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 (111 en algunas zonas) · solo en Escocia · STV+1 en Freeview 35 y Virgin 303 — gratis</span></li>
-<li><span class="name">UTV</span><span class="where">Freeview 3 y 103 HD · Freely 3 · Sky 103 · Sky Glass/Stream 103 · Virgin 103 · Freesat 103 · solo en Irlanda del Norte · UTV+1 en Freeview 35 y Virgin 303 — gratis</span></li>
-<li><span class="name">ITV1 +1</span><span class="where">Freeview 35 (Inglaterra y Gales) · Freely 251 (solo por antena) · Sky 203 · Virgin 303 · Freesat 112 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">ITV2 +1</span><span class="where">Freeview 29 · Freely 254 (solo por antena) · Sky 218 · Virgin 315 · Freesat 114 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">ITV3 +1</span><span class="where">Freeview 58 (3:00–5:00) · Freely 255 (solo por antena) · Sky 219 · Virgin 317 · Freesat 116 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">ITV4 +1</span><span class="where">Freeview 59 · Freely 261 (solo por antena) · Sky 220 · Virgin 318 · Freesat 118 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">ITV3</span><span class="where">Freeview 10 · Freely 7 · Sky 119 · Sky Glass/Stream 123 · Virgin 117 · Freesat 115 — gratis</span></li>
-<li><span class="name">ITV4</span><span class="where">Freeview 26 · Freely 21 · Sky 120 · Sky Glass/Stream 124 · Virgin 118 · Freesat 117 — gratis</span></li>
-<li><span class="name">ITV Quiz</span><span class="where">Freeview 28 · Freely 22 · Sky 131 (132 en Escocia) · Sky Glass/Stream 125 · Virgin 119 · Freesat 119 — gratis</span></li>
-<li><span class="name">Channel 4</span><span class="where">app de Channel 4 (gratis) · Freeview 4 (7 en Gales) · Freely 4 (8 en Gales) · Sky · Virgin — gratis</span></li>
-<li><span class="name">E4</span><span class="where">app de Channel 4 (gratis) · Freeview 13 · Freely 13 · Sky · Virgin — gratis</span></li>
-<li><span class="name">S4C</span><span class="where">Gales: Freeview 4 y 104 HD · Freely 4 (Gales), 63 (Inglaterra, Escocia, Irlanda del Norte) · Sky 104 · Sky Glass/Stream 104 · Virgin 104 · Freesat 104 · en galés — gratis</span></li>
-<li><span class="name">S4C (resto del Reino Unido)</span><span class="where">Freely 63 · Sky 134 (135 en Escocia) · Sky Glass/Stream 172 (175 en Irlanda del Norte) · Virgin 164 · Freesat 120 — gratis</span></li>
-<li><span class="name">RTÉ One</span><span class="where">Sky 161 (Irlanda del Norte) · Sky Glass/Stream 172 (Irlanda del Norte) · Virgin 875 · Freeview 54 (Irlanda del Norte) · Freely 55 (Irlanda del Norte) — gratis</span></li>
-<li><span class="name">RTÉ2</span><span class="where">Sky 162 (Irlanda del Norte) · Sky Glass/Stream 173 (Irlanda del Norte) · Virgin 876 · Freeview 55 (Irlanda del Norte) · Freely 56 (Irlanda del Norte) — gratis</span></li>
-<li><span class="name">TG4</span><span class="where">Sky 163 (Irlanda del Norte) · Sky Glass/Stream 174 (Irlanda del Norte) · Virgin 877 · Freeview 53 (Irlanda del Norte) · Freely 54 (Irlanda del Norte) — gratis</span></li>
-<li><span class="name">RTÉjr</span><span class="where">Sky 621 (Irlanda del Norte) · Sky Glass/Stream 213 (Irlanda del Norte) — gratis, tele infantil irlandesa</span></li>
-<li><span class="name">Cúla4</span><span class="where">Sky 624 (Irlanda del Norte) · Sky Glass/Stream 214 (Irlanda del Norte) — gratis, en irlandés</span></li>
-<li><span class="name">More4</span><span class="where">Freeview 18 · Freely 15 · Sky 136 · Sky Glass/Stream 127 · Virgin 147 · Freesat 124 — gratis</span></li>
-<li><span class="name">E4 Extra</span><span class="where">Freeview 31 · Freely 44 (solo por antena) · Sky 138 · Sky Glass/Stream 164 · Virgin 144 · Freesat 126 — gratis</span></li>
-<li><span class="name">4seven</span><span class="where">Freeview 49 · Freely 16 · Sky 137 · Sky Glass/Stream 163 · Virgin 143 · Freesat 127 — gratis</span></li>
-<li><span class="name">Channel 4 +1</span><span class="where">Freeview 15 · Freely 252 (solo por antena) · Sky 204 · Virgin 304 · Freesat 121 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">E4 +1</span><span class="where">Freeview 30 (no en Gales) · Freely 256 (solo por antena) · Sky 235 (236 en Escocia) · Virgin 306 · Freesat 123 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">More4 +1</span><span class="where">Sky 236 (237 en Escocia) · Virgin 347 · Freesat 125 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">Channel 5</span><span class="where">app 5 (gratis) · Freeview 5 · Freely 5 · Sky 105 · Sky Glass/Stream 105 · Virgin 105 · Freesat 105 — gratis</span></li>
-<li><span class="name">5STAR</span><span class="where">Freeview 32 · Freely 25 · Sky 128 (129 en Escocia) · Sky Glass/Stream 128 · Virgin 126 · Freesat 131 — gratis</span></li>
-<li><span class="name">5ACTION</span><span class="where">Freeview 46 · Freely 30 · Sky 153 · Sky Glass/Stream 166 · Virgin 138 · Freesat 133 — gratis</span></li>
-<li><span class="name">5DRAMA</span><span class="where">Freeview 33 · Freely 26 · Sky 150 · Sky Glass/Stream 165 · Virgin 130 · Freesat 132 — gratis</span></li>
-<li><span class="name">5USA</span><span class="where">Freeview 21 · Freely 29 · Sky 141 · Sky Glass/Stream 129 · Virgin 120 · Freesat 129 — gratis</span></li>
-<li><span class="name">5 +1</span><span class="where">Freeview 38 · Freely 253 (solo por antena) · Sky 205 · Virgin 305 · Freesat 128 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">5STAR +1</span><span class="where">Sky 228 (229 en Escocia) · Virgin 326 · Freesat 140 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">5USA +1</span><span class="where">Sky 241 (269 en Escocia) · Virgin 320 (362 en Escocia) · Freesat 130 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">Sky One (de vuelta desde febrero de 2026)</span><span class="where">Sky 106 · Sky Glass/Stream 106 · Virgin 109 · NOW Entertainment — de pago · volvió en febrero de 2026, al cerrar Sky Showcase</span></li>
-<li><span class="name">Sky Atlantic</span><span class="where">Sky 108 · Sky Glass/Stream 108 · Virgin 111 · NOW Entertainment — de pago, no está en Freeview ni Freesat</span></li>
-<li><span class="name">Sky Witness</span><span class="where">Sky 107 · Sky Glass/Stream 107 · Virgin 110 — de pago, no está en Freeview ni Freesat</span></li>
-<li><span class="name">Sky Comedy</span><span class="where">Sky 113 · Sky Glass/Stream 109 · Virgin 112 — de pago, no está en Freeview ni Freesat</span></li>
-<li><span class="name">Sky Crime</span><span class="where">Sky 121 · Sky Glass/Stream 111 · Virgin 122 — de pago</span></li>
-<li><span class="name">Sky Documentaries</span><span class="where">Sky 114 · Sky Glass/Stream 110 · Virgin 121 — de pago</span></li>
-<li><span class="name">Sky Nature</span><span class="where">Sky 124 · Sky Glass/Stream 113 · Virgin 135 — de pago</span></li>
-<li><span class="name">Sky Sci-Fi</span><span class="where">Sky 145 · Sky Glass/Stream 114 · Virgin 140 — de pago</span></li>
-<li><span class="name">Comedy Central</span><span class="where">Sky 112 · Sky Glass/Stream 135 · Virgin 132 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Comedy Central Extra</span><span class="where">Sky 127 (128 en Escocia) · Sky Glass/Stream 136 · Virgin 154 — de pago</span></li>
-<li><span class="name">MTV</span><span class="where">Sky 126 · Sky Glass/Stream 137 · Virgin 134 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Sky Arts</span><span class="where">Freeview 36 · Freely 24 (solo por antena) · Sky 122 · Sky Glass/Stream 112 · Virgin 123 · Freesat 143 — gratis en Freeview y satélite · también en NOW Entertainment (de pago) · sin emisión gratis en la web</span></li>
-<li><span class="name">Sky History</span><span class="where">Sky 123 (124 en Escocia) · Sky Glass/Stream 115 (116 en Gales) · Virgin 131 · NOW Entertainment — de pago, no está en Freesat</span></li>
-<li><span class="name">MysteryX (antes Sky History 2)</span><span class="where">Sky 163 (168 en Irlanda del Norte) · Sky Glass/Stream 143 · Virgin 186 — de pago, no está en NOW; bajo demanda como canal de Prime Video por 4,99 £/mes · el precio de 4,99 £ no se pudo comprobar el 14 de diciembre de 2026, porque Amazon no nos lo mostró</span></li>
-<li><span class="name">HBO Max (originales de HBO y Max)</span><span class="where">App de HBO Max · incluido con Sky Ultimate TV · también en Prime Video</span></li>
-<li><span class="name">Paramount+ (Star Trek, Yellowstone, Showtime)</span><span class="where">App de Paramount+ · incluido con Sky Cinema en Sky · también en Prime Video</span></li>
-<li><span class="name">Shudder (terror y suspense)</span><span class="where">App de Shudder · terror, suspense y lo sobrenatural, con películas y series hechas para el servicio · también como canal de Prime Video</span></li>
-<li><span class="name">Warhammer TV (animaciones e historias de Warhammer)</span><span class="where">App de Warhammer TV, Fire TV y Roku · con Warhammer+ 6,99 £/mes o 61,99 £/año en warhammertv.com — de pago, y no es un canal en directo, así que no tiene número en Freeview ni en Sky · warhammertv.com ya funciona (comprobado el 20 de diciembre de 2026)</span></li>
-<li><span class="name">Playlet (YouTube sin anuncios)</span><span class="where">App de Playlet en Roku · una forma gratis y sin anuncios de ver YouTube, hecha por un voluntario y no por YouTube · entra con una cuenta de YouTube o Invidious para tener tus propios canales — no es un canal en directo, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Hallmark Channel (Hallmark TV)</span><span class="where">no hay canal de Hallmark en Freeview, Sky ni Virgin: las películas y series llegan por el canal adicional Hallmark TV en Prime Video, 4,49 £/mes tras 7 días de prueba, y ese precio y esos 7 días no se pudieron comprobar el 14 de diciembre de 2026, porque Amazon no nos los mostró; Hallmark+ solo funciona en EE. UU. · en diciembre, Channel 5 emite películas de Navidad del estilo de Hallmark</span></li>
-<li><span class="name">Anime-Planet (anime streaming)</span><span class="where">anime-planet.com · web y app de anime gratis con anuncios, hecha por fans, con episodios legales y con licencia · no es un canal en directo, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">BCVHS TV</span><span class="where">bcvhs.tv · 56 canales gratis de tele antigua de EE. UU. grabada de la emisión, con sus anuncios, desde Internet Archive · horario del Pacífico de EE. UU. · web y app para Fire TV; no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Scholastic TV (series de los libros de Scholastic)</span><span class="where">App Scholastic TV en Roku, Fire TV, Apple TV, iPhone, iPad y Android · más de 400 horas de series gratis con anuncios — Clifford, The Magic School Bus, la serie original de Goosebumps, The Baby-Sitters Club, Animorphs, Garfield y Barney &amp; Friends · es a la carta, no es un canal en directo, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Pokémon TV</span><span class="where">Pluto TV · Samsung TV Plus · el canal gratis de Pokémon de WildBrain: 25 temporadas de Ash y Pikachu, con horario fijo y anuncios · la app Pokémon TV cerró en marzo de 2024 y los episodios están ahora en el canal oficial Pokémon TV de YouTube · sin número en Freeview ni en Sky</span></li>
-<li><span class="name">VHS Vault (la tienda de vídeo de BackWhen TV)</span><span class="where">backwhentv.com · la tienda de vídeo retro de BackWhen TV: películas y series de 1980 a 2005 en estanterías de cintas de vídeo en 3D que se recorren con el mando · app de Android para tele, móvil y tableta, instalada con la app gratis Downloader (código 9638119) o con el archivo de la web, y en Roku solo por instalación manual mientras espera entrar en la tienda de Roku · es a la carta, no es un canal en directo, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Classix (películas y series clásicas)</span><span class="where">classixapp.com · más de 1.000 películas clásicas de los años 20 a los 80, además de series clásicas y 25 canales en directo · gratis y sin anuncios · Classix+ es el plan de pago, unos 4,99 $/mes, 29,99 $/año o 49,99 $ una sola vez para siempre · en la web, Roku, Fire TV, Apple TV, iPhone, iPad y Android · películas a la carta y 25 canales en directo propios, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">BnW Movies</span><span class="where">bnwmovies.com · unas 506 películas en blanco y negro de dominio público, del cine mudo a los años 60, y algunas descargas gratis · gratis, sin cuenta y sin suscripción · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">OldieFlix</span><span class="where">oldieflix.com · terror antiguo, cine negro, películas de detectives, clásicos de culto, dibujos y tele antigua, sin anuncios durante la película · gratis, sin suscripción, y todas las películas se ven sin cuenta; la cuenta es gratis y opcional y solo sincroniza tu lista y lo que estás viendo entre aparatos y añade perfiles · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Retro Drive-In</span><span class="where">retrodrive-in.com · 455 películas gratis — serie B, cine de culto, westerns y ciencia ficción — y además dibujos antiguos y seriales, todo de dominio público · gratis, sin registro y sin suscripción · solo web, así que no tiene número en Freeview ni en Sky · retrodrive-in.com estuvo brevemente caída el 21 de diciembre de 2026 y volvió ese mismo día</span></li>
-<li><span class="name">YTB.my</span><span class="where">ytb.my · 4.697 películas en blanco y negro de dominio público, del cine mudo a los años 60, con búsqueda por género, año, director y estrella · gratis, sin registro y sin suscripción · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">RetroFlix (películas y dibujos animados antiguos)</span><span class="where">retroflix.org · más de 3.000 películas y dibujos animados, todo de dominio público — cine mudo, dibujos de los años 30, documentales antiguos y anime — con los vídeos desde Internet Archive · gratis, sin anuncios y sin cuenta · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Archive Watch (películas y series de dominio público del Internet Archive)</span><span class="where">archivewatch.org · 39.852 películas y series de dominio público del Internet Archive, con búsqueda por género, década y orden alfabético · gratis, sin cuenta y sin anuncios · en la web, Apple TV, iPhone, iPad, Mac, Android, Google TV, Fire TV y Roku · es a la carta, no es un canal en directo, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">HibingeTV (películas de dominio público por género)</span><span class="where">hibingetv.com · 1.096 películas gratis de dominio público y tele antigua, desde clásicos del cine mudo y el Hollywood dorado hasta cine negro, del oeste y películas de jungla y familiares, con búsqueda por género · gratis, sin suscripción y sin pago · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Public Movie Tube (películas de dominio público)</span><span class="where">publicmovietube.com · películas de dominio público por género — acción, comedia, ciencia ficción, terror y drama — con unas 270 películas, desde películas de Tarzán hasta El chico y La noche de los muertos vivientes · gratis, sin suscripción · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Online VCR OS (cintas VHS en un vídeo falso)</span><span class="where">onlinevcr.ca · un vídeo VHS falso en el escritorio del navegador, hecho por una sola persona: cintas VHS en directo por Twitch los martes, viernes y domingos, un segundo canal de Twitch llamado HESHFLIX y un archivo de vídeo arte con siete clips del Internet Archive y YouTube · gratis, sin suscripción · no hay filmoteca, solo las cintas y los clips que emite · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Feed Your VCR (cintas VHS raras y clips)</span><span class="where">feedyourvcr.com · cientos de cintas VHS raras, películas malas y vídeos caseros de otras personas, que suben a internet según se digitalizan: vídeos de instrucciones malísimos, clips informativos raros y una película entera que es una pecera durante una hora · gratis de ver, sin suscripción · también tiene juegos de navegador hechos con los vídeos y vende su propio DVD por lista de espera, y enseña una cinta firmada de su colección · solo web, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">VHS.bar (un VCR en 3D en el navegador)</span><span class="where">vcr.bar · un salón 3D gratis en el navegador con una tele de tubo, un vídeo y una estantería con 12 cintas: enciende la tele y el vídeo, mete una cinta y mírala con nieve, botones del vídeo y todo · un juguete nostálgico hecho por una persona, no es una filmoteca · gratis, sin cuenta y sin suscripción · solo web, así que no tiene número en Freeview ni en Sky · en el móvil, ponlo en horizontal para verlo mejor</span></li>
-<li><span class="name">FLINTS TV (tele nostálgica por internet)</span><span class="where">flintstv.com · una red independiente de tele por internet con 59 canales gratis que siguen un mismo horario las 24 horas: series clásicas, películas de culto, anuncios antiguos, música, deportes, noticias y rarezas del Internet Archive y de otras fuentes abiertas · sin anuncios · gratis en la web, con un APK de Android gratis para Android TV, Google TV, cajas Android y Fire TV (Android 7 o más); las teles inteligentes y los Fire Stick aún no están confirmados · se ve como tele en directo, pero no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">The Monster Channel (terror y tele retro las 24 horas)</span><span class="where">themonsterchannel.com · un canal gratis de streaming las 24 horas de terror, ciencia ficción y tele retro: películas clásicas de terror, de monstruos, tele antigua, tráilers y presentadores de terror · el horario semanal de la web usa la hora del Este de EE. UU. · gratis en la web y en la app The Monster Channel para Roku · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">American Horrors (canal gratis de terror las 24 horas)</span><span class="where">americanhorrors.net · un canal gratis de terror las 24 horas con películas y series sin cortes y sin censura: terror de la época del VHS, cine de culto, cortos, vídeos musicales, tráilers y series propias · puede tener mucha sangre y lenguaje fuerte · gratis en la web y en la app American Horrors para Roku (añade AMHOR), sin suscripción · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Alien Nation by DUST (canal gratis de ciencia ficción las 24 horas)</span><span class="where">tubitv.com · un canal en directo gratis las 24 horas de DUST, el estudio de ciencia ficción: avistamientos de ovnis, misterios extraterrestres, documentales, series de investigación y lo mejor de la ciencia ficción · gratis con anuncios en Tubi, sin suscripción y sin cuenta para verlo · en la web y en la app de Tubi · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Ampchor (tus propias películas en el móvil y la tele)</span><span class="where">ampchor.com · una app para tu ordenador Mac, Windows o Linux que convierte tus propias películas, series y música en un servicio privado de emisión en el móvil, la tableta y la tele · gratis en casa, en tu propia wifi, sin cuenta, sin anuncios y sin rastreo; Ampchor Pro cuesta 49,50 $ una sola vez (normalmente 99 $), en dólares estadounidenses, y añade verlo fuera de casa, compartirlo con familia y amigos y aparatos ilimitados · AmpTV crea canales con tus propias películas y series y añade tu propio IPTV, así que no hace programas propios y no tiene número en Freeview ni en Sky · apps para iPhone, iPad, Apple TV, Android, Google TV, Android TV y Fire TV; las apps para tele Samsung y LG llegarán pronto · en beta</span></li>
-<li><span class="name">Movy (movy.sc)</span><span class="where">movy.sc · una web de emisión sin licencia: películas, series y anime gratis y sin cuenta, pero sin el permiso de los titulares de los derechos y con películas que aún están en el cine · solo web, así que no tiene número en Freeview ni en Sky · úsala bajo tu responsabilidad</span></li>
-<li><span class="name">Famelack (antes TV Garden)</span><span class="where">famelack.com · la web de TV en directo que antes se llamaba TV Garden, ahora Famelack: canales en directo de todo el mundo, además de radio online y webcams en directo, por país o en un globo que puedes girar · gratis, sin cuenta, sin registro y sin anuncios · enlaza emisiones públicas de cadenas y de la lista IPTV-org y no aloja los vídeos, así que puede que algunos canales no se vean en el Reino Unido · una web y una app oficial de Android, no un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Plex (películas, series y canales en directo gratis)</span><span class="where">plex.tv · películas, series y más de 600 canales en directo gratis, con anuncios: películas de los años 70 a hoy, además de canales de noticias, deportes, niños y realities · es gratis, pero pide una cuenta gratuita de Plex · en la web watch.plex.tv, móviles, tabletas, teles inteligentes, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox y ordenadores · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Pluto TV (canales en directo, películas y series gratis)</span><span class="where">pluto.tv · cientos de canales en directo gratis, además de películas y series a la carta, con anuncios: noticias, deportes, crímenes, comedia, realities y canales dedicados a una sola serie · es gratis y no hace falta cuenta para verlo (una cuenta gratis solo guarda favoritos) · es de Paramount · en la web pluto.tv, móviles, tabletas, teles inteligentes, Fire TV, Roku, Apple TV, Chromecast, PlayStation, Xbox y ordenadores · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Crunchyroll (anime, de pago)</span><span class="where">App de Crunchyroll · Sky Glass y Sky Stream · móviles, tabletas y teles inteligentes · de pago, y sin plan gratis desde el 31 de diciembre de 2025 · 7 días de prueba gratis de MEGA FAN · su propia página mostraba 9,99, 13,99 y 17,99 $ al mes cuando la miramos desde fuera del Reino Unido el 14 de diciembre de 2026, así que comprueba el precio en libras antes de suscribirte · no es un canal de emisión, así que no tiene número en Freeview ni en Sky</span></li>
-<li><span class="name">Apple TV (originales de Apple)</span><span class="where">App de Apple TV · Android, dispositivos Apple, teles inteligentes y Sky · sin anuncios</span></li>
-<li><span class="name">Disney+ (Disney, Pixar, Marvel, Star Wars)</span><span class="where">App de Disney+ · teles inteligentes, móviles, Sky y Virgin · Star, para series de adultos</span></li>
-<li><span class="name">Hulu</span><span class="where">no es un servicio británico: sus series se ven aquí en Disney+, en el apartado Star</span></li>
-<li><span class="name">Peacock TV</span><span class="where">no es un servicio británico: la app cerró aquí el 9 de enero de 2024; sus series aparecen en canales de Sky, en NOW y en ITVX, y los realities en Hayu</span></li>
-<li><span class="name">Fandango</span><span class="where">no es un servicio británico: entradas de cine de EE. UU. y una tienda de películas solo para EE. UU. (el antiguo Vudu); aquí esas películas se alquilan en Prime Video o Apple TV</span></li>
-<li><span class="name">Netflix (originales y películas)</span><span class="where">App de Netflix · teles inteligentes, móviles, Sky, Virgin y EE</span></li>
-<li><span class="name">Prime Video (originales y películas de Amazon)</span><span class="where">App de Prime Video · teles inteligentes, móviles, Fire TV, Sky, Virgin y EE</span></li>
-<li><span class="name">Sky Sports</span><span class="where">NOW · Sky 401–409 (además de 412 NFL, 415 Racing y 416 Mix) · Sky Glass/Stream 401–412 · Virgin 501–512 — de pago, no está en Freeview ni Freesat</span></li>
-<li><span class="name">Sky Cinema</span><span class="where">Sky 301–311 · Sky Glass/Stream 301–311 · Virgin 401–404 y 406–411 · NOW Cinema 9,99 £/mes · películas de Paramount, no la app de Paramount+ — de pago</span></li>
-<li><span class="name">TNT Sports</span><span class="where">HBO Max (plan TNT Sports) · Sky 410, 411, 413 y 414 · Sky Glass/Stream 413–416 · Virgin 521–524 (Ultimate en 525) — de pago, no está en Freeview ni Freesat</span></li>
-<li><span class="name">Sky Sports Box Office</span><span class="where">Sky 491 — eventos de pago por visión, no es un canal mensual</span></li>
-<li><span class="name">TNT Sports Box Office</span><span class="where">Sky 490 y 494 — eventos de pago por visión, no es un canal mensual</span></li>
-<li><span class="name">Premier Sports</span><span class="where">Sky 419 y 420 · Virgin 528 y 529 (Rugby en 530) — de pago</span></li>
-<li><span class="name">Racing TV</span><span class="where">Sky 424 · Virgin 536 — de pago</span></li>
-<li><span class="name">MUTV</span><span class="where">Sky 418 · Sky Glass/Stream 418 · Virgin 550 — de pago, canal de club</span></li>
-<li><span class="name">LFCTV</span><span class="where">Sky 423 · Sky Glass/Stream 419 · Virgin 551 — de pago, canal de club</span></li>
-<li><span class="name">U&amp;Dave</span><span class="where">Freeview 19 · Freely 19 · Sky 111 · Sky Glass/Stream 130 · Virgin 127 · Freesat 157 · app U — gratis, pero pide una cuenta gratuita</span></li>
-<li><span class="name">U&amp;DaveJaVu</span><span class="where">Freeview 74 (no en todas las zonas) · Freely 259 · Sky 211 (212 en Gales) · Virgin 327 · no está en Sky Glass/Stream ni en Freesat — gratis</span></li>
-<li><span class="name">U&amp;Drama</span><span class="where">Freeview 20 · Freely 20 · Sky 143 · Freesat 158 · Virgin 116 · app U — gratis, pero pide una cuenta gratuita</span></li>
-<li><span class="name">U&amp;Alibi</span><span class="where">Sky 109 (110 en Gales) · Sky Glass/Stream 120 · Virgin 114 — de pago</span></li>
-<li><span class="name">U&amp;Gold</span><span class="where">Sky 110 (111 en Gales) · Sky Glass/Stream 121 · Virgin 124 — de pago</span></li>
-<li><span class="name">Film4</span><span class="where">app de Channel 4 (gratis) · Freeview 14 · Freely 14 — gratis</span></li>
-<li><span class="name">Film4 +1</span><span class="where">Freeview 47 · Freely 257 (solo por antena) · Sky 314 · Virgin 430 · Freesat 301 · una hora por detrás de Film4 · no está en Sky Glass/Stream — gratis</span></li>
-<li><span class="name">Talking Pictures TV</span><span class="where">Freeview 82 · Freely 36 · Sky 324 · Virgin 445 · Freesat 306 — gratis</span></li>
-<li><span class="name">Christmas 24 (antes Movies 24)</span><span class="where">Sky 312 · Sky Glass/Stream 313 · Virgin 419 · +1 en Sky 315, Sky Glass/Stream 314 y Virgin 420 — de pago, incluido sin coste extra en los paquetes de Sky y Virgin, no está en Freeview · es el nombre de invierno de Movies 24, de octubre a principios de enero</span></li>
-<li><span class="name">wedotv Movies UK</span><span class="where">Freeview 98 · Freely 143 · en streaming: un portal de películas y series — gratis</span></li>
-<li><span class="name">wedoTV Big Stories</span><span class="where">Freeview 140 (desde el 9 de diciembre de 2026) — gratis · el canal Big Stories de wedotv; sus películas y series también se ven gratis en wedotv.com</span></li>
-<li><span class="name">Legend</span><span class="where">Freeview 41 · Freely 38 · Sky 148 · Sky Glass/Stream 156 · Virgin 149 · Freesat 137 — gratis en Freeview y satélite, de pago en Virgin</span></li>
-<li><span class="name">Legend Xtra</span><span class="where">Freeview 69 · Freely 51 · Sky 316 · Sky Glass/Stream 316 · Virgin 171 · Freesat 138 — gratis en Freeview y satélite, de pago en Virgin</span></li>
-<li><span class="name">Rewind TV</span><span class="where">Freeview 81 · Freely 141 · Freesat 164 · Sky 182 — gratis, pero no está en Virgin, Sky Glass ni Sky Stream</span></li>
-<li><span class="name">Great! TV</span><span class="where">Freeview 34 · Freely 32 (solo por antena) · Sky 157 · Sky Glass/Stream 167 · Virgin 170 · no está en Freesat — gratis</span></li>
-<li><span class="name">Great! Action</span><span class="where">Freeview 42 (Great! movies en Gales) · Freely 33 (solo por antena) · Sky 318 · Sky Glass/Stream 317 · Virgin 426 · no está en Freesat — gratis</span></li>
-<li><span class="name">Great! Mystery</span><span class="where">Freeview 50 (de 5:00 a 3:00) · Freely 48 (solo por antena) · Sky 320 · Sky Glass/Stream 318 · Virgin 425 · no está en Freesat — gratis</span></li>
-<li><span class="name">Great! Christmas (antes Great! Romance)</span><span class="where">Freeview 52 · Freely 47 (solo por antena) · Sky 322 · Sky Glass/Stream 319 · Virgin 424 · no está en Freesat · en enero vuelve a llamarse Great! Romance — gratis</span></li>
-<li><span class="name">Great! Player</span><span class="where">Freeview 62 (en streaming) · Freely 265 (solo por antena) · programas ya emitidos y series completas — gratis</span></li>
-<li><span class="name">Lucky Cat TV</span><span class="where">Freeview 63 · Freely 57 (solo por antena) — gratis</span></li>
-<li><span class="name">U&amp;W</span><span class="where">Freeview 25 · Freely 28 · Sky 132 (133 en Escocia) · Sky Glass/Stream 131 · Virgin 125 · Freesat 156 · app U — gratis, pero pide una cuenta gratuita</span></li>
-<li><span class="name">Sky Mix</span><span class="where">Freeview 11 · Freely 23 (solo por antena) · Sky 151 · Sky Glass/Stream 158 · Virgin 156 · Freesat 141 — gratis en Freeview y satélite</span></li>
-<li><span class="name">Challenge</span><span class="where">Freeview 48 · Freely 43 (solo por antena) · Sky 130 (131 en Escocia) · Sky Glass/Stream 159 · Virgin 139 · Freesat 142 — gratis en Freeview y satélite, de pago en Virgin</span></li>
-<li><span class="name">U&amp;Yesterday</span><span class="where">Freeview 27 · Freely 27 · Sky 155 · Sky Glass/Stream 133 (161 en Escocia) · Virgin 129 · Freesat 159 · app U — gratis, pero pide una cuenta gratuita</span></li>
-<li><span class="name">U&amp;Eden</span><span class="where">Freeview 57 (solo Freeview Play o teles HD) · Freely 71 · Sky 166 · Sky Glass/Stream 134 (162 en Escocia) · Virgin 176 · Freesat 160 — gratis · app U — gratis, pero pide una cuenta gratuita</span></li>
-<li><span class="name">Quest</span><span class="where">Freeview 17 · Freely 18 · Sky 140 · Sky Glass/Stream 149 · Virgin 128 · Freesat 145 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">Really</span><span class="where">Freeview 44 · Freely 40 · Sky 142 · Sky Glass/Stream 153 · Virgin 165 · Freesat 149 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">TLC</span><span class="where">Freeview 12 · Freely 17 · Sky 133 · Sky Glass/Stream 139 · Virgin 113 · Freesat 144 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">Discovery</span><span class="where">Sky 125 · Sky Glass/Stream 138 · Virgin 177 — de pago</span></li>
-<li><span class="name">Quest Red</span><span class="where">Freeview 40 · Freely 34 · Sky 149 · Sky Glass/Stream 150 · Virgin 137 (146 en Escocia y Gales) · Freesat 146 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">ID (Investigation Discovery)</span><span class="where">Sky 154 · Sky Glass/Stream 140 · Virgin 166 — de pago</span></li>
-<li><span class="name">Crime + Investigation</span><span class="where">Sky 139 (140 en Escocia) · Sky Glass/Stream 142 · Virgin 133 — de pago</span></li>
-<li><span class="name">True Crime</span><span class="where">Freeview 67 · Freely 37 · Sky 146 · Sky Glass/Stream 155 · Virgin 148 · Freesat 135 — gratis en Freeview y satélite, de pago en Virgin</span></li>
-<li><span class="name">True Crime Xtra</span><span class="where">Freeview 68 · Freely 50 · Sky 147 · Sky Glass/Stream 157 · Virgin 172 · Freesat 134 — gratis en Freeview y satélite, de pago en Virgin</span></li>
-<li><span class="name">DMAX</span><span class="where">Freeview 39 · Freely 35 · Sky 159 · Sky Glass/Stream 151 · Virgin 169 · Freesat 147 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">Food Network</span><span class="where">Freeview 43 · Freely 39 · Sky 144 · Sky Glass/Stream 152 · Virgin 168 · Freesat 148 — gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</span></li>
-<li><span class="name">Discovery Science</span><span class="where">Sky 167 · Sky Glass/Stream 148 · Virgin 179 — de pago</span></li>
-<li><span class="name">Discovery Turbo</span><span class="where">Sky 158 · Sky Glass/Stream 146 · Virgin 180 — de pago</span></li>
-<li><span class="name">Discovery History</span><span class="where">Sky 161 (172 en Irlanda del Norte) · Sky Glass/Stream 147 · Virgin 181 — de pago</span></li>
-<li><span class="name">Animal Planet</span><span class="where">Sky 162 (175 en Irlanda del Norte) · Sky Glass/Stream 141 · Virgin 178 — de pago</span></li>
-<li><span class="name">National Geographic</span><span class="where">Sky 129 (130 en Escocia) · Sky Glass/Stream 144 · Virgin 183 — de pago, no está en Freeview ni en Freesat</span></li>
-<li><span class="name">Nat Geo Wild</span><span class="where">Sky 165 · Sky Glass/Stream 145 · Virgin 182 — de pago, no está en Freeview ni en Freesat</span></li>
-<li><span class="name">Together TV</span><span class="where">Freeview 83 (de 18:00 a 0:00, no en Gales) · Freely 52 (solo por antena) · Sky 170 · Sky Glass/Stream 171 · Virgin 136 · Freesat 162 — gratis; Together TV+1 en Freeview 90</span></li>
-<li><span class="name">Blaze</span><span class="where">Freeview 64 (5:00–2:00) · Freely 41 · Sky 156 · Sky Glass/Stream 169 · Virgin 174 · Freesat 161 — gratis</span></li>
-<li><span class="name">Inside Crime</span><span class="where">Freeview 92 (antes Blaze +1) · Freely 146 · Virgin 220 HD · se ve gratis en blaze.tv — gratis · crimen real: Crimes That Shook Britain, What the Killer Did Next; BLAZE sigue en el 64</span></li>
-<li><span class="name">Travelxp</span><span class="where">Sky 178 · viajes y comida — gratis en Sky · la web y la app piden un plan de pago</span></li>
-<li><span class="name">Ginx eSports</span><span class="where">Sky Glass/Stream 417 — deportes electrónicos y videojuegos</span></li>
-<li><span class="name">Red Bull TV</span><span class="where">Virgin 540 · deporte, música y aventura — gratis</span></li>
-<li><span class="name">Star Plus</span><span class="where">Sky 705 · Sky Glass/Stream 702 · Virgin 803 — de pago, entretenimiento en hindi, antes Utsav Plus</span></li>
-<li><span class="name">Star Gold</span><span class="where">Sky 715 · Sky Glass/Stream 703 · Virgin 801 — de pago, entretenimiento en hindi, antes Utsav Gold</span></li>
-<li><span class="name">Star Bharat</span><span class="where">Sky 704 · Sky Glass/Stream 701 · Virgin 802 — de pago, entretenimiento en hindi, antes Utsav Bharat</span></li>
-<li><span class="name">Sony TV</span><span class="where">Sky 703 · Sky Glass/Stream 704 · Virgin 805 — de pago</span></li>
-<li><span class="name">Sony Max</span><span class="where">Sky 714 · Sky Glass/Stream 705 · Virgin 806 — de pago</span></li>
-<li><span class="name">Sony SAB</span><span class="where">Sky 716 · Sky Glass/Stream 706 · Virgin 807 — de pago</span></li>
-<li><span class="name">Sony Max 2</span><span class="where">Sky 717 · Sky Glass/Stream 707 · Virgin 808 — de pago</span></li>
-<li><span class="name">Zee TV</span><span class="where">Sky 707 · Sky Glass/Stream 714 · Virgin 809 — de pago</span></li>
-<li><span class="name">Zee Cinema</span><span class="where">Sky 708 · Sky Glass/Stream 713 · Virgin 810 — de pago</span></li>
-<li><span class="name">Zee Punjabi</span><span class="where">Sky 769 · Sky Glass/Stream 741 · Virgin 811 — de pago</span></li>
-<li><span class="name">Colors</span><span class="where">Sky 706 · Sky Glass/Stream 708 · Virgin 826 — de pago</span></li>
-<li><span class="name">Colors Rishtey</span><span class="where">Sky 712 · Sky Glass/Stream 709 · Virgin 827 — de pago</span></li>
-<li><span class="name">Colors Gujarati</span><span class="where">Sky 790 · Sky Glass/Stream 710 · Virgin 825 — de pago</span></li>
-<li><span class="name">Colors Cineplex</span><span class="where">Sky 713 · Virgin 828 — de pago</span></li>
-<li><span class="name">B4U Movies</span><span class="where">Sky 701 · Sky Glass/Stream 711 · Virgin 815 — de pago</span></li>
-<li><span class="name">B4U Music</span><span class="where">Sky 702 · Sky Glass/Stream 712 · Virgin 816 — de pago</span></li>
-<li><span class="name">GEO News</span><span class="where">Sky 734 · Sky Glass/Stream 722 — de pago, noticias y entretenimiento</span></li>
-<li><span class="name">GEO TV</span><span class="where">Sky 737 · Sky Glass/Stream 723 — de pago, noticias y entretenimiento</span></li>
-<li><span class="name">AAJ Tak</span><span class="where">Sky 710 · Sky Glass/Stream 716 — de pago, noticias y entretenimiento</span></li>
-<li><span class="name">PBS America</span><span class="where">Freeview 84 (13:00–5:00 en antena, en streaming de 0:00 a 13:00) · Freely 49 · Sky 173 · Sky Glass/Stream 170 · Virgin 187 · Freesat 155 — gratis</span></li>
-<li><span class="name">That’s TV</span><span class="where">Freeview 56 (79 en Mánchester), That’s TV 2 en el 65 y That’s Classics en el 93, con versiones locales en el 7 o el 8 en algunas zonas · Freely 42 · solo por antena · no está en Sky, Virgin ni Freesat — gratis</span></li>
-<li><span class="name">That’s TV 2</span><span class="where">Freeview 65 (80 en Mánchester) · Freely 45 · solo por antena · no está en Sky, Virgin ni Freesat — gratis</span></li>
-<li><span class="name">That’s Classics</span><span class="where">Freeview 93 · Freely 405 · solo por antena · no está en Sky, Virgin ni Freesat — gratis</span></li>
-<li><span class="name">your TV</span><span class="where">Freeview 71 (85 en Mánchester) · Freely 46 (140 en Mánchester) · solo por antena · no está en Sky, Virgin ni Freesat — gratis</span></li>
-<li><span class="name">Blimey!</span><span class="where">Freeview 86 y Freely 144 (solo Gran Mánchester) · solo por antena · no está en Sky, Virgin ni Freesat — gratis</span></li>
-<li><span class="name">TV Warehouse</span><span class="where">Freeview 87 (Gran Mánchester) y Freely 459 · Sky 673 en todo el país · TV Warehouse +1 en Freeview 88 y Freely 460 — gratis</span></li>
-<li><span class="name">CBBC</span><span class="where">BBC iPlayer (gratis) · Freeview 201 y 203 HD · Freely 351 · Sky 607 · Freesat 600–601 — gratis</span></li>
-<li><span class="name">CBeebies</span><span class="where">BBC iPlayer (gratis) · Freeview 202 y 204 HD · Freely 352 · Sky 608 · Freesat 600–601 — gratis</span></li>
-<li><span class="name">Sky Kids</span><span class="where">Sky 609 · Sky Glass/Stream 203 · NOW Entertainment · Virgin 707 (paquete infantil) — de pago, 8 £ como extra de Sky · el precio de 8 £ no se pudo comprobar el 14 de diciembre de 2026, porque sky.com rechazó nuestra conexión</span></li>
-<li><span class="name">Cartoon Network</span><span class="where">Sky 601–602 · Sky Glass/Stream 209 · Virgin 704–705 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Adult Swim</span><span class="where">no es un canal británico: el bloque nocturno de E4 terminó en octubre de 2025; sus series se ven en el Reino Unido en HBO Max (Rick and Morty, Smiling Friends, Robot Chicken) y Disney+ (Solar Opposites)</span></li>
-<li><span class="name">Toonami</span><span class="where">no es un canal británico: el canal Toonami del Reino Unido cerró en 2007 y el bloque se emite ahora en Adult Swim, en EE. UU.; sus series se ven en el Reino Unido en HBO Max (My Adventures with Superman, Ninja Kamui, Get Jiro) y Crunchyroll (One Piece, Blue Exorcist, Wind Breaker)</span></li>
-<li><span class="name">Cartoonito</span><span class="where">Sky 610 · Sky Glass/Stream 211 · Virgin 706 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Boomerang</span><span class="where">Sky 603 · Sky Glass/Stream 210 · Virgin 730 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Nickelodeon</span><span class="where">Sky 604 · Sky Glass/Stream 205 · Virgin 712 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Nicktoons</span><span class="where">Sky 605 · Sky Glass/Stream 206 · NOW Entertainment — de pago</span></li>
-<li><span class="name">Nick Jr</span><span class="where">Sky 606 · Sky Glass/Stream 207 · Virgin 715 — de pago; Nick Jr. Too en Sky 612, Glass/Stream 208 y Virgin 716</span></li>
-<li><span class="name">Disney Jr</span><span class="where">Sky 613 · Sky Glass/Stream 204 — de pago</span></li>
-<li><span class="name">BabyTV</span><span class="where">Sky 623 · Sky Glass/Stream 212 · Virgin 703 — de pago</span></li>
-<li><span class="name">POP</span><span class="where">Freeview 205 (en streaming) · Freely 353 (solo por antena) — gratis</span></li>
-<li><span class="name">Tiny Pop</span><span class="where">Freeview 206 (en streaming) · Freely 354 (solo por antena) — gratis</span></li>
-<li><span class="name">POP UP</span><span class="where">Freeview 207 (en streaming) · Freely 355 (solo por antena) — gratis</span></li>
-<li><span class="name">Ketchup TV</span><span class="where">Freeview 208 (en streaming) · Freely 356 (solo por antena) — gratis</span></li>
-<li><span class="name">Ketchup Too</span><span class="where">Freeview 209 (en streaming) · Freely 357 (solo por antena) — gratis</span></li>
-<li><span class="name">Cartoon Classics</span><span class="where">ya no está en Freeview: el canal de dibujos clásicos dejó el 210 en la actualización de octubre de 2026</span></li>
-<li><span class="name">BBC News</span><span class="where">iPlayer · Freeview 231 · Freely 301 · Freesat 200 · YouTube — gratis</span></li>
-<li><span class="name">BBC Parliament</span><span class="where">Freeview 232 · Freely 302 · Sky 504 · Sky Glass/Stream 503 · Virgin 605 · Freesat 201 — gratis</span></li>
-<li><span class="name">BBC Red Button</span><span class="where">Freeview 250 y 601 · Freely 551 (solo por antena) · Sky 970 · emisiones extra de la BBC y eventos en directo — gratis</span></li>
-<li><span class="name">Sky News</span><span class="where">Freeview 233 · Freely 303 (solo por antena) · Freesat 202 · Sky 501 · Sky Glass/Stream 501 · Virgin 602 · gratis en YouTube</span></li>
-<li><span class="name">Sky News Arabia</span><span class="where">Sky 788 · Sky Glass/Stream 750 — gratis</span></li>
-<li><span class="name">GB News</span><span class="where">Freeview 236 · Freely 304 · Sky 512 · Sky Glass/Stream 509 · Virgin 604 · Freesat 216 — gratis, pero la web pide una cuenta gratuita</span></li>
-<li><span class="name">Noticias locales</span><span class="where">ITVX · BBC iPlayer · Freeview</span></li>
-<li><span class="name">NBC News Now</span><span class="where">gratis en YouTube: no tiene canal de tele en el Reino Unido</span></li>
-<li><span class="name">CNBC (el canal de negocios de NBC)</span><span class="where">Sky 505 · Sky Glass/Stream 504 · Virgin 613 · Freesat 210</span></li>
-<li><span class="name">Bloomberg TV</span><span class="where">Sky 502 · Sky Glass/Stream 505 · Virgin 609 · Freesat 208 — gratis</span></li>
-<li><span class="name">Al Jazeera English</span><span class="where">Freeview 251 (en streaming) · Freely 557 (solo por antena) · Sky 511 · Virgin 622 · Freesat 203 — gratis</span></li>
-<li><span class="name">Al Jazeera Arabic</span><span class="where">Freeview 252 (en streaming) · Freely 558 (solo por antena) · Virgin 831 — gratis</span></li>
-<li><span class="name">Al Arabiya</span><span class="where">Freeview 261 (en streaming) · Freely 564 (solo por antena) · noticias en árabe — gratis</span></li>
-<li><span class="name">Asharq News</span><span class="where">Freeview 260 (en streaming) · Freely 563 (solo por antena) · noticias en árabe — gratis</span></li>
-<li><span class="name">NHK World Japan</span><span class="where">Sky 507 · Freesat 209 · Freeview 272 (en streaming) · Freely 575 (solo por antena) — gratis</span></li>
-<li><span class="name">Euronews</span><span class="where">Sky 508 · Sky Glass/Stream 510 · Virgin 620 — gratis</span></li>
-<li><span class="name">France 24 English</span><span class="where">Sky 510 · Sky Glass/Stream 512 · Virgin 624 · Freesat 205 — gratis</span></li>
-<li><span class="name">NDTV World</span><span class="where">Sky 509 · Sky Glass/Stream 511 · Virgin 621 — gratis</span></li>
-<li><span class="name">TRT World</span><span class="where">Sky 513 · Freesat 215 — gratis</span></li>
-<li><span class="name">Arirang</span><span class="where">Sky 518 · Freesat 214 — gratis</span></li>
-<li><span class="name">NBC</span><span class="where">no se emite en directo en el Reino Unido: sus series llegan después a NOW, Prime Video o Disney+</span></li>
-<li><span class="name">ABC</span><span class="where">no se emite en directo en el Reino Unido: sus series llegan después a NOW, Prime Video o Disney+</span></li>
-<li><span class="name">CBS</span><span class="where">no se emite en directo en el Reino Unido: sus series llegan después a NOW, Prime Video o Disney+</span></li>
-<li><span class="name">Fox</span><span class="where">no se emite en directo en el Reino Unido: sus series llegan después a NOW, Prime Video o Disney+</span></li>
-<li><span class="name">NBC 6 (Miami)</span><span class="where">una emisora local de EE. UU.: no se emite en el Reino Unido; sus series llegan después a NOW, Prime Video o Disney+</span></li>
-<li><span class="name">The CW</span><span class="where">no se emite en directo en el Reino Unido: sus series llegan después a servicios de streaming británicos, y la app gratuita de CW solo funciona en EE. UU.</span></li>
-<li><span class="name">AMC</span><span class="where">el canal AMC cerró en el Reino Unido el 28 de septiembre de 2023: la rama británica de AMC gestiona ahora True Crime, Legend, Acorn TV y Shudder, y AMC+ solo funciona en EE. UU.</span></li>
-<li><span class="name">Radio y pódcast</span><span class="where">BBC Sounds (gratis)</span></li>
-<li><span class="name">EWTN católico</span><span class="where">Sky 586 · gratis en ewtn.co.uk: no está en la guía de Freesat, solo sintonización manual</span></li>
-<li><span class="name">Islam Channel</span><span class="where">Sky 736 (745 en urdu) · Virgin 838 — gratis</span></li>
-<li><span class="name">TBN UK</span><span class="where">Freeview 66 · Freely 501 (solo por antena) · Sky 582 · watch.tbn.uk — gratis</span></li>
-<li><span class="name">GOD TV</span><span class="where">Sky 580 · Freesat 694 · Virgin 192 — gratis</span></li>
-<li><span class="name">SonLife</span><span class="where">Sky 593 · Freesat 695 · Freeview 94 · Freely 502 (solo por antena) — gratis</span></li>
-<li><span class="name">Love World Television Network</span><span class="where">Freeview 293 (desde el 9 de diciembre de 2026) — gratis · canal cristiano de LoveWorld UK; se ve en directo en su web y en su app</span></li>
-<li><span class="name">Daystar</span><span class="where">Sky 583 · Freesat 691 · Freeview 279, dentro del portal Purpose Media (en streaming) · Freely 503 — gratis</span></li>
-<li><span class="name">Revelation</span><span class="where">Sky 581 · Freesat 692 · Freeview 266 (en streaming) · Freely 570 (solo por antena) — gratis</span></li>
-<li><span class="name">bctv (Being Catholic TV)</span><span class="where">Freeview 279, dentro del portal Purpose Media (en streaming) — gratis</span></li>
-<li><span class="name">QVC</span><span class="where">Freeview 16 · Freely 451 · Sky 660 · Sky Glass/Stream 601 · Virgin 740 · Freesat 800 · QVC Beauty en 663, 603, 741 y 801, QVC Style en 664, 602, 742 y 803 · canal de compras — gratis</span></li>
-<li><span class="name">TJC</span><span class="where">Freeview 22 · Freely 452 (solo por antena) · Sky 662 · Virgin 757 · Freesat 809 · canal de compras — gratis</span></li>
-<li><span class="name">Gemporia</span><span class="where">Freeview 45 · Freely 454 · Sky 665 · Virgin 755 · Freesat 805 · canal de compras — gratis</span></li>
-<li><span class="name">HobbyMaker</span><span class="where">Freeview 73 · Freely 456 · Sky 670 · Virgin 754 · Freesat 806 · canal de compras — gratis</span></li>
-<li><span class="name">Must Have Ideas</span><span class="where">Freeview 96 · Freely 463 (solo por antena) · Sky 661 · Freesat 814 · canal de compras — gratis</span></li>
-<li><span class="name">Ideal World</span><span class="where">Freeview 51 (solo de 7:00 a medianoche) · Freely 455 (solo por antena) · Sky 668 · Freesat 810 · canal de compras — gratis</span></li>
-<li><span class="name">Television X</span><span class="where">Sky 900 — gratis de día (5:30–22:10), luego de pago hasta las 5:30 · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">Adult Channel</span><span class="where">Sky 901 — gratis de día (5:30–22:10), luego de pago hasta las 5:30 · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">Xpanded TV</span><span class="where">Sky 902 (todo el día) · Freeview 671 (solo por antena) · Freely 742 (solo por antena) — gratis, de medianoche a 7:00 · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">Babes &amp; Brazzers</span><span class="where">Sky 903 — gratis de día, de pago de 22:00 a 5:30 · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">Babestation (Babenation en Sky)</span><span class="where">Freeview 674 (solo por antena) · Freely 744 (solo por antena) · Sky 904 — gratis, de medianoche a 5:00, pero Sky esconde los canales para adultos en el control parental · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">TVX 40+</span><span class="where">Sky 907 — pack de pago para adultos · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">XXX Girl Girl</span><span class="where">Sky 908 — pack de pago para adultos, aunque los listados dan una ventana gratis de 20:00 a 22:10 · no está en Sky Glass/Stream · 18+</span></li>
-<li><span class="name">SmileTV3</span><span class="where">Freeview 673 (solo por antena) · Freely 743 (solo por antena) — gratis, de 22:00 a 5:00, y no está en Sky · 18+</span></li>
-<li><span class="name">XVideos</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">XVideos: Old</span><span class="where">no es un canal de televisión: es la página de la etiqueta «old» de XVideos, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">XVideos: VCR</span><span class="where">no es un canal de televisión: es la página de la etiqueta «VCR» de XVideos, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">XVideos: Vintage</span><span class="where">no es un canal de televisión: es la página de la etiqueta «vintage» de XVideos, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">XVideos: Retro</span><span class="where">no es un canal de televisión: es la página de la etiqueta «retro» de XVideos, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Pornhub</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido solo se abre del todo a las cuentas con la edad comprobada y a los iPhone · 18+</span></li>
-<li><span class="name">XNXX</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">YouPorn</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido solo se entra con cuenta desde febrero de 2026 y los registros están cerrados · 18+</span></li>
-<li><span class="name">xHamster</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido pide crear una cuenta y comprobar la edad · 18+</span></li>
-<li><span class="name">SpankBang</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido pide crear una cuenta y comprobar la edad · 18+</span></li>
-<li><span class="name">EPorner</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">RedTube</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido solo se entra con cuenta desde febrero de 2026 y los registros están cerrados · 18+</span></li>
-<li><span class="name">Tube8</span><span class="where">no es un canal de televisión: es una web de porno gratis, sin emisión en directo; en el Reino Unido solo se entra con cuenta desde febrero de 2026 y los registros están cerrados · 18+</span></li>
-<li><span class="name">Chaturbate</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Stripchat</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Brazzers</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Cam4</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Streamate</span><span class="where">no es un canal de televisión: es una web de pago de porno con webcams en directo y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Jerkmate</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">MyDirtyHobby</span><span class="where">no es un canal de televisión: es una web de porno amateur, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">FrolicMe</span><span class="where">no es un canal de televisión: es una web de pago de porno para parejas, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">OnlyFans</span><span class="where">no es un canal de televisión: es una web de suscripción de pago donde los creadores publican contenido para adultos, con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">LiveJasmin</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo, chat gratis y espectáculos privados de pago, y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">BongaCams</span><span class="where">no es un canal de televisión: es una web de porno gratis con webcams en directo, espectáculos privados de pago y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">CamSoda</span><span class="where">no es un canal de televisión: es una web de porno gratis con webcams en directo, espectáculos privados de pago y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">ManyVids</span><span class="where">no es un canal de televisión: es una web de pago donde los creadores venden vídeos de porno y suscripciones, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Reality Kings</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Mofos</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Babes</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">FakeHub</span><span class="where">no es un canal de televisión: es una red de pago de estudios de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Flirt4Free</span><span class="where">no es un canal de televisión: es una web de porno gratis con webcams en directo, espectáculos privados de pago y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">ImLive</span><span class="where">no es un canal de televisión: es una web de porno con webcams en directo, chat gratis y espectáculos privados de pago, y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">XLoveCam</span><span class="where">no es un canal de televisión: es una web de porno gratis con webcams en directo, espectáculos privados de pago y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">SkyPrivate</span><span class="where">no es un canal de televisión: es una web de porno con webcams de pago por minuto para llamadas privadas en Teams, Discord y Telegram, y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Twistys</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Digital Playground</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Naughty America</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">TeamSkeet</span><span class="where">no es un canal de televisión: es una red de pago de estudios de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Vixen</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Tushy</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Blacked</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Deeper</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">SexArt</span><span class="where">no es un canal de televisión: es una web de pago de un estudio de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Nubiles</span><span class="where">no es un canal de televisión: es una red de pago de estudios de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">MyFreeCams</span><span class="where">no es un canal de televisión: es una web de porno gratis con webcams en directo, espectáculos privados de pago y control de edad en el Reino Unido · 18+</span></li>
-<li><span class="name">Clips4Sale</span><span class="where">no es un canal de televisión: es una web de pago donde los creadores venden clips de porno, sin emisión en directo y con control de edad en el Reino Unido · 18+</span></li>
-  </ul>
-
-  <h2>Canales de música</h2>
-  <ul class="list">
-<li><span class="name">NOW 70s / NOW 80s</span><span class="where">Sky 355 y 356 · Virgin 285 y 286 · en abierto en Sky Q y en Samsung TV Plus — gratis</span></li>
-<li><span class="name">NOW 90s &amp; 00s / NOW Rock</span><span class="where">Sky 357 y 358 · Virgin 287 y 288 · en abierto en Sky Q, y NOW 90s &amp; 00s en Samsung TV Plus — gratis</span></li>
-<li><span class="name">Clubland TV</span><span class="where">Sky 354 · Virgin 289 · en abierto en Sky Q, en la guía de Sky se llama NOW XMAS desde el 17 de noviembre — gratis</span></li>
-<li><span class="name">your 80s / your ROCK</span><span class="where">Freeview 77 y 78 — gratis</span></li>
-<li><span class="name">your Xmas / your OLDIES</span><span class="where">Freeview 75 y 76 — gratis</span></li>
-<li><span class="name">GIGS</span><span class="where">Freeview 284 · en streaming — directos y documentales musicales</span></li>
-<li><span class="name">Music &amp; Memories</span><span class="where">Freeview 290 · en streaming — éxitos clásicos y country · en la app Channelbox</span></li>
-<li><span class="name">Spotify</span><span class="where">streaming, no es un canal · gratis con anuncios · Premium 12,99 £/mes · Estudiante 5,99 £ · Familiar 21,99 £</span></li>
-  </ul>
-
-  <h2>Juegos de mesa: ver y jugar</h2>
-  <ul class="list">
-<li><span class="name">No Rolls Barred</span><span class="where">YouTube - gratis y sin cuenta: partidas completas, directos, Blood on the Clocktower</span></li>
-<li><span class="name">Shut Up &amp; Sit Down</span><span class="where">YouTube - gratis y sin cuenta: reseñas y partidas británicas</span></li>
-<li><span class="name">Board Game Arena</span><span class="where">boardgamearena.com - juegos en el navegador; cuenta gratis, plan de pago para los títulos grandes</span></li>
-<li><span class="name">Board Game Arena TV</span><span class="where">Twitch - gratis y sin cuenta: programas en directo, partidas de aprendizaje y torneos</span></li>
-  </ul>
-
-  <h2>Guía de TV: canales para adultos 18+</h2>
-  <p class="warn">Solo para mayores de 18: canales para adultos. Sky esconde los canales para adultos en su control parental; en Freeview y Freely, la protección parental de tu aparato o tele es la que bloquea. La tele en directo sigue necesitando licencia de TV.</p>
-  <ul class="list">
-<li><span class="name">Television X, Adult Channel, Babes &amp; Brazzers</span><span class="where">Sky 900, 901 y 903 · gratis de día, de pago de noche · 18+ · Web: https://buyadultpack.com/ · Sky: https://www.sky.com/watch</span></li>
-<li><span class="name">TVX 40+ y XXX Girl Girl</span><span class="where">Sky 907 y 908 · pack de pago para adultos, con ventana gratis en 908 de 20:00 a 22:10 · 18+ · Web: https://buyadultpack.com/ · Sky: https://www.sky.com/watch</span></li>
-<li><span class="name">Xpanded TV</span><span class="where">Sky 902 · Freeview 671 · Freely 742 · gratis de medianoche a 7:00 · 18+ · Web: https://xpanded.com/ · Programación: https://www.freeview.co.uk/tv-guide</span></li>
-<li><span class="name">Babestation (Babenation en Sky)</span><span class="where">Freeview 674 · Freely 744 · Sky 904 · gratis de medianoche a 5:00 · 18+ · Web: https://www.babestation.tv/ · Programación: https://www.freeview.co.uk/tv-guide</span></li>
-<li><span class="name">SmileTV3</span><span class="where">Freeview 673 · Freely 743 · gratis de 22:00 a 5:00 · 18+ · Programación: https://www.freeview.co.uk/tv-guide</span></li>
-  </ul>
-
-  <footer>On the Box — kitty-tickle-transport-78g9fv.freebuff.site · Los números de canal cambian; consulta la web para la lista actual.</footer>
-</div>
-<script>
-(function () {
-  var key = 'otb-guide-big';
-  var buttons = document.querySelectorAll('.tz button');
-  function apply(big) {
-    document.body.classList.toggle('big', big);
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].setAttribute('aria-pressed', String((buttons[i].getAttribute('data-size') === 'big') === big));
-    }
-    try { localStorage.setItem(key, big ? '1' : '0'); } catch (e) {}
-  }
-  for (var i = 0; i < buttons.length; i++) {
-    buttons[i].addEventListener('click', function () { apply(this.getAttribute('data-size') === 'big'); });
-  }
-  var saved = null;
-  try { saved = localStorage.getItem(key); } catch (e) {}
-  apply(saved === '1');
-})();
-</script>
-
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On the Box — TV en directo</title><style>
+*{box-sizing:border-box}body{font:10.5pt/1.4 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#14161a;margin:0 auto;padding:24px;max-width:1000px;background:#fff}
+h1{font:700 24pt/1.1 Georgia,serif;margin:0 0 4px;border-top:6px solid #b3122c;padding-top:12px}h2{font-size:14pt;margin:22px 0 6px;border-bottom:2px solid #b3122c;padding-bottom:3px;break-after:avoid}
+p{margin:4px 0}.muted{color:#565d68}a{color:#8f0e23}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}th{text-align:left;font-size:8.5pt;color:#565d68;border-bottom:1px solid #14161a;padding:3px 5px}
+td{border-bottom:1px solid #d8d4c8;padding:4px 5px;vertical-align:top}tr{break-inside:avoid}td:first-child{font-weight:700}td small{display:block;font-weight:400;color:#565d68;font-size:8.5pt}
+.c td:first-child{width:28%}.c td:last-child{width:22%}
+.items{columns:2;column-gap:28px;padding:0;margin:8px 0;list-style:none}.items li{break-inside:avoid;padding:3px 0;border-bottom:1px solid #e6e2d8}.items span{color:#565d68}
+.box{border:2px solid #b36b00;background:#fff6e2;padding:10px 14px;margin:10px 0;border-radius:6px;break-inside:avoid}
+@media (max-width:640px){body{padding:14px}.items{columns:1}thead{display:none}tr{display:block;border-bottom:1px solid #b9b3a3;padding:7px 0}td{display:inline-block;border:0;padding:1px 10px 1px 0}td:first-child,td:last-child{display:block;width:auto!important}td[data-h]:not(:empty)::before{content:attr(data-h) " ";color:#565d68;font-weight:400;font-size:8.5pt}td:empty{display:none}}
+@media print{body{padding:0;max-width:none}a{color:inherit;text-decoration:none}}</style></head>
+<body><h1>On the Box — TV en directo</h1><p class="muted">Listas de canales comprobadas el 21 de diciembre de 2026. <a href="https://kitty-tickle-transport-78g9fv.freebuff.site">kitty-tickle-transport-78g9fv.freebuff.site</a></p>
+<h2>Generalistas y entretenimiento</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>BBC One<small>Gratis</small></td><td data-h="Freeview">1</td><td data-h="Freely">1</td><td data-h="Sky">101</td><td data-h="Glass / Stream">101</td><td data-h="Virgin">101</td><td data-h="Freesat">101</td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>BBC Two<small>Gratis</small></td><td data-h="Freeview">2</td><td data-h="Freely">2</td><td data-h="Sky">102</td><td data-h="Glass / Stream">102</td><td data-h="Virgin">102</td><td data-h="Freesat">102</td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>BBC Three<small>Gratis</small></td><td data-h="Freeview">23</td><td data-h="Freely">10</td><td data-h="Sky">115</td><td data-h="Glass / Stream">118</td><td data-h="Virgin">107</td><td data-h="Freesat"></td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>BBC Four<small>Gratis</small></td><td data-h="Freeview">9 (24 en Escocia)</td><td data-h="Freely">11</td><td data-h="Sky">116</td><td data-h="Glass / Stream">119</td><td data-h="Virgin">108</td><td data-h="Freesat"></td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>BBC Alba<small>Gratis</small></td><td data-h="Freeview">7 (Escocia)</td><td data-h="Freely">12 (Escocia), 58 (Inglaterra, Gales, Irlanda del Norte)</td><td data-h="Sky">117 (Escocia) y 169 (Inglaterra, Gales, Irlanda del Norte)</td><td data-h="Glass / Stream">121 (Escocia), 174 (Inglaterra y Gales), 177 (Irlanda del Norte)</td><td data-h="Virgin">161 (120 en Escocia)</td><td data-h="Freesat">109</td><td><small>en gaélico</small></td></tr>
+<tr><td>BBC Scotland<small>Gratis</small></td><td data-h="Freeview">9 (Escocia)</td><td data-h="Freely">8 (Escocia), 53 (Inglaterra, Gales, Irlanda del Norte)</td><td data-h="Sky">115 (Escocia) y 180 (Inglaterra, Gales, Irlanda del Norte)</td><td data-h="Glass / Stream">120 (Escocia), 173 (Inglaterra y Gales), 176 (Irlanda del Norte)</td><td data-h="Virgin">108 (Escocia) y 162</td><td data-h="Freesat">106 (Escocia) y 110 (Inglaterra, Gales, Irlanda del Norte)</td><td><small></small></td></tr>
+<tr><td>ITV1<small>Gratis</small></td><td data-h="Freeview">3</td><td data-h="Freely">3</td><td data-h="Sky">103</td><td data-h="Glass / Stream">103</td><td data-h="Virgin">103</td><td data-h="Freesat">103</td><td><small>ITVX (gratis)</small></td></tr>
+<tr><td>ITV2<small>Gratis</small></td><td data-h="Freeview">6</td><td data-h="Freely">6</td><td data-h="Sky">118</td><td data-h="Glass / Stream">122</td><td data-h="Virgin">115</td><td data-h="Freesat">113</td><td><small>ITVX (gratis)</small></td></tr>
+<tr><td>STV (centro este, centro oeste y norte)<small>Gratis</small></td><td data-h="Freeview">3 y 103 HD</td><td data-h="Freely">3</td><td data-h="Sky">103</td><td data-h="Glass / Stream">103</td><td data-h="Virgin">103</td><td data-h="Freesat">103 (111 en algunas zonas)</td><td><small>solo en Escocia · STV+1 en Freeview 35 y Virgin 303</small></td></tr>
+<tr><td>UTV<small>Gratis</small></td><td data-h="Freeview">3 y 103 HD</td><td data-h="Freely">3</td><td data-h="Sky">103</td><td data-h="Glass / Stream">103</td><td data-h="Virgin">103</td><td data-h="Freesat">103</td><td><small>solo en Irlanda del Norte · UTV+1 en Freeview 35 y Virgin 303</small></td></tr>
+<tr><td>ITV1 +1<small>Gratis</small></td><td data-h="Freeview">35 (Inglaterra y Gales)</td><td data-h="Freely">251 (solo por antena)</td><td data-h="Sky">203</td><td data-h="Glass / Stream"></td><td data-h="Virgin">303</td><td data-h="Freesat">112</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>ITV2 +1<small>Gratis</small></td><td data-h="Freeview">29</td><td data-h="Freely">254 (solo por antena)</td><td data-h="Sky">218</td><td data-h="Glass / Stream"></td><td data-h="Virgin">315</td><td data-h="Freesat">114</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>ITV3 +1<small>Gratis</small></td><td data-h="Freeview">58 (3:00–5:00)</td><td data-h="Freely">255 (solo por antena)</td><td data-h="Sky">219</td><td data-h="Glass / Stream"></td><td data-h="Virgin">317</td><td data-h="Freesat">116</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>ITV4 +1<small>Gratis</small></td><td data-h="Freeview">59</td><td data-h="Freely">261 (solo por antena)</td><td data-h="Sky">220</td><td data-h="Glass / Stream"></td><td data-h="Virgin">318</td><td data-h="Freesat">118</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>ITV3<small>Gratis</small></td><td data-h="Freeview">10</td><td data-h="Freely">7</td><td data-h="Sky">119</td><td data-h="Glass / Stream">123</td><td data-h="Virgin">117</td><td data-h="Freesat">115</td><td><small></small></td></tr>
+<tr><td>ITV4<small>Gratis</small></td><td data-h="Freeview">26</td><td data-h="Freely">21</td><td data-h="Sky">120</td><td data-h="Glass / Stream">124</td><td data-h="Virgin">118</td><td data-h="Freesat">117</td><td><small></small></td></tr>
+<tr><td>ITV Quiz<small>Gratis</small></td><td data-h="Freeview">28</td><td data-h="Freely">22</td><td data-h="Sky">131 (132 en Escocia)</td><td data-h="Glass / Stream">125</td><td data-h="Virgin">119</td><td data-h="Freesat">119</td><td><small></small></td></tr>
+<tr><td>Channel 4<small>Gratis</small></td><td data-h="Freeview">4 (7 en Gales)</td><td data-h="Freely">4 (8 en Gales)</td><td data-h="Sky">104</td><td data-h="Glass / Stream">104 (108 en Gales)</td><td data-h="Virgin">104</td><td data-h="Freesat">104</td><td><small>app de Channel 4 (gratis)</small></td></tr>
+<tr><td>E4<small>Gratis</small></td><td data-h="Freeview">13</td><td data-h="Freely">13</td><td data-h="Sky">135</td><td data-h="Glass / Stream">126</td><td data-h="Virgin">106</td><td data-h="Freesat">122</td><td><small>app de Channel 4 (gratis)</small></td></tr>
+<tr><td>S4C<small>Gratis</small></td><td data-h="Freeview">4 y 104 HD (Gales)</td><td data-h="Freely">4 (Gales), 63 (Inglaterra, Escocia, Irlanda del Norte)</td><td data-h="Sky">104</td><td data-h="Glass / Stream">104</td><td data-h="Virgin">104</td><td data-h="Freesat">104</td><td><small>en galés</small></td></tr>
+<tr><td>S4C (resto del Reino Unido)<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely">63</td><td data-h="Sky">134 (135 en Escocia)</td><td data-h="Glass / Stream">172 (175 en Irlanda del Norte)</td><td data-h="Virgin">164</td><td data-h="Freesat">120</td><td><small></small></td></tr>
+<tr><td>RTÉ One<small>Gratis</small></td><td data-h="Freeview">54 (Irlanda del Norte)</td><td data-h="Freely">55 (Irlanda del Norte)</td><td data-h="Sky">161 (Irlanda del Norte)</td><td data-h="Glass / Stream">172 (Irlanda del Norte)</td><td data-h="Virgin">875</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>RTÉ2<small>Gratis</small></td><td data-h="Freeview">55 (Irlanda del Norte)</td><td data-h="Freely">56 (Irlanda del Norte)</td><td data-h="Sky">162 (Irlanda del Norte)</td><td data-h="Glass / Stream">173 (Irlanda del Norte)</td><td data-h="Virgin">876</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>TG4<small>Gratis</small></td><td data-h="Freeview">53 (Irlanda del Norte)</td><td data-h="Freely">54 (Irlanda del Norte)</td><td data-h="Sky">163 (Irlanda del Norte)</td><td data-h="Glass / Stream">174 (Irlanda del Norte)</td><td data-h="Virgin">877</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>More4<small>Gratis</small></td><td data-h="Freeview">18</td><td data-h="Freely">15</td><td data-h="Sky">136</td><td data-h="Glass / Stream">127</td><td data-h="Virgin">147</td><td data-h="Freesat">124</td><td><small></small></td></tr>
+<tr><td>E4 Extra<small>Gratis</small></td><td data-h="Freeview">31</td><td data-h="Freely">44 (solo por antena)</td><td data-h="Sky">138</td><td data-h="Glass / Stream">164</td><td data-h="Virgin">144</td><td data-h="Freesat">126</td><td><small></small></td></tr>
+<tr><td>4seven<small>Gratis</small></td><td data-h="Freeview">49</td><td data-h="Freely">16</td><td data-h="Sky">137</td><td data-h="Glass / Stream">163</td><td data-h="Virgin">143</td><td data-h="Freesat">127</td><td><small></small></td></tr>
+<tr><td>Channel 4 +1<small>Gratis</small></td><td data-h="Freeview">15</td><td data-h="Freely">252 (solo por antena)</td><td data-h="Sky">204</td><td data-h="Glass / Stream"></td><td data-h="Virgin">304</td><td data-h="Freesat">121</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>E4 +1<small>Gratis</small></td><td data-h="Freeview">30 (no en Gales)</td><td data-h="Freely">256 (solo por antena)</td><td data-h="Sky">235 (236 en Escocia)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">306</td><td data-h="Freesat">123</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>More4 +1<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">236 (237 en Escocia)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">347</td><td data-h="Freesat">125</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>Channel 5<small>Gratis</small></td><td data-h="Freeview">5</td><td data-h="Freely">5</td><td data-h="Sky">105</td><td data-h="Glass / Stream">105</td><td data-h="Virgin">105</td><td data-h="Freesat">105</td><td><small>app 5 (gratis)</small></td></tr>
+<tr><td>5STAR<small>Gratis</small></td><td data-h="Freeview">32</td><td data-h="Freely">25</td><td data-h="Sky">128 (129 en Escocia)</td><td data-h="Glass / Stream">128</td><td data-h="Virgin">126</td><td data-h="Freesat">131</td><td><small></small></td></tr>
+<tr><td>5ACTION<small>Gratis</small></td><td data-h="Freeview">46</td><td data-h="Freely">30</td><td data-h="Sky">153</td><td data-h="Glass / Stream">166</td><td data-h="Virgin">138</td><td data-h="Freesat">133</td><td><small></small></td></tr>
+<tr><td>5DRAMA<small>Gratis</small></td><td data-h="Freeview">33</td><td data-h="Freely">26</td><td data-h="Sky">150</td><td data-h="Glass / Stream">165</td><td data-h="Virgin">130</td><td data-h="Freesat">132</td><td><small></small></td></tr>
+<tr><td>5USA<small>Gratis</small></td><td data-h="Freeview">21</td><td data-h="Freely">29</td><td data-h="Sky">141</td><td data-h="Glass / Stream">129</td><td data-h="Virgin">120</td><td data-h="Freesat">129</td><td><small></small></td></tr>
+<tr><td>5 +1<small>Gratis</small></td><td data-h="Freeview">38</td><td data-h="Freely">253 (solo por antena)</td><td data-h="Sky">205</td><td data-h="Glass / Stream"></td><td data-h="Virgin">305</td><td data-h="Freesat">128</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>5STAR +1<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">228 (229 en Escocia)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">326</td><td data-h="Freesat">140</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>5USA +1<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">241 (269 en Escocia)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">320 (362 en Escocia)</td><td data-h="Freesat">130</td><td><small>no está en Sky Glass/Stream</small></td></tr>
+<tr><td>Sky One (de vuelta desde febrero de 2026)<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">106</td><td data-h="Glass / Stream">106</td><td data-h="Virgin">109</td><td data-h="Freesat"></td><td><small>NOW Entertainment · volvió en febrero de 2026, al cerrar Sky Showcase</small></td></tr>
+<tr><td>Sky Atlantic<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">108</td><td data-h="Glass / Stream">108</td><td data-h="Virgin">111</td><td data-h="Freesat"></td><td><small>NOW Entertainment · no está en Freeview ni Freesat</small></td></tr>
+<tr><td>Sky Witness<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">107</td><td data-h="Glass / Stream">107</td><td data-h="Virgin">110</td><td data-h="Freesat"></td><td><small>no está en Freeview ni Freesat</small></td></tr>
+<tr><td>Sky Comedy<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">113</td><td data-h="Glass / Stream">109</td><td data-h="Virgin">112</td><td data-h="Freesat"></td><td><small>no está en Freeview ni Freesat</small></td></tr>
+<tr><td>Sky Crime<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">121</td><td data-h="Glass / Stream">111</td><td data-h="Virgin">122</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sky Sci-Fi<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">145</td><td data-h="Glass / Stream">114</td><td data-h="Virgin">140</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Comedy Central<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">112</td><td data-h="Glass / Stream">135</td><td data-h="Virgin">132</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Comedy Central Extra<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">127 (128 en Escocia)</td><td data-h="Glass / Stream">136</td><td data-h="Virgin">154</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>MTV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">126</td><td data-h="Glass / Stream">137</td><td data-h="Virgin">134</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Sky Arts<small>Gratis</small></td><td data-h="Freeview">36</td><td data-h="Freely">24 (solo por antena)</td><td data-h="Sky">122</td><td data-h="Glass / Stream">112</td><td data-h="Virgin">123</td><td data-h="Freesat">143</td><td><small>gratis en Freeview y satélite · también en NOW Entertainment (de pago) · sin emisión gratis en la web</small></td></tr>
+<tr><td>U&amp;Dave<small>Gratis</small></td><td data-h="Freeview">19</td><td data-h="Freely">19</td><td data-h="Sky">111</td><td data-h="Glass / Stream">130</td><td data-h="Virgin">127</td><td data-h="Freesat">157</td><td><small>app U · gratis, pero pide una cuenta gratuita</small></td></tr>
+<tr><td>U&amp;DaveJaVu<small>Gratis</small></td><td data-h="Freeview">74 (no en todas las zonas)</td><td data-h="Freely">259</td><td data-h="Sky">211 (212 en Gales)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">327</td><td data-h="Freesat"></td><td><small>no está en Sky Glass/Stream ni en Freesat</small></td></tr>
+<tr><td>U&amp;Drama<small>Gratis</small></td><td data-h="Freeview">20</td><td data-h="Freely">20</td><td data-h="Sky">143</td><td data-h="Glass / Stream"></td><td data-h="Virgin">116</td><td data-h="Freesat">158</td><td><small>app U · gratis, pero pide una cuenta gratuita</small></td></tr>
+<tr><td>U&amp;Alibi<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">109 (110 en Gales)</td><td data-h="Glass / Stream">120</td><td data-h="Virgin">114</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>U&amp;Gold<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">110 (111 en Gales)</td><td data-h="Glass / Stream">121</td><td data-h="Virgin">124</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>wedoTV Big Stories<small>Gratis</small></td><td data-h="Freeview">140 (desde el 9 de diciembre de 2026)</td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>el canal Big Stories de wedotv; sus películas y series también se ven gratis en wedotv.com</small></td></tr>
+<tr><td>Rewind TV<small>Gratis</small></td><td data-h="Freeview">81</td><td data-h="Freely">141</td><td data-h="Sky">182</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">164</td><td><small>gratis, pero no está en Virgin, Sky Glass ni Sky Stream</small></td></tr>
+<tr><td>Great! TV<small>Gratis</small></td><td data-h="Freeview">34</td><td data-h="Freely">32 (solo por antena)</td><td data-h="Sky">157</td><td data-h="Glass / Stream">167</td><td data-h="Virgin">170</td><td data-h="Freesat"></td><td><small>no está en Freesat</small></td></tr>
+<tr><td>Great! Mystery<small>Gratis</small></td><td data-h="Freeview">50 (de 5:00 a 3:00)</td><td data-h="Freely">48 (solo por antena)</td><td data-h="Sky">320</td><td data-h="Glass / Stream">318</td><td data-h="Virgin">425</td><td data-h="Freesat"></td><td><small>no está en Freesat</small></td></tr>
+<tr><td>Great! Player<small>Gratis</small></td><td data-h="Freeview">62 (en streaming)</td><td data-h="Freely">265 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>programas ya emitidos y series completas</small></td></tr>
+<tr><td>Lucky Cat TV<small>Gratis</small></td><td data-h="Freeview">63</td><td data-h="Freely">57 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>U&amp;W<small>Gratis</small></td><td data-h="Freeview">25</td><td data-h="Freely">28</td><td data-h="Sky">132 (133 en Escocia)</td><td data-h="Glass / Stream">131</td><td data-h="Virgin">125</td><td data-h="Freesat">156</td><td><small>app U · gratis, pero pide una cuenta gratuita</small></td></tr>
+<tr><td>Sky Mix<small>Gratis</small></td><td data-h="Freeview">11</td><td data-h="Freely">23 (solo por antena)</td><td data-h="Sky">151</td><td data-h="Glass / Stream">158</td><td data-h="Virgin">156</td><td data-h="Freesat">141</td><td><small>gratis en Freeview y satélite</small></td></tr>
+<tr><td>Challenge<small>Gratis</small></td><td data-h="Freeview">48</td><td data-h="Freely">43 (solo por antena)</td><td data-h="Sky">130 (131 en Escocia)</td><td data-h="Glass / Stream">159</td><td data-h="Virgin">139</td><td data-h="Freesat">142</td><td><small>gratis en Freeview y satélite, de pago en Virgin</small></td></tr>
+<tr><td>U&amp;Yesterday<small>Gratis</small></td><td data-h="Freeview">27</td><td data-h="Freely">27</td><td data-h="Sky">155</td><td data-h="Glass / Stream">133 (161 en Escocia)</td><td data-h="Virgin">129</td><td data-h="Freesat">159</td><td><small>app U · gratis, pero pide una cuenta gratuita</small></td></tr>
+<tr><td>U&amp;Eden<small>Gratis</small></td><td data-h="Freeview">57 (solo Freeview Play o teles HD)</td><td data-h="Freely">71</td><td data-h="Sky">166</td><td data-h="Glass / Stream">134 (162 en Escocia)</td><td data-h="Virgin">176</td><td data-h="Freesat">160</td><td><small>app U · gratis, pero pide una cuenta gratuita</small></td></tr>
+<tr><td>That’s TV<small>Gratis</small></td><td data-h="Freeview">56 (79 en Mánchester)</td><td data-h="Freely">42</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>That’s TV 2 en el 65 y That’s Classics en el 93, con versiones locales en el 7 o el 8 en algunas zonas · solo por antena · no está en Sky, Virgin ni Freesat</small></td></tr>
+<tr><td>That’s TV 2<small>Gratis</small></td><td data-h="Freeview">65 (80 en Mánchester)</td><td data-h="Freely">45</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>solo por antena · no está en Sky, Virgin ni Freesat</small></td></tr>
+<tr><td>That’s Classics<small>Gratis</small></td><td data-h="Freeview">93</td><td data-h="Freely">405</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>solo por antena · no está en Sky, Virgin ni Freesat</small></td></tr>
+<tr><td>your TV<small>Gratis</small></td><td data-h="Freeview">71 (85 en Mánchester)</td><td data-h="Freely">46 (140 en Mánchester)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>solo por antena · no está en Sky, Virgin ni Freesat</small></td></tr>
+<tr><td>Blimey!<small>Gratis</small></td><td data-h="Freeview">86</td><td data-h="Freely">144 (solo Gran Mánchester)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>solo por antena · no está en Sky, Virgin ni Freesat</small></td></tr>
+</tbody></table>
+<h2>Cine</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>Sky Cinema<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">301–311</td><td data-h="Glass / Stream">301–311</td><td data-h="Virgin">401–404 y 406–411</td><td data-h="Freesat"></td><td><small>NOW Cinema 9,99 £/mes · películas de Paramount, no la app de Paramount+</small></td></tr>
+<tr><td>Film4<small>Gratis</small></td><td data-h="Freeview">14</td><td data-h="Freely">14</td><td data-h="Sky">313</td><td data-h="Glass / Stream">312</td><td data-h="Virgin">428</td><td data-h="Freesat">300</td><td><small>app de Channel 4 (gratis)</small></td></tr>
+<tr><td>Film4 +1<small>Gratis</small></td><td data-h="Freeview">47</td><td data-h="Freely">257 (solo por antena)</td><td data-h="Sky">314</td><td data-h="Glass / Stream"></td><td data-h="Virgin">430</td><td data-h="Freesat">301</td><td><small>una hora por detrás de Film4 · no está en Sky Glass/Stream</small></td></tr>
+<tr><td>Talking Pictures TV<small>Gratis</small></td><td data-h="Freeview">82</td><td data-h="Freely">36</td><td data-h="Sky">324</td><td data-h="Glass / Stream"></td><td data-h="Virgin">445</td><td data-h="Freesat">306</td><td><small></small></td></tr>
+<tr><td>Christmas 24 (antes Movies 24)<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">312</td><td data-h="Glass / Stream">313</td><td data-h="Virgin">419</td><td data-h="Freesat"></td><td><small>+1 en Sky 315, Sky Glass/Stream 314 y Virgin 420 · incluido sin coste extra en los paquetes de Sky y Virgin, no está en Freeview · es el nombre de invierno de Movies 24, de octubre a principios de enero</small></td></tr>
+<tr><td>wedotv Movies UK<small>Gratis</small></td><td data-h="Freeview">98</td><td data-h="Freely">143</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>en streaming: un portal de películas y series</small></td></tr>
+<tr><td>Legend<small>Gratis</small></td><td data-h="Freeview">41</td><td data-h="Freely">38</td><td data-h="Sky">148</td><td data-h="Glass / Stream">156</td><td data-h="Virgin">149</td><td data-h="Freesat">137</td><td><small>gratis en Freeview y satélite, de pago en Virgin</small></td></tr>
+<tr><td>Legend Xtra<small>Gratis</small></td><td data-h="Freeview">69</td><td data-h="Freely">51</td><td data-h="Sky">316</td><td data-h="Glass / Stream">316</td><td data-h="Virgin">171</td><td data-h="Freesat">138</td><td><small>gratis en Freeview y satélite, de pago en Virgin</small></td></tr>
+<tr><td>Great! Action<small>Gratis</small></td><td data-h="Freeview">42 (Great! movies en Gales)</td><td data-h="Freely">33 (solo por antena)</td><td data-h="Sky">318</td><td data-h="Glass / Stream">317</td><td data-h="Virgin">426</td><td data-h="Freesat"></td><td><small>no está en Freesat</small></td></tr>
+<tr><td>Great! Christmas (antes Great! Romance)<small>Gratis</small></td><td data-h="Freeview">52</td><td data-h="Freely">47 (solo por antena)</td><td data-h="Sky">322</td><td data-h="Glass / Stream">319</td><td data-h="Virgin">424</td><td data-h="Freesat"></td><td><small>no está en Freesat · en enero vuelve a llamarse Great! Romance</small></td></tr>
+</tbody></table>
+<h2>Infantil</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>RTÉjr<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">621 (Irlanda del Norte)</td><td data-h="Glass / Stream">213 (Irlanda del Norte)</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>gratis, tele infantil irlandesa</small></td></tr>
+<tr><td>Cúla4<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">624 (Irlanda del Norte)</td><td data-h="Glass / Stream">214 (Irlanda del Norte)</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>gratis, en irlandés</small></td></tr>
+<tr><td>CBBC<small>Gratis</small></td><td data-h="Freeview">201 y 203 HD</td><td data-h="Freely">351</td><td data-h="Sky">607</td><td data-h="Glass / Stream">201</td><td data-h="Virgin">701</td><td data-h="Freesat">600</td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>CBeebies<small>Gratis</small></td><td data-h="Freeview">202 y 204 HD</td><td data-h="Freely">352</td><td data-h="Sky">608</td><td data-h="Glass / Stream">202</td><td data-h="Virgin">702</td><td data-h="Freesat">601</td><td><small>BBC iPlayer (gratis)</small></td></tr>
+<tr><td>Sky Kids<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">609</td><td data-h="Glass / Stream">203</td><td data-h="Virgin">707 (paquete infantil)</td><td data-h="Freesat"></td><td><small>NOW Entertainment · 8 £ como extra de Sky · el precio de 8 £ no se pudo comprobar el 14 de diciembre de 2026, porque sky.com rechazó nuestra conexión</small></td></tr>
+<tr><td>Cartoon Network<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">601–602</td><td data-h="Glass / Stream">209</td><td data-h="Virgin">704–705</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Cartoonito<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">610</td><td data-h="Glass / Stream">211</td><td data-h="Virgin">706</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Boomerang<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">603</td><td data-h="Glass / Stream">210</td><td data-h="Virgin">730</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Nickelodeon<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">604</td><td data-h="Glass / Stream">205</td><td data-h="Virgin">712</td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Nicktoons<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">605</td><td data-h="Glass / Stream">206</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>NOW Entertainment</small></td></tr>
+<tr><td>Nick Jr<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">606</td><td data-h="Glass / Stream">207</td><td data-h="Virgin">715</td><td data-h="Freesat"></td><td><small>Nick Jr. Too en Sky 612, Glass/Stream 208 y Virgin 716</small></td></tr>
+<tr><td>Disney Jr<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">613</td><td data-h="Glass / Stream">204</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>BabyTV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">623</td><td data-h="Glass / Stream">212</td><td data-h="Virgin">703</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>POP<small>Gratis</small></td><td data-h="Freeview">205 (en streaming)</td><td data-h="Freely">353 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Tiny Pop<small>Gratis</small></td><td data-h="Freeview">206 (en streaming)</td><td data-h="Freely">354 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>POP UP<small>Gratis</small></td><td data-h="Freeview">207 (en streaming)</td><td data-h="Freely">355 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Ketchup TV<small>Gratis</small></td><td data-h="Freeview">208 (en streaming)</td><td data-h="Freely">356 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Ketchup Too<small>Gratis</small></td><td data-h="Freeview">209 (en streaming)</td><td data-h="Freely">357 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+</tbody></table>
+<h2>Documentales</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>Sky Documentaries<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">114</td><td data-h="Glass / Stream">110</td><td data-h="Virgin">121</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sky Nature<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">124</td><td data-h="Glass / Stream">113</td><td data-h="Virgin">135</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sky History<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">123 (124 en Escocia)</td><td data-h="Glass / Stream">115 (116 en Gales)</td><td data-h="Virgin">131</td><td data-h="Freesat"></td><td><small>NOW Entertainment · no está en Freesat</small></td></tr>
+<tr><td>MysteryX (antes Sky History 2)<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">163 (168 en Irlanda del Norte)</td><td data-h="Glass / Stream">143</td><td data-h="Virgin">186</td><td data-h="Freesat"></td><td><small>no está en NOW; bajo demanda como canal de Prime Video por 4,99 £/mes · el precio de 4,99 £ no se pudo comprobar el 14 de diciembre de 2026, porque Amazon no nos lo mostró</small></td></tr>
+<tr><td>Quest<small>Gratis</small></td><td data-h="Freeview">17</td><td data-h="Freely">18</td><td data-h="Sky">140</td><td data-h="Glass / Stream">149</td><td data-h="Virgin">128</td><td data-h="Freesat">145</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>Really<small>Gratis</small></td><td data-h="Freeview">44</td><td data-h="Freely">40</td><td data-h="Sky">142</td><td data-h="Glass / Stream">153</td><td data-h="Virgin">165</td><td data-h="Freesat">149</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>TLC<small>Gratis</small></td><td data-h="Freeview">12</td><td data-h="Freely">17</td><td data-h="Sky">133</td><td data-h="Glass / Stream">139</td><td data-h="Virgin">113</td><td data-h="Freesat">144</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>Discovery<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">125</td><td data-h="Glass / Stream">138</td><td data-h="Virgin">177</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Quest Red<small>Gratis</small></td><td data-h="Freeview">40</td><td data-h="Freely">34</td><td data-h="Sky">149</td><td data-h="Glass / Stream">150</td><td data-h="Virgin">137 (146 en Escocia y Gales)</td><td data-h="Freesat">146</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>ID (Investigation Discovery)<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">154</td><td data-h="Glass / Stream">140</td><td data-h="Virgin">166</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Crime + Investigation<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">139 (140 en Escocia)</td><td data-h="Glass / Stream">142</td><td data-h="Virgin">133</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>True Crime<small>Gratis</small></td><td data-h="Freeview">67</td><td data-h="Freely">37</td><td data-h="Sky">146</td><td data-h="Glass / Stream">155</td><td data-h="Virgin">148</td><td data-h="Freesat">135</td><td><small>gratis en Freeview y satélite, de pago en Virgin</small></td></tr>
+<tr><td>True Crime Xtra<small>Gratis</small></td><td data-h="Freeview">68</td><td data-h="Freely">50</td><td data-h="Sky">147</td><td data-h="Glass / Stream">157</td><td data-h="Virgin">172</td><td data-h="Freesat">134</td><td><small>gratis en Freeview y satélite, de pago en Virgin</small></td></tr>
+<tr><td>DMAX<small>Gratis</small></td><td data-h="Freeview">39</td><td data-h="Freely">35</td><td data-h="Sky">159</td><td data-h="Glass / Stream">151</td><td data-h="Virgin">169</td><td data-h="Freesat">147</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>Food Network<small>Gratis</small></td><td data-h="Freeview">43</td><td data-h="Freely">39</td><td data-h="Sky">144</td><td data-h="Glass / Stream">152</td><td data-h="Virgin">168</td><td data-h="Freesat">148</td><td><small>gratis en Freeview y satélite, de pago en Virgin · discovery+ pide un plan de pago</small></td></tr>
+<tr><td>Discovery Science<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">167</td><td data-h="Glass / Stream">148</td><td data-h="Virgin">179</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Discovery Turbo<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">158</td><td data-h="Glass / Stream">146</td><td data-h="Virgin">180</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Discovery History<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">161 (172 en Irlanda del Norte)</td><td data-h="Glass / Stream">147</td><td data-h="Virgin">181</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Animal Planet<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">162 (175 en Irlanda del Norte)</td><td data-h="Glass / Stream">141</td><td data-h="Virgin">178</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>National Geographic<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">129 (130 en Escocia)</td><td data-h="Glass / Stream">144</td><td data-h="Virgin">183</td><td data-h="Freesat"></td><td><small>no está en Freeview ni en Freesat</small></td></tr>
+<tr><td>Nat Geo Wild<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">165</td><td data-h="Glass / Stream">145</td><td data-h="Virgin">182</td><td data-h="Freesat"></td><td><small>no está en Freeview ni en Freesat</small></td></tr>
+<tr><td>Together TV<small>Gratis</small></td><td data-h="Freeview">83 (de 18:00 a 0:00, no en Gales)</td><td data-h="Freely">52 (solo por antena)</td><td data-h="Sky">170</td><td data-h="Glass / Stream">171</td><td data-h="Virgin">136</td><td data-h="Freesat">162</td><td><small>gratis; Together TV+1 en Freeview 90</small></td></tr>
+<tr><td>Blaze<small>Gratis</small></td><td data-h="Freeview">64 (5:00–2:00)</td><td data-h="Freely">41</td><td data-h="Sky">156</td><td data-h="Glass / Stream">169</td><td data-h="Virgin">174</td><td data-h="Freesat">161</td><td><small></small></td></tr>
+<tr><td>Inside Crime<small>Gratis</small></td><td data-h="Freeview">92 (antes Blaze +1)</td><td data-h="Freely">146</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin">220 HD</td><td data-h="Freesat"></td><td><small>se ve gratis en blaze.tv · crimen real: Crimes That Shook Britain, What the Killer Did Next; BLAZE sigue en el 64</small></td></tr>
+<tr><td>Travelxp<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">178</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>viajes y comida · gratis en Sky · la web y la app piden un plan de pago</small></td></tr>
+<tr><td>PBS America<small>Gratis</small></td><td data-h="Freeview">84 (13:00–5:00 en antena, en streaming de 0:00 a 13:00)</td><td data-h="Freely">49</td><td data-h="Sky">173</td><td data-h="Glass / Stream">170</td><td data-h="Virgin">187</td><td data-h="Freesat">155</td><td><small></small></td></tr>
+</tbody></table>
+<h2>Deportes</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>Sky Sports<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">401–409 (además de 412 NFL, 415 Racing y 416 Mix)</td><td data-h="Glass / Stream">401–412</td><td data-h="Virgin">501–512</td><td data-h="Freesat"></td><td><small>NOW · no está en Freeview ni Freesat</small></td></tr>
+<tr><td>TNT Sports<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">410, 411, 413 y 414</td><td data-h="Glass / Stream">413–416</td><td data-h="Virgin">521–524 (Ultimate en 525)</td><td data-h="Freesat"></td><td><small>HBO Max (plan TNT Sports) · no está en Freeview ni Freesat</small></td></tr>
+<tr><td>Sky Sports Box Office<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">491</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>eventos de pago por visión, no es un canal mensual</small></td></tr>
+<tr><td>TNT Sports Box Office<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">490 y 494</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>eventos de pago por visión, no es un canal mensual</small></td></tr>
+<tr><td>Premier Sports<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">419 y 420</td><td data-h="Glass / Stream"></td><td data-h="Virgin">528 y 529 (Rugby en 530)</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Racing TV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">424</td><td data-h="Glass / Stream"></td><td data-h="Virgin">536</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>MUTV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">418</td><td data-h="Glass / Stream">418</td><td data-h="Virgin">550</td><td data-h="Freesat"></td><td><small>canal de club</small></td></tr>
+<tr><td>LFCTV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">423</td><td data-h="Glass / Stream">419</td><td data-h="Virgin">551</td><td data-h="Freesat"></td><td><small>canal de club</small></td></tr>
+<tr><td>Ginx eSports<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream">417</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>deportes electrónicos y videojuegos</small></td></tr>
+<tr><td>Red Bull TV<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin">540</td><td data-h="Freesat"></td><td><small>deporte, música y aventura</small></td></tr>
+</tbody></table>
+<h2>Noticias y radio</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>BBC News<small>Gratis</small></td><td data-h="Freeview">231</td><td data-h="Freely">301</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">200</td><td><small>iPlayer · YouTube</small></td></tr>
+<tr><td>BBC Parliament<small>Gratis</small></td><td data-h="Freeview">232</td><td data-h="Freely">302</td><td data-h="Sky">504</td><td data-h="Glass / Stream">503</td><td data-h="Virgin">605</td><td data-h="Freesat">201</td><td><small></small></td></tr>
+<tr><td>BBC Red Button<small>Gratis</small></td><td data-h="Freeview">250 y 601</td><td data-h="Freely">551 (solo por antena)</td><td data-h="Sky">970</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>emisiones extra de la BBC y eventos en directo</small></td></tr>
+<tr><td>Sky News<small></small></td><td data-h="Freeview">233</td><td data-h="Freely">303 (solo por antena)</td><td data-h="Sky">501</td><td data-h="Glass / Stream">501</td><td data-h="Virgin">602</td><td data-h="Freesat">202</td><td><small>gratis en YouTube</small></td></tr>
+<tr><td>Sky News Arabia<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">788</td><td data-h="Glass / Stream">750</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>GB News<small>Gratis</small></td><td data-h="Freeview">236</td><td data-h="Freely">304</td><td data-h="Sky">512</td><td data-h="Glass / Stream">509</td><td data-h="Virgin">604</td><td data-h="Freesat">216</td><td><small>gratis, pero la web pide una cuenta gratuita</small></td></tr>
+<tr><td>Noticias locales<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>ITVX · BBC iPlayer · Freeview</small></td></tr>
+<tr><td>NBC News Now<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>gratis en YouTube: no tiene canal de tele en el Reino Unido</small></td></tr>
+<tr><td>CNBC (el canal de negocios de NBC)<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">505</td><td data-h="Glass / Stream">504</td><td data-h="Virgin">613</td><td data-h="Freesat">210</td><td><small></small></td></tr>
+<tr><td>Bloomberg TV<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">502</td><td data-h="Glass / Stream">505</td><td data-h="Virgin">609</td><td data-h="Freesat">208</td><td><small></small></td></tr>
+<tr><td>Al Jazeera English<small>Gratis</small></td><td data-h="Freeview">251 (en streaming)</td><td data-h="Freely">557 (solo por antena)</td><td data-h="Sky">511</td><td data-h="Glass / Stream"></td><td data-h="Virgin">622</td><td data-h="Freesat">203</td><td><small></small></td></tr>
+<tr><td>Al Jazeera Arabic<small>Gratis</small></td><td data-h="Freeview">252 (en streaming)</td><td data-h="Freely">558 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin">831</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Al Arabiya<small>Gratis</small></td><td data-h="Freeview">261 (en streaming)</td><td data-h="Freely">564 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>noticias en árabe</small></td></tr>
+<tr><td>Asharq News<small>Gratis</small></td><td data-h="Freeview">260 (en streaming)</td><td data-h="Freely">563 (solo por antena)</td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>noticias en árabe</small></td></tr>
+<tr><td>NHK World Japan<small>Gratis</small></td><td data-h="Freeview">272 (en streaming)</td><td data-h="Freely">575 (solo por antena)</td><td data-h="Sky">507</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">209</td><td><small></small></td></tr>
+<tr><td>Euronews<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">508</td><td data-h="Glass / Stream">510</td><td data-h="Virgin">620</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>France 24 English<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">510</td><td data-h="Glass / Stream">512</td><td data-h="Virgin">624</td><td data-h="Freesat">205</td><td><small></small></td></tr>
+<tr><td>NDTV World<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">509</td><td data-h="Glass / Stream">511</td><td data-h="Virgin">621</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>TRT World<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">513</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">215</td><td><small></small></td></tr>
+<tr><td>Arirang<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">518</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">214</td><td><small></small></td></tr>
+<tr><td>Radio y pódcast<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>BBC Sounds (gratis)</small></td></tr>
+</tbody></table>
+<h2>Sur de Asia</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>Star Plus<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">705</td><td data-h="Glass / Stream">702</td><td data-h="Virgin">803</td><td data-h="Freesat"></td><td><small>entretenimiento en hindi, antes Utsav Plus</small></td></tr>
+<tr><td>Star Gold<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">715</td><td data-h="Glass / Stream">703</td><td data-h="Virgin">801</td><td data-h="Freesat"></td><td><small>entretenimiento en hindi, antes Utsav Gold</small></td></tr>
+<tr><td>Star Bharat<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">704</td><td data-h="Glass / Stream">701</td><td data-h="Virgin">802</td><td data-h="Freesat"></td><td><small>entretenimiento en hindi, antes Utsav Bharat</small></td></tr>
+<tr><td>Sony TV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">703</td><td data-h="Glass / Stream">704</td><td data-h="Virgin">805</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sony Max<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">714</td><td data-h="Glass / Stream">705</td><td data-h="Virgin">806</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sony SAB<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">716</td><td data-h="Glass / Stream">706</td><td data-h="Virgin">807</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Sony Max 2<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">717</td><td data-h="Glass / Stream">707</td><td data-h="Virgin">808</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Zee TV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">707</td><td data-h="Glass / Stream">714</td><td data-h="Virgin">809</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Zee Cinema<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">708</td><td data-h="Glass / Stream">713</td><td data-h="Virgin">810</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Zee Punjabi<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">769</td><td data-h="Glass / Stream">741</td><td data-h="Virgin">811</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Colors<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">706</td><td data-h="Glass / Stream">708</td><td data-h="Virgin">826</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Colors Rishtey<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">712</td><td data-h="Glass / Stream">709</td><td data-h="Virgin">827</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Colors Gujarati<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">790</td><td data-h="Glass / Stream">710</td><td data-h="Virgin">825</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>Colors Cineplex<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">713</td><td data-h="Glass / Stream"></td><td data-h="Virgin">828</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>B4U Movies<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">701</td><td data-h="Glass / Stream">711</td><td data-h="Virgin">815</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>B4U Music<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">702</td><td data-h="Glass / Stream">712</td><td data-h="Virgin">816</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>GEO News<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">734</td><td data-h="Glass / Stream">722</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>noticias y entretenimiento</small></td></tr>
+<tr><td>GEO TV<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">737</td><td data-h="Glass / Stream">723</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>noticias y entretenimiento</small></td></tr>
+<tr><td>AAJ Tak<small>De pago</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">710</td><td data-h="Glass / Stream">716</td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>noticias y entretenimiento</small></td></tr>
+</tbody></table>
+<h2>Religión</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>EWTN católico<small></small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">586</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>gratis en ewtn.co.uk: no está en la guía de Freesat, solo sintonización manual</small></td></tr>
+<tr><td>Islam Channel<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">736 (745 en urdu)</td><td data-h="Glass / Stream"></td><td data-h="Virgin">838</td><td data-h="Freesat"></td><td><small></small></td></tr>
+<tr><td>TBN UK<small>Gratis</small></td><td data-h="Freeview">66</td><td data-h="Freely">501 (solo por antena)</td><td data-h="Sky">582</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>watch.tbn.uk</small></td></tr>
+<tr><td>GOD TV<small>Gratis</small></td><td data-h="Freeview"></td><td data-h="Freely"></td><td data-h="Sky">580</td><td data-h="Glass / Stream"></td><td data-h="Virgin">192</td><td data-h="Freesat">694</td><td><small></small></td></tr>
+<tr><td>SonLife<small>Gratis</small></td><td data-h="Freeview">94</td><td data-h="Freely">502 (solo por antena)</td><td data-h="Sky">593</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">695</td><td><small></small></td></tr>
+<tr><td>Love World Television Network<small>Gratis</small></td><td data-h="Freeview">293 (desde el 9 de diciembre de 2026)</td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>canal cristiano de LoveWorld UK; se ve en directo en su web y en su app</small></td></tr>
+<tr><td>Daystar<small>Gratis</small></td><td data-h="Freeview">279</td><td data-h="Freely">503</td><td data-h="Sky">583</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">691</td><td><small>dentro del portal Purpose Media (en streaming)</small></td></tr>
+<tr><td>Revelation<small>Gratis</small></td><td data-h="Freeview">266 (en streaming)</td><td data-h="Freely">570 (solo por antena)</td><td data-h="Sky">581</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">692</td><td><small></small></td></tr>
+<tr><td>bctv (Being Catholic TV)<small>Gratis</small></td><td data-h="Freeview">279</td><td data-h="Freely"></td><td data-h="Sky"></td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>dentro del portal Purpose Media (en streaming)</small></td></tr>
+</tbody></table>
+<h2>Compras</h2><table class="c"><thead><tr><th></th><th>Freeview</th><th>Freely</th><th>Sky</th><th>Glass / Stream</th><th>Virgin</th><th>Freesat</th><th></th></tr></thead><tbody>
+<tr><td>TV Warehouse<small>Gratis</small></td><td data-h="Freeview">87 (Gran Mánchester)</td><td data-h="Freely">459</td><td data-h="Sky">673</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat"></td><td><small>en todo el país · TV Warehouse +1 en Freeview 88 · Freely 460</small></td></tr>
+<tr><td>QVC<small>Gratis</small></td><td data-h="Freeview">16</td><td data-h="Freely">451</td><td data-h="Sky">660</td><td data-h="Glass / Stream">601</td><td data-h="Virgin">740</td><td data-h="Freesat">800</td><td><small>QVC Beauty en 663, 603, 741 y 801, QVC Style en 664, 602, 742 y 803 · canal de compras</small></td></tr>
+<tr><td>TJC<small>Gratis</small></td><td data-h="Freeview">22</td><td data-h="Freely">452 (solo por antena)</td><td data-h="Sky">662</td><td data-h="Glass / Stream"></td><td data-h="Virgin">757</td><td data-h="Freesat">809</td><td><small>canal de compras</small></td></tr>
+<tr><td>Gemporia<small>Gratis</small></td><td data-h="Freeview">45</td><td data-h="Freely">454</td><td data-h="Sky">665</td><td data-h="Glass / Stream"></td><td data-h="Virgin">755</td><td data-h="Freesat">805</td><td><small>canal de compras</small></td></tr>
+<tr><td>HobbyMaker<small>Gratis</small></td><td data-h="Freeview">73</td><td data-h="Freely">456</td><td data-h="Sky">670</td><td data-h="Glass / Stream"></td><td data-h="Virgin">754</td><td data-h="Freesat">806</td><td><small>canal de compras</small></td></tr>
+<tr><td>Must Have Ideas<small>Gratis</small></td><td data-h="Freeview">96</td><td data-h="Freely">463 (solo por antena)</td><td data-h="Sky">661</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">814</td><td><small>canal de compras</small></td></tr>
+<tr><td>Ideal World<small>Gratis</small></td><td data-h="Freeview">51 (solo de 7:00 a medianoche)</td><td data-h="Freely">455 (solo por antena)</td><td data-h="Sky">668</td><td data-h="Glass / Stream"></td><td data-h="Virgin"></td><td data-h="Freesat">810</td><td><small>canal de compras</small></td></tr>
+</tbody></table><h2>Música y videoclips</h2><ul class="items"><li><b>NOW 70s / NOW 80s</b> <span>Sky 355 y 356 · Virgin 285 y 286 · en abierto en Sky Q y en Samsung TV Plus — gratis</span></li>
+<li><b>NOW 90s &amp; 00s / NOW Rock</b> <span>Sky 357 y 358 · Virgin 287 y 288 · en abierto en Sky Q, y NOW 90s &amp; 00s en Samsung TV Plus — gratis</span></li>
+<li><b>Clubland TV</b> <span>Sky 354 · Virgin 289 · en abierto en Sky Q, en la guía de Sky se llama NOW XMAS desde el 17 de noviembre — gratis</span></li>
+<li><b>your 80s / your ROCK</b> <span>Freeview 77 y 78 — gratis</span></li>
+<li><b>your Xmas / your OLDIES</b> <span>Freeview 75 y 76 — gratis</span></li>
+<li><b>GIGS</b> <span>Freeview 284 · en streaming — directos y documentales musicales</span></li>
+<li><b>Music &amp; Memories</b> <span>Freeview 290 · en streaming — éxitos clásicos y country · en la app Channelbox</span></li>
+<li><b>Spotify</b> <span>streaming, no es un canal · gratis con anuncios · Premium 12,99 £/mes · Estudiante 5,99 £ · Familiar 21,99 £</span></li></ul><h2>Sin registro: dale al play</h2><ul class="items"><li><b>Pluto TV UK</b> <span>pluto.tv/gb</span></li>
+<li><b>Plex</b> <span>watch.plex.tv</span></li>
+<li><b>Samsung TV Plus</b> <span>samsungtvplus.com</span></li>
+<li><b>The Roku Channel</b> <span>therokuchannel.roku.com</span></li>
+<li><b>LG Channels</b> <span>lg.com/uk/tvs-soundbars/webos-lg-channels</span></li>
+<li><b>Channelbox</b> <span>channelbox.tv</span></li>
+<li><b>Internet Archive</b> <span>archive.org/details/movies</span></li>
+<li><b>YouTube films</b> <span>youtube.com/feed/storefront?bp=ogUCKAY%3D</span></li>
+<li><b>Late Fee TV</b> <span>latefeetv.com</span></li></ul><h2>Cine clásico y canales especializados</h2><ul class="items"><li><b>Anime-Planet (anime streaming)</b> <span>anime-planet.com/anime/watch-online</span></li>
+<li><b>Scholastic TV (series de los libros de Scholastic)</b> <span>scholastic.com/site/ScholasticTV.html</span></li>
+<li><b>Pokémon TV</b> <span>pluto.tv/uk/live-tv/6683cd71a1d7ad000866ec6a</span></li>
+<li><b>Classix (películas y series clásicas)</b> <span>classixapp.com</span></li>
+<li><b>BnW Movies</b> <span>bnwmovies.com</span></li>
+<li><b>OldieFlix</b> <span>oldieflix.com</span></li>
+<li><b>Retro Drive-In</b> <span>retrodrive-in.com</span></li>
+<li><b>YTB.my</b> <span>ytb.my</span></li>
+<li><b>RetroFlix (películas y dibujos animados antiguos)</b> <span>retroflix.org</span></li>
+<li><b>Archive Watch (películas y series de dominio público del Internet Archive)</b> <span>archivewatch.org</span></li>
+<li><b>HibingeTV (películas de dominio público por género)</b> <span>hibingetv.com</span></li>
+<li><b>Public Movie Tube (películas de dominio público)</b> <span>publicmovietube.com</span></li>
+<li><b>VHS.bar (un VCR en 3D en el navegador)</b> <span>vcr.bar</span></li>
+<li><b>The Monster Channel (terror y tele retro las 24 horas)</b> <span>themonsterchannel.com</span></li>
+<li><b>American Horrors (canal gratis de terror las 24 horas)</b> <span>americanhorrors.net/streaming</span></li>
+<li><b>Alien Nation by DUST (canal gratis de ciencia ficción las 24 horas)</b> <span>tubitv.com/en-gb/live/692057/alien-nation-by-dust</span></li>
+<li><b>Ampchor (tus propias películas en el móvil y la tele)</b> <span>ampchor.com</span></li>
+<li><b>Plex (películas, series y canales en directo gratis)</b> <span>watch.plex.tv</span></li>
+<li><b>Pluto TV (canales en directo, películas y series gratis)</b> <span>pluto.tv/gb</span></li></ul><h2>Juegos de mesa: ver y jugar</h2><ul class="items"><li><b>No Rolls Barred</b> <span>youtube.com/@NoRollsBarred</span></li>
+<li><b>Shut Up &amp; Sit Down</b> <span>youtube.com/@shutupandsitdown</span></li>
+<li><b>Board Game Arena</b> <span>boardgamearena.com</span></li>
+<li><b>Board Game Arena TV</b> <span>twitch.tv/boardgamearena</span></li></ul><div class="box"><h2>⚠ Emisiones sin licencia y no oficiales</h2><p><b>No son servicios normales.</b> Uno no tiene ninguna licencia. Los demás no son oficiales o no dicen quién les dio permiso. Pueden desaparecer, llevar anuncios peligrosos o virus, y usar uno sin licencia puede ser ilegal. El resto de esta web está separado de ellos.</p><p><b>No pongas datos de tarjeta ni contraseñas, y no instales nada que ofrezcan.</b></p><ul class="items"><li><b>Playlet (YouTube sin anuncios)</b> <span>Una app no oficial de YouTube que quita los anuncios. YouTube no la hace ni la aprueba.</span></li>
+<li><b>BCVHS TV</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li>
+<li><b>VHS Vault (la tienda de vídeo de BackWhen TV)</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li>
+<li><b>Online VCR OS (cintas VHS en un vídeo falso)</b> <span>Cintas VHS de una persona, emitidas en Twitch y desde Internet Archive. No consta el permiso.</span></li>
+<li><b>Feed Your VCR (cintas VHS raras y clips)</b> <span>Cintas VHS encontradas que un coleccionista sube a la red. No consta el permiso.</span></li>
+<li><b>FLINTS TV (tele nostálgica por internet)</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li>
+<li><b>Movy (movy.sc)</b> <span>Sin licencia: los titulares de los derechos no han dado permiso y algunas películas siguen en el cine.</span></li>
+<li><b>Famelack (antes TV Garden)</b> <span>Enlaza emisiones públicas, en parte de la lista de voluntarios IPTV-org. No consta que todas estén autorizadas.</span></li>
+<li><b>Boared Games TV</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li>
+<li><b>BackWhen TV</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li>
+<li><b>Spelunkr</b> <span>Emite grabaciones de tele antigua. La web no dice quién dio permiso.</span></li></ul></div>
+</body></html>

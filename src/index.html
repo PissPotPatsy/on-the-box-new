@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{t:pageTitle}}</title>
+<meta name="description" content="{{t:pageDesc}}">
+<meta property="og:title" content="{{t:pageTitle}}">
+<meta property="og:description" content="{{t:pageDesc}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://{{SITE}}/icon-512.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23f4efe4'/%3E%3C/svg%3E">
+<link rel="manifest" href="app-manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png?v=2">
+<meta name="theme-color" content="#0a0d12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="On the Box">
+<style>
+{{STYLES}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">{{t:skip}}</a>
+
+<header class="top">
+  <a class="brand" href="#watch" id="home"><span class="mark" aria-hidden="true">▶</span><span class="name">On the Box</span></a>
+  <div class="lang" role="group" data-t-label="langLabel" aria-label="{{t:langLabel}}">
+    <button type="button" data-lang="en" aria-pressed="true" lang="en">EN<span class="vh">glish</span></button>
+    <button type="button" data-lang="es" aria-pressed="false" lang="es">ES<span class="vh">pañol</span></button>
+  </div>
+</header>
+
+<div class="bar" id="bar">
+  <form class="search" id="searchForm" role="search">
+    <label for="q" id="qLabel" data-t="searchLabel">{{t:searchLabel}}</label>
+    <div class="field">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" data-t-ph="searchPh" placeholder="{{t:searchPh}}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <button type="button" class="x" id="qClear" data-t-label="clearSearch" aria-label="{{t:clearSearch}}" hidden>×</button>
+    </div>
+  </form>
+  <nav class="tabs" id="tabs" aria-label="On the Box">
+    <button type="button" data-tab="watch" aria-current="page" data-t="tabWatch">{{t:tabWatch}}</button>
+    <button type="button" data-tab="live" data-t="tabLive">{{t:tabLive}}</button>
+    <button type="button" data-tab="kids" data-t="tabKids">{{t:tabKids}}</button>
+    <button type="button" data-tab="help" data-t="tabHelp">{{t:tabHelp}}</button>
+  </nav>
+</div>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="notice">{{t:noscript}} <a href="guides/free-to-watch.html">{{t:gFree}}</a> · <a href="guides/live-tv-guide.html">{{t:gLive}}</a></p></noscript>
+
+  <!-- films, series and kids -->
+  <section id="viewTitles">
+    <h1 class="vh" id="titlesHeading">{{t:tabWatch}}</h1>
+    <div class="tools" id="watchTools">
+      <div class="seg" id="typeSeg" role="group">
+        <button type="button" data-type="all" aria-pressed="true" data-t="typeAll">{{t:typeAll}}</button>
+        <button type="button" data-type="movie" aria-pressed="false" data-t="typeFilm">{{t:typeFilm}}</button>
+        <button type="button" data-type="tv" aria-pressed="false" data-t="typeTv">{{t:typeTv}}</button>
+      </div>
+      <button type="button" class="pill free" id="freeBtn" aria-pressed="false" data-t="freeOnly">{{t:freeOnly}}</button>
+      <button type="button" class="pill" id="filterBtn" aria-expanded="false" aria-controls="filters"><span data-t="filters">{{t:filters}}</span><span class="n" id="filterN" hidden></span></button>
+    </div>
+    <div class="tools" id="kidsTools" hidden>
+      <button type="button" class="pill free" id="kidsFree" aria-pressed="false" data-t="freeOnly">{{t:freeOnly}}</button>
+      <button type="button" class="pill" id="kidsFamily" aria-pressed="false" data-t="kidsFamily">{{t:kidsFamily}}</button>
+    </div>
+    <div class="filters" id="filters" hidden>
+      <label><span data-t="fGenre">{{t:fGenre}}</span><select id="fGenre"></select></label>
+      <label><span data-t="fService">{{t:fService}}</span><select id="fService"></select></label>
+      <label><span data-t="fWhen">{{t:fWhen}}</span><select id="fWhen"></select></label>
+      <label><span data-t="fAge">{{t:fAge}}</span><select id="fAge"></select></label>
+      <label class="check"><input type="checkbox" id="fWomen"><span data-t="fWomen">{{t:fWomen}}</span></label>
+    </div>
+    <div class="active" id="active" hidden></div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+    <div id="chanHits"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden></div>
+    <button type="button" class="more" id="more" hidden></button>
+    <div id="kidsChannels"></div>
+  </section>
+
+  <!-- live tv -->
+  <section id="viewLive" hidden>
+    <h1 class="vh" data-t="tabLive">{{t:tabLive}}</h1>
+    <nav class="subs" id="subs" data-t-label="tabLive" aria-label="{{t:tabLive}}">
+      <button type="button" data-sub="free" data-t="subFree">{{t:subFree}}</button>
+      <button type="button" data-sub="channels" data-t="subChannels">{{t:subChannels}}</button>
+      <button type="button" data-sub="guide" data-t="subGuide">{{t:subGuide}}</button>
+      <button type="button" data-sub="pay" data-t="subPay">{{t:subPay}}</button>
+      <button type="button" data-sub="unlicensed" class="hazard-tab" data-t="subFlagged">{{t:subFlagged}}</button>
+    </nav>
+    <div class="tools chan-tools" id="chanTools" hidden>
+      <label><span data-t="myTv">{{t:myTv}}</span><select id="box"></select></label>
+      <label><span data-t="chanType">{{t:chanType}}</span><select id="cat"></select></label>
+      <button type="button" class="pill free" id="chanFree" aria-pressed="false" data-t="freeOnly">{{t:freeOnly}}</button>
+    </div>
+    <p class="count" id="liveCount" role="status" aria-live="polite"></p>
+    <div id="live"></div>
+  </section>
+
+  <section id="viewHelp" hidden><h1 data-t="helpTitle">{{t:helpTitle}}</h1><div id="help"></div></section>
+  <section id="viewAdult" hidden><h1 data-t="adultTitle">{{t:adultTitle}}</h1><div id="adult"></div></section>
+</main>
+
+<footer>
+  <p data-t="footer">{{t:footer}}</p>
+  <p id="updated"></p>
+  <p><a href="#adult" id="adultLink" data-t="adultLink">{{t:adultLink}}</a></p>
+</footer>
+<button type="button" class="totop" id="toTop" data-t="backTop" hidden>{{t:backTop}}</button>
+
+<dialog id="sheet" aria-labelledby="sheetTitle"><div id="sheetBody"></div></dialog>
+
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

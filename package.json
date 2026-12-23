@@ -1,0 +1,14 @@
+{
+  "name": "on-the-box",
+  "private": true,
+  "description": "Where to watch films, telly and live TV in the UK",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "test": "node --test test/*.test.mjs",
+    "links": "node tools/check-links.mjs",
+    "availability": "node tools/check-availability.mjs",
+    "start": "npx --yes serve site/public"
+  }
+}
